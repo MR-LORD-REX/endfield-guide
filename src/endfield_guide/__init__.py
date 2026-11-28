@@ -1,5 +1,17 @@
-"""Endfield build guide design prototypes, rendered with Pillow."""
+"""Endfield build guide data pipeline and Pillow card renderer."""
 
-from .studio import BuildCardRenderer
+from .client import BuildRenderError, EF_Guide
+from .model import BuildCardImage, BuildCharacter, BuildMetadata
+from .render import BuildCardRenderer
 
-__all__ = ["BuildCardRenderer"]
+__version__ = "1.0.0"
+
+__all__ = [
+    "BuildCardImage",
+    "BuildCardRenderer",
+    "BuildCharacter",
+    "BuildMetadata",
+    "BuildRenderError",
+    "EF_Guide",
+    "__version__",
+]
