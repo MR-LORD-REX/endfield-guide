@@ -17,7 +17,7 @@
     "potentials": 0,
     "slices": 6,
     "skills": 8,
-    "attributes": 0,
+    "attributes": 4,
     "ratings": 1
   },
   "drawn_counts": {
@@ -33,7 +33,7 @@
     "potentials": 0,
     "slices": 6,
     "skills": 8,
-    "attributes": 0,
+    "attributes": 4,
     "ratings": 1
   },
   "records": {
@@ -181,6 +181,32 @@
       {
         "role": "Damage",
         "tier": "T1"
+      }
+    ],
+    "attributes": [
+      {
+        "label": "Strength",
+        "value": "123",
+        "primary": false,
+        "secondary": true
+      },
+      {
+        "label": "Agility",
+        "value": "140",
+        "primary": true,
+        "secondary": false
+      },
+      {
+        "label": "Intellect",
+        "value": "96",
+        "primary": false,
+        "secondary": false
+      },
+      {
+        "label": "Will",
+        "value": "107",
+        "primary": false,
+        "secondary": false
       }
     ],
     "loadout_pieces": [
@@ -1274,26 +1300,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        703,
-        173,
-        760
-      ],
-      "ink": [
-        [
-          139.0,
-          703,
-          150.0,
-          719
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Endministrator",
       "size": 15,
       "weight": "semibold",
@@ -1309,26 +1315,6 @@
           762,
           195.0,
           773
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        220,
-        703,
-        277,
-        760
-      ],
-      "ink": [
-        [
-          243.0,
-          703,
-          254.0,
-          719
         ]
       ],
       "section": "teams"
@@ -1409,26 +1395,6 @@
           833,
           72.0,
           849
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        808,
-        173,
-        865
-      ],
-      "ink": [
-        [
-          139.0,
-          808,
-          150.0,
-          824
         ]
       ],
       "section": "teams"
@@ -1529,26 +1495,6 @@
           938,
           71.0,
           954
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        913,
-        173,
-        970
-      ],
-      "ink": [
-        [
-          139.0,
-          913,
-          150.0,
-          929
         ]
       ],
       "section": "teams"
@@ -1674,26 +1620,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        220,
-        1018,
-        277,
-        1075
-      ],
-      "ink": [
-        [
-          243.0,
-          1018,
-          254.0,
-          1034
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Pogranichnik",
       "size": 17,
       "weight": "semibold",
@@ -1734,26 +1660,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        428,
-        1018,
-        485,
-        1075
-      ],
-      "ink": [
-        [
-          451.0,
-          1018,
-          462.0,
-          1034
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Endministrator",
       "size": 15,
       "weight": "semibold",
@@ -1774,61 +1680,21 @@
       "section": "teams"
     },
     {
-      "value": "E",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        584,
-        176,
-        792,
-        426
-      ],
-      "ink": [
-        [
-          681.5,
-          176,
-          694.5,
-          192
-        ]
-      ],
-      "section": "identity"
-    },
-    {
-      "value": "6 STAR OPERATOR",
-      "size": 20,
-      "weight": "semibold",
-      "box": [
-        563,
-        519,
-        813,
-        547
-      ],
-      "ink": [
-        [
-          563.0,
-          519,
-          728.0,
-          534
-        ]
-      ],
-      "section": "identity"
-    },
-    {
       "value": "Endministrator",
       "size": 37,
       "weight": "bold",
       "box": [
         560,
-        588,
+        556,
         813,
-        684
+        652
       ],
       "ink": [
         [
           560.0,
-          588,
+          556,
           808.0,
-          615
+          583
         ]
       ],
       "section": "identity"
@@ -1839,16 +1705,16 @@
       "weight": "semibold",
       "box": [
         598,
-        696,
+        664,
         813,
-        723
+        691
       ],
       "ink": [
         [
           598.0,
-          696,
+          664,
           683.0,
-          717
+          685
         ]
       ],
       "section": "identity"
@@ -1859,16 +1725,16 @@
       "weight": "semibold",
       "box": [
         598,
-        730,
+        698,
         813,
-        757
+        725
       ],
       "ink": [
         [
           598.0,
-          730,
+          698,
           658.0,
-          746
+          714
         ]
       ],
       "section": "identity"
@@ -1879,16 +1745,16 @@
       "weight": "semibold",
       "box": [
         598,
-        764,
+        732,
         813,
-        791
+        759
       ],
       "ink": [
         [
           598.0,
-          764,
+          732,
           665.0,
-          780
+          748
         ]
       ],
       "section": "identity"
@@ -1899,16 +1765,16 @@
       "weight": "semibold",
       "box": [
         568,
-        814,
-        800,
-        839
+        782,
+        679,
+        807
       ],
       "ink": [
         [
-          637.0,
-          814,
-          731.0,
-          833
+          576.5,
+          782,
+          670.5,
+          801
         ]
       ],
       "section": "identity"
@@ -1919,16 +1785,16 @@
       "weight": "semibold",
       "box": [
         563,
-        876,
+        844,
         813,
-        901
+        869
       ],
       "ink": [
         [
           563.0,
-          876,
+          844,
           679.0,
-          889
+          857
         ]
       ],
       "section": "identity"
@@ -1939,16 +1805,16 @@
       "weight": "semibold",
       "box": [
         591,
-        915,
+        883,
         682,
-        940
+        908
       ],
       "ink": [
         [
           591.0,
-          915,
+          883,
           614.0,
-          928
+          896
         ]
       ],
       "section": "identity"
@@ -1959,16 +1825,16 @@
       "weight": "bold",
       "box": [
         563,
-        947,
+        915,
         682,
-        984
+        952
       ],
       "ink": [
         [
           563.0,
-          947,
+          915,
           640.0,
-          971
+          939
         ]
       ],
       "section": "identity"
@@ -1979,16 +1845,16 @@
       "weight": "semibold",
       "box": [
         722,
-        915,
+        883,
         813,
-        940
+        908
       ],
       "ink": [
         [
           722.0,
-          915,
+          883,
           757.0,
-          928
+          896
         ]
       ],
       "section": "identity"
@@ -1999,16 +1865,176 @@
       "weight": "bold",
       "box": [
         694,
-        947,
+        915,
         813,
-        984
+        952
       ],
       "ink": [
         [
           694.0,
-          947,
+          915,
           738.0,
-          968
+          936
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "STR SUB",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        592,
+        974,
+        682,
+        997
+      ],
+      "ink": [
+        [
+          592.0,
+          974,
+          657.0,
+          986
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "123",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        591,
+        998,
+        682,
+        1025
+      ],
+      "ink": [
+        [
+          591.0,
+          998,
+          628.0,
+          1015
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "AGI MAIN",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        723,
+        974,
+        813,
+        997
+      ],
+      "ink": [
+        [
+          723.0,
+          974,
+          789.0,
+          986
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "140",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        722,
+        998,
+        813,
+        1025
+      ],
+      "ink": [
+        [
+          722.0,
+          998,
+          760.0,
+          1015
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "INT",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        592,
+        1024,
+        682,
+        1047
+      ],
+      "ink": [
+        [
+          592.0,
+          1024,
+          617.0,
+          1036
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "96",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        591,
+        1048,
+        682,
+        1075
+      ],
+      "ink": [
+        [
+          591.0,
+          1048,
+          617.0,
+          1065
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "WILL",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        723,
+        1024,
+        813,
+        1047
+      ],
+      "ink": [
+        [
+          723.0,
+          1024,
+          762.0,
+          1036
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "107",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        722,
+        1048,
+        813,
+        1075
+      ],
+      "ink": [
+        [
+          722.0,
+          1048,
+          758.0,
+          1065
         ]
       ],
       "section": "identity"
@@ -2529,7 +2555,7 @@
         1391,
         441,
         1444,
-        466
+        463
       ],
       "ink": [
         [
@@ -2543,20 +2569,20 @@
     },
     {
       "value": "Swordmancer Heavy Armor T1  \u00b7 Alternative",
-      "size": 19,
+      "size": 22,
       "weight": "semibold",
       "box": [
         1453,
         441,
         1860,
-        548
+        463
       ],
       "ink": [
         [
           1453.0,
           441,
-          1809.0,
-          458
+          1860.0,
+          462
         ]
       ],
       "section": "gear_sets"
@@ -3920,26 +3946,6 @@
       "section": "synergies"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        127,
-        1259,
-        181,
-        1313
-      ],
-      "ink": [
-        [
-          148.5,
-          1259,
-          159.5,
-          1275
-        ]
-      ],
-      "section": "synergies"
-    },
-    {
       "value": "Pogranichnik",
       "size": 12,
       "weight": "semibold",
@@ -4035,26 +4041,6 @@
           1316,
           472.5,
           1328
-        ]
-      ],
-      "section": "synergies"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        497,
-        1259,
-        551,
-        1313
-      ],
-      "ink": [
-        [
-          518.5,
-          1259,
-          529.5,
-          1275
         ]
       ],
       "section": "synergies"
@@ -4846,12 +4832,14 @@
         576
       ],
       "box": [
-        84,
-        181,
-        141,
-        238
+        81,
+        178,
+        144,
+        241
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "weapons",
@@ -4862,12 +4850,14 @@
         576
       ],
       "box": [
-        84,
-        260,
-        141,
-        317
+        81,
+        257,
+        144,
+        320
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "weapons",
@@ -4878,12 +4868,14 @@
         576
       ],
       "box": [
-        84,
-        339,
-        141,
-        396
+        81,
+        336,
+        144,
+        399
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "weapons",
@@ -4894,12 +4886,14 @@
         576
       ],
       "box": [
-        84,
-        418,
-        141,
-        475
+        81,
+        415,
+        144,
+        478
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "weapons",
@@ -4910,12 +4904,14 @@
         576
       ],
       "box": [
-        84,
-        497,
-        141,
-        554
+        81,
+        494,
+        144,
+        557
       ],
-      "available": true
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
     },
     {
       "section": "teams",
@@ -4931,7 +4927,9 @@
         173,
         760
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -4947,7 +4945,9 @@
         277,
         760
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -4963,7 +4963,9 @@
         381,
         760
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -4979,7 +4981,9 @@
         485,
         760
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -4995,7 +4999,9 @@
         173,
         865
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5011,7 +5017,9 @@
         277,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5027,7 +5035,9 @@
         381,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5043,7 +5053,9 @@
         485,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5059,7 +5071,9 @@
         173,
         970
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5075,7 +5089,9 @@
         277,
         970
       ],
-      "available": true
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
     },
     {
       "section": "teams",
@@ -5091,7 +5107,9 @@
         381,
         970
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5107,7 +5125,9 @@
         485,
         970
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5123,7 +5143,9 @@
         173,
         1075
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5139,7 +5161,9 @@
         277,
         1075
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5155,7 +5179,9 @@
         381,
         1075
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5171,7 +5197,25 @@
         485,
         1075
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        544,
+        86,
+        832,
+        509
+      ],
+      "available": true
     },
     {
       "section": "identity",
@@ -5183,9 +5227,9 @@
       ],
       "box": [
         563,
-        554,
+        525,
         582,
-        573
+        544
       ],
       "available": true
     },
@@ -5199,9 +5243,9 @@
       ],
       "box": [
         587,
-        554,
+        525,
         606,
-        573
+        544
       ],
       "available": true
     },
@@ -5215,9 +5259,9 @@
       ],
       "box": [
         611,
-        554,
+        525,
         630,
-        573
+        544
       ],
       "available": true
     },
@@ -5231,9 +5275,9 @@
       ],
       "box": [
         635,
-        554,
+        525,
         654,
-        573
+        544
       ],
       "available": true
     },
@@ -5247,9 +5291,9 @@
       ],
       "box": [
         659,
-        554,
+        525,
         678,
-        573
+        544
       ],
       "available": true
     },
@@ -5263,9 +5307,9 @@
       ],
       "box": [
         683,
-        554,
+        525,
         702,
-        573
+        544
       ],
       "available": true
     },
@@ -5279,9 +5323,9 @@
       ],
       "box": [
         563,
-        695,
+        663,
         587,
-        719
+        687
       ],
       "available": true
     },
@@ -5295,9 +5339,9 @@
       ],
       "box": [
         563,
-        729,
+        697,
         587,
-        753
+        721
       ],
       "available": true
     },
@@ -5311,9 +5355,9 @@
       ],
       "box": [
         563,
-        763,
+        731,
         587,
-        787
+        755
       ],
       "available": true
     },
@@ -5327,9 +5371,9 @@
       ],
       "box": [
         563,
-        916,
+        884,
         584,
-        937
+        905
       ],
       "available": true
     },
@@ -5343,9 +5387,73 @@
       ],
       "box": [
         694,
-        916,
+        884,
         715,
-        937
+        905
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        975,
+        585,
+        997
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        694,
+        975,
+        716,
+        997
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        1025,
+        585,
+        1047
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        694,
+        1025,
+        716,
+        1047
       ],
       "available": true
     },
@@ -5923,7 +6031,9 @@
         107,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "synergies",
@@ -5939,7 +6049,9 @@
         181,
         1313
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "synergies",
@@ -5955,7 +6067,9 @@
         255,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "synergies",
@@ -5971,7 +6085,9 @@
         329,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "synergies",
@@ -5987,7 +6103,9 @@
         403,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
     },
     {
       "section": "synergies",
@@ -6003,7 +6121,9 @@
         477,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "synergies",
@@ -6019,7 +6139,9 @@
         551,
         1313
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "damage",
@@ -6275,13 +6397,14 @@
     "14": 41,
     "15": 6,
     "16": 18,
-    "17": 18,
+    "17": 22,
     "18": 18,
-    "19": 5,
-    "20": 9,
+    "19": 4,
+    "20": 8,
     "21": 15,
-    "22": 12,
+    "22": 4,
     "23": 7,
+    "25": 4,
     "26": 1,
     "27": 2,
     "29": 1,
@@ -6289,23 +6412,12 @@
     "31": 2,
     "37": 1
   },
-  "missing_assets": [
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_card.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_full.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/rossi_icon.webp"
-  ],
+  "missing_assets": [],
   "source_url": "https://www.prydwen.gg/arknights-endfield/characters/endministrator",
-  "source_fetched_at": "2026-11-28T16:58:22.241825+00:00",
+  "source_fetched_at": "2026-11-28T18:00:00.120788+00:00",
   "enka_revision": "26b4ddcd045a1264d0a8ef3ef5a3a3e33cbe16ce",
   "enka_character": "chr_0002_endminm",
-  "placeholder_assets": [
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_card.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_full.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/rossi_icon.webp"
-  ],
+  "placeholder_assets": [],
+  "fallback_assets": [],
   "rotations_retained_in_data": 8
 }

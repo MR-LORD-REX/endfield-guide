@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-11-28T19:06:38.822771+00:00",
+  "errors": [
+    {
+      "character": "Mimino (light)",
+      "error": "BuildDataUnavailable: Mimino has no published core build data; pending sections: weapons, gear_sets"
+    },
+    {
+      "character": "Mimino (dark)",
+      "error": "BuildDataUnavailable: Mimino has no published core build data; pending sections: weapons, gear_sets"
+    }
+  ]
+}

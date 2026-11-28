@@ -10,7 +10,7 @@ from typing import Any
 from PIL import Image, ImageDraw, ImageOps
 from prydwen.games.endfield.models.builds import CharacterBuild, EquipmentRef
 
-from .data import AssetStore
+from .data import AssetStore, character_profile, enka_character
 from .surface import ACCENT, GOLD, MUTED, Box, Surface, Theme
 
 
@@ -73,11 +73,12 @@ class BuildCardRenderer:
         """Return a 1920 by 1440 RGB card with complete options and concise labels."""
         self.records = {}
         self.assets.missing.clear()
+        self.assets.placeholders.clear()
+        self.assets.fallbacks.clear()
         canvas = Surface(self.assets.root, theme=theme)
         options = piece_options(build)
-        avatar = self.enka.get("characters", {}).get(profile.get("enka_character"), {})
-        if avatar.get("name", "").casefold() != build.character.name.casefold():
-            avatar = {}
+        avatar = enka_character(build.character, self.enka)
+        profile = character_profile(profile, avatar)
         self.masthead(canvas)
         self.weapons(canvas, build, (28, 76, 528, 576))
         self.teams(canvas, build, (28, 592, 528, 1116))
@@ -128,7 +129,8 @@ class BuildCardRenderer:
             "source_fetched_at": build.source.fetched_at.isoformat(),
             "enka_revision": self.enka["revision"],
             "enka_character": avatar.get("canonical_id"),
-            "placeholder_assets": sorted(self.assets.missing),
+            "placeholder_assets": sorted(self.assets.placeholders),
+            "fallback_assets": self.assets.fallbacks.copy(),
             "rotations_retained_in_data": sum(len(team.rotations) for team in build.teams),
         }
         return canvas.image.convert("RGB")
@@ -148,7 +150,8 @@ class BuildCardRenderer:
         canvas.panel(box)
         canvas.heading(box, "Weapons", "All options  /  solo \u00b7 team", len(build.weapons))
         start_x, top, right, bottom = box
-        row_height = (bottom - top - 102) // max(1, len(build.weapons))
+        available_height = bottom - top - 102
+        row_height = min(available_height // 4, available_height // max(1, len(build.weapons)))
         density = min(1.0, row_height / 96)
         icon_size = max(28, round(76 * density))
         title_size = max(14, round(26 * density))
@@ -165,11 +168,7 @@ class BuildCardRenderer:
                 fill=MUTED,
             )
             tile = (icon_left, content_top, icon_left + icon_size, content_top + icon_size)
-            canvas.panel(tile, fill=canvas.recess, outline=canvas.recess, radius=8)
-            canvas.paste(
-                self.assets.entity(option.weapon),
-                (tile[0] + 3, tile[1] + 3, tile[2] - 3, tile[3] - 3),
-            )
+            canvas.item(self.assets.entity(option.weapon), tile, rarity=option.weapon.rarity or 0)
             text_left = icon_left + icon_size + 12
             value_right = right - 101
             title_top = content_top + max(0, (content_height - 60) // 2)
@@ -234,12 +233,14 @@ class BuildCardRenderer:
         canvas.panel(box)
         canvas.heading(box, "Teams", "All compositions  /  rotations separately", len(build.teams))
         start_x, top, right, bottom = box
-        row_height = (bottom - top - 104) // max(1, len(build.teams))
+        available_height = bottom - top - 104
+        row_height = min(available_height // 4, available_height // max(1, len(build.teams)))
         baseline_density = min(1.0, ((bottom - top - 104) // 4) / 118)
         for index, team in enumerate(build.teams):
             position_y = top + 99 + index * row_height
             members_left = start_x + 65
-            member_width = (right - members_left - 16) // max(1, len(team.members))
+            available_width = right - members_left - 16
+            member_width = min(available_width // 4, available_width // max(1, len(team.members)))
             density = min(baseline_density, row_height / 118, member_width / 82)
             portrait_size = max(22, round(64 * density))
             label_size = max(11, round(19 * density))
@@ -262,6 +263,7 @@ class BuildCardRenderer:
                         portrait_left + portrait_size,
                         content_top + portrait_size,
                     ),
+                    rarity=member.rarity or 0,
                 )
                 canvas.text(
                     (left, content_top + portrait_size + 2, left + member_width, position_y + row_height - 2),
@@ -290,9 +292,14 @@ class BuildCardRenderer:
         canvas.heading(box, "Gear sets", "Complete loadouts  /  grouped alternatives", len(build.gear_sets))
         start_x, top, right, bottom = box
         gap = 16
-        width = (right - start_x - 36 - gap * (len(build.gear_sets) - 1)) // max(1, len(build.gear_sets))
-        occupied = width * len(build.gear_sets) + gap * max(0, len(build.gear_sets) - 1)
-        first_left = start_x + (right - start_x - occupied) // 2
+        available_width = right - start_x - 36
+        column_width = (available_width - gap) // 2
+        default_piece_width = (column_width - 26) // 4
+        width = available_width if len(build.gear_sets) == 1 else min(
+            column_width,
+            (available_width - gap * max(0, len(build.gear_sets) - 1)) // max(1, len(build.gear_sets)),
+        )
+        first_left = start_x + 18
         for index, option in enumerate(build.gear_sets):
             left = first_left + index * (width + gap)
             edge = left + width
@@ -323,8 +330,8 @@ class BuildCardRenderer:
                     fill=ACCENT,
                     align="right",
                 )
-            piece_width = (width - 26) // max(1, len(option.pieces))
-            piece_density = min(1.0, piece_width / 150)
+            piece_width = min((width - 26) // 4, (width - 26) // max(1, len(option.pieces)))
+            piece_density = min(1.0, piece_width / 150, default_piece_width / 150)
             kit_number = 0
             if piece_width < 80:
                 row_height = 191 // max(1, len(option.pieces))
@@ -374,7 +381,7 @@ class BuildCardRenderer:
                     tile = (
                         position_x,
                         inner_top + 62,
-                        min(position_x + piece_width - 8, position_x + 112),
+                        position_x + min(piece_width - 8, default_piece_width - 8, 112),
                         inner_top + 143,
                     )
                     canvas.panel(
@@ -415,17 +422,9 @@ class BuildCardRenderer:
                     )
             canvas.line(left + 13, inner_top + 258, edge - 13)
             cursor = inner_top + 271
-            alternative_height = max(25, (bottom - 28 - cursor) // max(1, len(option.alternatives)))
+            alternatives = []
             for number, alternative in enumerate(option.alternatives, start=1):
-                alternative_top = cursor + (number - 1) * alternative_height
                 reference = f"A{index + 1}.{number}"
-                canvas.text(
-                    (left + 13, alternative_top, left + 66, alternative_top + min(25, alternative_height)),
-                    reference,
-                    max(12, min(18, round(18 * min(1, alternative_height / 50)))),
-                    fill=ACCENT,
-                    weight="bold",
-                )
                 label = " + ".join(short_piece(piece.name) for piece in alternative.pieces)
                 prose = " ".join(block.text or "" for block in alternative.explanation)
                 condition = (
@@ -437,12 +436,38 @@ class BuildCardRenderer:
                     if "Ultimate Gain Efficiency" in prose or "Energy" in prose
                     else "Alternative"
                 )
-                used = canvas.text(
-                    (left + 75, alternative_top, edge - 14, alternative_top + alternative_height),
-                    label + "  \u00b7 " + condition,
-                    max(12, min(19, round(19 * min(1, alternative_height / 55)))),
-                    minimum=max(8, round(10 * min(1, alternative_height / 55))),
-                    max_lines=4,
+                alternatives.append((reference, label + "  \u00b7 " + condition, alternative, condition))
+            text_width = edge - left - 89
+            available_height = bottom - 28 - cursor
+            alternative_size = 22
+            while alternatives and alternative_size >= 8:
+                alternative_gap = max(2, round(10 * alternative_size / 22))
+                heights = [
+                    canvas.text_height(label, text_width, alternative_size)
+                    for _, label, _, _ in alternatives
+                ]
+                if all(height is not None for height in heights):
+                    total_height = sum(heights) + alternative_gap * (len(heights) - 1)
+                    if total_height <= available_height:
+                        break
+                alternative_size -= 1
+            if alternatives and alternative_size < 8:
+                raise ValueError(f"Gear alternatives cannot fit in the {option.name} loadout")
+            for reference, label, alternative, condition in alternatives:
+                alternative_height = canvas.text_height(label, text_width, alternative_size)
+                canvas.text(
+                    (left + 13, cursor, left + 66, cursor + alternative_height),
+                    reference,
+                    min(18, alternative_size),
+                    fill=ACCENT,
+                    weight="bold",
+                    minimum=8,
+                    max_lines=1,
+                )
+                canvas.text(
+                    (left + 75, cursor, edge - 14, cursor + alternative_height),
+                    label,
+                    alternative_size,
                 )
                 self.record(
                     "alternatives",
@@ -456,7 +481,7 @@ class BuildCardRenderer:
                     self.record(
                         "alternative_pieces", {"reference": reference, "identifier": piece.identifier}
                     )
-                cursor += max(0, alternative_height - used)
+                cursor += alternative_height + alternative_gap
             self.record("sets", {"index": index + 1, "name": option.name})
 
     def pieces(self, canvas: Surface, options: list[PieceOption], box: Box) -> None:
@@ -486,7 +511,7 @@ class BuildCardRenderer:
             subcolumn_gap = 6
             cell_width = (width - subcolumn_gap * (subcolumns - 1)) // subcolumns
             rows = max(1, (len(entries) + subcolumns - 1) // subcolumns)
-            row_height = available_height // rows
+            row_height = min(available_height // 5, available_height // rows)
             density = min(baseline_density, row_height / 76, cell_width / 175)
             icon_size = max(16, round(45 * density))
             name_size = max(9, round(21 * density))
@@ -569,7 +594,7 @@ class BuildCardRenderer:
                         max_lines=1,
                     )
                 if index < len(entries) - 1:
-                    canvas.line(left, position_y + row_height - 1, edge, canvas.palette["subtle_line"])
+                    canvas.line(left, row_top + row_height - 1, edge, canvas.palette["subtle_line"])
                 self.record(
                     "pieces",
                     {
@@ -594,21 +619,18 @@ class BuildCardRenderer:
                 fill=canvas.palette["hero_line"],
                 width=1,
             )
-        hero = self.assets.entity(build.character, "portrait") or self.assets.entity(build.character, "card")
+        hero = self.assets.entity(build.character, "portrait", "card")
         if hero is not None:
             hero = ImageOps.fit(hero, (right - start_x, 423), Image.Resampling.LANCZOS, centering=(0.5, 0.5))
             canvas.paste(hero, (start_x, top + 10, right, top + 433))
         else:
             canvas.placeholder((start_x + 40, top + 100, right - 40, top + 350), build.character.name)
         left, edge = start_x + 19, right - 19
-        canvas.text(
-            (left, top + 443, edge, top + 471), f"{build.character.rarity} STAR OPERATOR", 20, fill=MUTED
-        )
         star = self.assets.icon("rarity", "star")
         for index in range(build.character.rarity or 0):
-            canvas.paste(star, (left + index * 24, top + 478, left + index * 24 + 19, top + 497), tint=GOLD)
+            canvas.paste(star, (left + index * 24, top + 449, left + index * 24 + 19, top + 468), tint=GOLD)
         canvas.text(
-            (left - 3, top + 512, edge, top + 608),
+            (left - 3, top + 480, edge, top + 576),
             build.character.name,
             94,
             weight="bold",
@@ -629,15 +651,18 @@ class BuildCardRenderer:
             ),
         ]
         for index, (category, icon, label) in enumerate(details):
-            position_y = top + 619 + index * 34
+            position_y = top + 587 + index * 34
             canvas.paste(
                 self.assets.icon(category, icon), (left, position_y, left + 24, position_y + 24), tint=ACCENT
             )
             canvas.text(
                 (left + 35, position_y + 1, edge, position_y + 28), label or "Unknown", 23, weight="semibold"
             )
-        position_y = top + 728
-        rating_width = (edge - left - 8) // max(1, len(build.review.ratings))
+        position_y = top + 696
+        rating_width = min(
+            (edge - left - 8) // 2,
+            (edge - left - 8 * max(0, len(build.review.ratings) - 1)) // max(1, len(build.review.ratings)),
+        )
         for index, rating in enumerate(build.review.ratings):
             position_x = left + index * (rating_width + 8)
             canvas.panel(
@@ -655,9 +680,9 @@ class BuildCardRenderer:
                 max_lines=1,
             )
             self.record("ratings", {"role": rating.role, "tier": rating.tier})
-        canvas.line(left, top + 785, edge, canvas.palette["identity_line"])
+        canvas.line(left, top + 753, edge, canvas.palette["identity_line"])
         level = profile.get("level", 90)
-        canvas.text((left, top + 800, edge, top + 825), f"BASE  /  LV. {level}", 19, fill=MUTED)
+        canvas.text((left, top + 768, edge, top + 793), f"BASE  /  LV. {level}", 19, fill=MUTED)
         base_stats = []
         if avatar.get("base_hp_by_level") and len(avatar["base_hp_by_level"]) >= level:
             base_stats.append(("hp", "HP", avatar["base_hp_by_level"][level - 1]))
@@ -668,23 +693,23 @@ class BuildCardRenderer:
             position_x = left + index * (half_width + 12)
             canvas.paste(
                 self.assets.icon("stats", icon),
-                (position_x, top + 840, position_x + 21, top + 861),
+                (position_x, top + 808, position_x + 21, top + 829),
                 tint=MUTED,
             )
             canvas.text(
-                (position_x + 28, top + 839, position_x + half_width, top + 864), label, 19, fill=MUTED
+                (position_x + 28, top + 807, position_x + half_width, top + 832), label, 19, fill=MUTED
             )
             canvas.text(
-                (position_x, top + 871, position_x + half_width, top + 908),
+                (position_x, top + 839, position_x + half_width, top + 876),
                 f"{int(value):,}",
                 31,
                 weight="bold",
             )
-        canvas.line(left, top + 918, edge, canvas.palette["identity_line"])
+        canvas.line(left, top + 886, edge, canvas.palette["identity_line"])
         attributes = profile.get("attributes", [])
         for index, attribute in enumerate(attributes[:4]):
             position_x = left + (index % 2) * (half_width + 12)
-            position_y = top + 930 + (index // 2) * 50
+            position_y = top + 898 + (index // 2) * 50
             color = GOLD if attribute["primary"] else ACCENT if attribute["secondary"] else MUTED
             canvas.paste(
                 self.assets.icon("stats", attribute["label"].lower()),
@@ -733,6 +758,7 @@ class BuildCardRenderer:
                     left + (width + portrait_size) // 2,
                     portrait_top + portrait_size,
                 ),
+                rarity=synergy.character.rarity or 0,
             )
             canvas.text(
                 (left, portrait_top + portrait_size + 3, left + width, top + 92 + (row + 1) * row_height - 2),
@@ -750,7 +776,7 @@ class BuildCardRenderer:
         canvas.panel(box)
         canvas.heading(box, "Potentials", "Cumulative solo  /  team")
         start_x, top, right, _ = box
-        width = (right - start_x - 26) // max(1, len(build.potentials))
+        width = (right - start_x - 26) // max(5, len(build.potentials))
         baseline_width = (right - start_x - 26) // 5
         baseline_density = min(1.0, baseline_width / 104)
         density = min(baseline_density, width / 104)
@@ -904,11 +930,10 @@ class BuildCardRenderer:
             "Ultimate": "Ultimate",
         }
         skill_rows = [max(1, (len(priority.skills) + 3) // 4) for priority in build.skill_priority]
-        row_height = (bottom - top - 102) // max(1, sum(skill_rows))
+        row_height = min(112, (bottom - top - 102) // max(1, sum(skill_rows)))
         cursor = top + 91
         for priority, rows in zip(build.skill_priority, skill_rows, strict=True):
-            count = len(priority.skills)
-            columns = min(4, max(1, count))
+            columns = 4
             cell_width = (right - start_x - 24) // columns
             density = min(1.0, row_height / 112, cell_width / 96)
             icon_size = max(12, min(round(60 * density), row_height - 24))

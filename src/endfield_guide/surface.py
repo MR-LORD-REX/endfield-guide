@@ -7,7 +7,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFont, ImageOps
 
 INK = "#1E3330"
 MUTED = "#60726C"
@@ -15,6 +15,7 @@ ACCENT = "#197B6D"
 LINE = "#D5DFD7"
 RECESS = "#EFF3EC"
 GOLD = "#A87B21"
+RARITY_COLORS = {6: "#F18A43", 5: "#E7B947", 4: "#A17CDF", 3: "#68A4D6"}
 Box = tuple[int, int, int, int]
 Theme = Literal["light", "dark"]
 
@@ -36,6 +37,7 @@ PALETTES = {
         "item_tile": "#E9EEE6",
         "rating_tile": "#FAFCF7",
         "identity_line": "#CAD7C3",
+        "icon_tile": "#253D35",
     },
     "dark": {
         "background": "#101917",
@@ -54,6 +56,7 @@ PALETTES = {
         "item_tile": "#2A3932",
         "rating_tile": "#26352E",
         "identity_line": "#405044",
+        "icon_tile": "#30483F",
     },
 }
 
@@ -62,6 +65,23 @@ PALETTES = {
 def font(root: Path, size: int, weight: str) -> ImageFont.FreeTypeFont:
     """Use the Barlow type family already bundled with the character-card references."""
     return ImageFont.truetype(str(root / "assets/fonts" / f"barlow-{weight}.ttf"), size)
+
+
+def _wrap_text(face: ImageFont.FreeTypeFont, text: str, width: int) -> list[str] | None:
+    wrapped = []
+    for paragraph in text.splitlines() or [""]:
+        current = ""
+        for word in paragraph.split():
+            if face.getlength(word) > width:
+                return None
+            candidate = f"{current} {word}".strip()
+            if current and face.getlength(candidate) > width:
+                wrapped.append(current)
+                current = word
+            else:
+                current = candidate
+        wrapped.append(current)
+    return wrapped
 
 
 class Surface:
@@ -162,6 +182,13 @@ class Surface:
             width=1,
         )
 
+    def text_height(
+        self, value: object, width: int, size: int = 22, *, weight: str = "semibold"
+    ) -> int | None:
+        """Measure wrapped text at its default size before considering compression."""
+        wrapped = _wrap_text(font(self.root, size, weight), str(value), width)
+        return (len(wrapped) - 1) * math.ceil(size * 1.18) + size if wrapped else None
+
     def text(
         self,
         box: Box,
@@ -181,25 +208,14 @@ class Surface:
         lower = size if minimum is None else minimum
         while size >= lower:
             face = font(self.root, size, weight)
-            wrapped = []
-            too_wide = False
-            for paragraph in text.splitlines() or [""]:
-                current = ""
-                for word in paragraph.split():
-                    if face.getlength(word) > right - start_x:
-                        too_wide = True
-                    candidate = f"{current} {word}".strip()
-                    if current and face.getlength(candidate) > right - start_x:
-                        wrapped.append(current)
-                        current = word
-                    else:
-                        current = candidate
-                wrapped.append(current)
+            wrapped = _wrap_text(face, text, right - start_x)
+            if wrapped is None:
+                size -= 1
+                continue
             leading = math.ceil(size * 1.18)
             height = (len(wrapped) - 1) * leading + size
             if (
-                not too_wide
-                and height <= bottom - start_y
+                height <= bottom - start_y
                 and (max_lines is None or len(wrapped) <= max_lines)
             ):
                 break
@@ -261,27 +277,52 @@ class Surface:
             image, (box[0] + (width - image.width) // 2, box[1] + (height - image.height) // 2)
         )
 
-    def portrait(self, source: Image.Image | None, box: Box) -> None:
-        """Clip a source portrait to a rounded square."""
+    def item(
+        self, source: Image.Image | None, box: Box, *, rarity: int = 0, portrait: bool = False
+    ) -> None:
+        """Use the Endfield Cards rarity colors and gradient behind an item or portrait."""
         self.image_records.append(
             {
                 "section": self.active_region[0],
                 "region": self.active_region[1],
                 "box": box,
                 "available": source is not None,
+                "rarity": rarity,
+                "rarity_color": RARITY_COLORS.get(rarity, "#697280"),
             }
         )
-        if source is None:
-            self.placeholder(box, "?")
-            return
         width, height = box[2] - box[0], box[3] - box[1]
-        image = ImageOps.fit(source, (width, height), Image.Resampling.LANCZOS).convert("RGBA")
-        mask = Image.new("L", image.size)
+        tile = Image.new("RGBA", (width, height))
+        tile_draw = ImageDraw.Draw(tile)
+        top = (45, 51, 61)
+        rare = ImageColor.getrgb(RARITY_COLORS.get(rarity, "#697280"))
+        low = tuple(int(start + (end - start) * 0.44) for start, end in zip(top, rare, strict=True))
+        for position_y in range(height):
+            blend = (position_y / max(1, height - 1)) ** 1.8
+            color = tuple(int(start + (end - start) * blend) for start, end in zip(top, low, strict=True))
+            tile_draw.line((0, position_y, width, position_y), fill=color)
+        if source is not None:
+            image = source.convert("RGBA")
+            inner_size = (max(1, width - 6), max(1, height - 6))
+            if portrait:
+                image = ImageOps.fit(image, inner_size, Image.Resampling.LANCZOS)
+            else:
+                bounds = image.getchannel("A").point(lambda alpha: 255 if alpha > 16 else 0).getbbox()
+                if bounds:
+                    image = image.crop(bounds)
+                image = ImageOps.contain(image, inner_size, Image.Resampling.LANCZOS)
+            tile.alpha_composite(image, ((width - image.width) // 2, (height - image.height) // 2))
+        tile_draw.rectangle((0, height - 3, width, height), fill=rare)
+        mask = Image.new("L", tile.size)
         ImageDraw.Draw(mask).rounded_rectangle((0, 0, width - 1, height - 1), radius=9, fill=255)
-        tile = Image.new("RGBA", image.size, self.recess)
-        tile.alpha_composite(image)
         tile.putalpha(mask)
         self.image.alpha_composite(tile, box[:2])
+        if source is None:
+            self.placeholder((box[0] + 3, box[1] + 3, box[2] - 3, box[3] - 3), "?")
+
+    def portrait(self, source: Image.Image | None, box: Box, *, rarity: int = 0) -> None:
+        """Clip the face to a rounded square with a visible rarity background and edge."""
+        self.item(source, box, rarity=rarity, portrait=True)
 
     def heading(self, box: Box, title: str, detail: str, count: int | None = None) -> None:
         """Use a bold title and a brief source-oriented subtitle."""
@@ -300,13 +341,11 @@ class Surface:
             )
 
     def icon_tile(self, source: Image.Image | None, box: Box) -> None:
-        """Put the original light game glyph on the dark tile used in the reference cards."""
-        self.panel(box, fill=self.ink, outline=self.ink, radius=9)
+        """Keep light game glyphs legible on a dark tile in either theme."""
+        background = self.palette["icon_tile"]
+        self.panel(box, fill=background, outline=background, radius=9)
         inner = (box[0] + 6, box[1] + 6, box[2] - 6, box[3] - 6)
-        if source is None:
-            self.placeholder(inner, "?")
-        else:
-            self.paste(source, inner)
+        self.paste(source, inner)
 
     def placeholder(self, box: Box, label: str) -> None:
         """Draw a stable fallback tile when an optional source icon is unavailable."""

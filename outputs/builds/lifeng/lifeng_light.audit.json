@@ -17,7 +17,7 @@
     "potentials": 5,
     "slices": 6,
     "skills": 4,
-    "attributes": 0,
+    "attributes": 4,
     "ratings": 1
   },
   "drawn_counts": {
@@ -33,7 +33,7 @@
     "potentials": 5,
     "slices": 6,
     "skills": 4,
-    "attributes": 0,
+    "attributes": 4,
     "ratings": 1
   },
   "records": {
@@ -175,6 +175,32 @@
       {
         "role": "Enabler",
         "tier": "T1"
+      }
+    ],
+    "attributes": [
+      {
+        "label": "Strength",
+        "value": "123",
+        "primary": false,
+        "secondary": true
+      },
+      {
+        "label": "Agility",
+        "value": "132",
+        "primary": true,
+        "secondary": false
+      },
+      {
+        "label": "Intellect",
+        "value": "115",
+        "primary": false,
+        "secondary": false
+      },
+      {
+        "label": "Will",
+        "value": "117",
+        "primary": false,
+        "secondary": false
       }
     ],
     "loadout_pieces": [
@@ -1196,26 +1222,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        703,
-        173,
-        760
-      ],
-      "ink": [
-        [
-          139.0,
-          703,
-          150.0,
-          719
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Endministrator",
       "size": 15,
       "weight": "semibold",
@@ -1231,26 +1237,6 @@
           762,
           195.0,
           773
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        220,
-        703,
-        277,
-        760
-      ],
-      "ink": [
-        [
-          243.0,
-          703,
-          254.0,
-          719
         ]
       ],
       "section": "teams"
@@ -1331,26 +1317,6 @@
           833,
           72.0,
           849
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        808,
-        173,
-        865
-      ],
-      "ink": [
-        [
-          139.0,
-          808,
-          150.0,
-          824
         ]
       ],
       "section": "teams"
@@ -1456,26 +1422,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        913,
-        173,
-        970
-      ],
-      "ink": [
-        [
-          139.0,
-          913,
-          150.0,
-          929
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Lifeng",
       "size": 17,
       "weight": "semibold",
@@ -1491,26 +1437,6 @@
           972,
           168.5,
           987
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        220,
-        913,
-        277,
-        970
-      ],
-      "ink": [
-        [
-          243.0,
-          913,
-          254.0,
-          929
         ]
       ],
       "section": "teams"
@@ -1596,26 +1522,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        116,
-        1018,
-        173,
-        1075
-      ],
-      "ink": [
-        [
-          139.0,
-          1018,
-          150.0,
-          1034
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Lifeng",
       "size": 17,
       "weight": "semibold",
@@ -1631,26 +1537,6 @@
           1077,
           168.5,
           1092
-        ]
-      ],
-      "section": "teams"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        220,
-        1018,
-        277,
-        1075
-      ],
-      "ink": [
-        [
-          243.0,
-          1018,
-          254.0,
-          1034
         ]
       ],
       "section": "teams"
@@ -1696,26 +1582,6 @@
       "section": "teams"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        428,
-        1018,
-        485,
-        1075
-      ],
-      "ink": [
-        [
-          451.0,
-          1018,
-          462.0,
-          1034
-        ]
-      ],
-      "section": "teams"
-    },
-    {
       "value": "Endministrator",
       "size": 15,
       "weight": "semibold",
@@ -1736,61 +1602,21 @@
       "section": "teams"
     },
     {
-      "value": "L",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        584,
-        176,
-        792,
-        426
-      ],
-      "ink": [
-        [
-          681.5,
-          176,
-          694.5,
-          192
-        ]
-      ],
-      "section": "identity"
-    },
-    {
-      "value": "6 STAR OPERATOR",
-      "size": 20,
-      "weight": "semibold",
-      "box": [
-        563,
-        519,
-        813,
-        547
-      ],
-      "ink": [
-        [
-          563.0,
-          519,
-          728.0,
-          534
-        ]
-      ],
-      "section": "identity"
-    },
-    {
       "value": "Lifeng",
       "size": 88,
       "weight": "bold",
       "box": [
         560,
-        588,
+        556,
         813,
-        684
+        652
       ],
       "ink": [
         [
           560.0,
-          588,
+          556,
           811.0,
-          669
+          637
         ]
       ],
       "section": "identity"
@@ -1801,16 +1627,16 @@
       "weight": "semibold",
       "box": [
         598,
-        696,
+        664,
         813,
-        723
+        691
       ],
       "ink": [
         [
           598.0,
-          696,
+          664,
           683.0,
-          717
+          685
         ]
       ],
       "section": "identity"
@@ -1821,16 +1647,16 @@
       "weight": "semibold",
       "box": [
         598,
-        730,
+        698,
         813,
-        757
+        725
       ],
       "ink": [
         [
           598.0,
-          730,
+          698,
           658.0,
-          746
+          714
         ]
       ],
       "section": "identity"
@@ -1841,16 +1667,16 @@
       "weight": "semibold",
       "box": [
         598,
-        764,
+        732,
         813,
-        791
+        759
       ],
       "ink": [
         [
           598.0,
-          764,
+          732,
           683.0,
-          780
+          748
         ]
       ],
       "section": "identity"
@@ -1861,16 +1687,16 @@
       "weight": "semibold",
       "box": [
         568,
-        814,
-        800,
-        839
+        782,
+        679,
+        807
       ],
       "ink": [
         [
-          638.5,
-          814,
-          729.5,
-          829
+          578.0,
+          782,
+          669.0,
+          797
         ]
       ],
       "section": "identity"
@@ -1881,16 +1707,16 @@
       "weight": "semibold",
       "box": [
         563,
-        876,
+        844,
         813,
-        901
+        869
       ],
       "ink": [
         [
           563.0,
-          876,
+          844,
           679.0,
-          889
+          857
         ]
       ],
       "section": "identity"
@@ -1901,16 +1727,16 @@
       "weight": "semibold",
       "box": [
         591,
-        915,
+        883,
         682,
-        940
+        908
       ],
       "ink": [
         [
           591.0,
-          915,
+          883,
           614.0,
-          928
+          896
         ]
       ],
       "section": "identity"
@@ -1921,16 +1747,16 @@
       "weight": "bold",
       "box": [
         563,
-        947,
+        915,
         682,
-        984
+        952
       ],
       "ink": [
         [
           563.0,
-          947,
+          915,
           640.0,
-          971
+          939
         ]
       ],
       "section": "identity"
@@ -1941,16 +1767,16 @@
       "weight": "semibold",
       "box": [
         722,
-        915,
+        883,
         813,
-        940
+        908
       ],
       "ink": [
         [
           722.0,
-          915,
+          883,
           757.0,
-          928
+          896
         ]
       ],
       "section": "identity"
@@ -1961,16 +1787,176 @@
       "weight": "bold",
       "box": [
         694,
-        947,
+        915,
         813,
-        984
+        952
       ],
       "ink": [
         [
           694.0,
-          947,
+          915,
           739.0,
-          968
+          936
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "STR SUB",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        592,
+        974,
+        682,
+        997
+      ],
+      "ink": [
+        [
+          592.0,
+          974,
+          657.0,
+          986
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "123",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        591,
+        998,
+        682,
+        1025
+      ],
+      "ink": [
+        [
+          591.0,
+          998,
+          628.0,
+          1015
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "AGI MAIN",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        723,
+        974,
+        813,
+        997
+      ],
+      "ink": [
+        [
+          723.0,
+          974,
+          789.0,
+          986
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "132",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        722,
+        998,
+        813,
+        1025
+      ],
+      "ink": [
+        [
+          722.0,
+          998,
+          759.0,
+          1015
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "INT",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        592,
+        1024,
+        682,
+        1047
+      ],
+      "ink": [
+        [
+          592.0,
+          1024,
+          617.0,
+          1036
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "115",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        591,
+        1048,
+        682,
+        1075
+      ],
+      "ink": [
+        [
+          591.0,
+          1048,
+          622.0,
+          1065
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "WILL",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        723,
+        1024,
+        813,
+        1047
+      ],
+      "ink": [
+        [
+          723.0,
+          1024,
+          762.0,
+          1036
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "117",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        722,
+        1048,
+        813,
+        1075
+      ],
+      "ink": [
+        [
+          722.0,
+          1048,
+          753.0,
+          1065
         ]
       ],
       "section": "identity"
@@ -4016,26 +4002,6 @@
       "section": "synergies"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        81,
-        1259,
-        135,
-        1313
-      ],
-      "ink": [
-        [
-          102.5,
-          1259,
-          113.5,
-          1275
-        ]
-      ],
-      "section": "synergies"
-    },
-    {
       "value": "Endministrator",
       "size": 18,
       "weight": "semibold",
@@ -4051,26 +4017,6 @@
           1316,
           169.0,
           1328
-        ]
-      ],
-      "section": "synergies"
-    },
-    {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        211,
-        1259,
-        265,
-        1313
-      ],
-      "ink": [
-        [
-          232.5,
-          1259,
-          243.5,
-          1275
         ]
       ],
       "section": "synergies"
@@ -4843,7 +4789,7 @@
         1478,
         1286,
         1547,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4863,7 +4809,7 @@
         1549,
         1286,
         1576,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4876,26 +4822,6 @@
       "section": "priority"
     },
     {
-      "value": "?",
-      "size": 22,
-      "weight": "semibold",
-      "box": [
-        1604,
-        1229,
-        1652,
-        1277
-      ],
-      "ink": [
-        [
-          1622.5,
-          1229,
-          1633.5,
-          1245
-        ]
-      ],
-      "section": "priority"
-    },
-    {
       "value": "Ultimate",
       "size": 18,
       "weight": "semibold",
@@ -4903,7 +4829,7 @@
         1578,
         1286,
         1647,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4923,7 +4849,7 @@
         1649,
         1286,
         1676,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4943,7 +4869,7 @@
         1678,
         1286,
         1747,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4963,7 +4889,7 @@
         1749,
         1286,
         1776,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -4983,7 +4909,7 @@
         1778,
         1286,
         1876,
-        1375
+        1333
       ],
       "ink": [
         [
@@ -5082,12 +5008,14 @@
         576
       ],
       "box": [
-        84,
-        184,
-        154,
-        254
+        81,
+        181,
+        157,
+        257
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "weapons",
@@ -5098,12 +5026,14 @@
         576
       ],
       "box": [
-        84,
-        283,
-        154,
-        353
+        81,
+        280,
+        157,
+        356
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "weapons",
@@ -5114,12 +5044,14 @@
         576
       ],
       "box": [
-        84,
-        382,
-        154,
-        452
+        81,
+        379,
+        157,
+        455
       ],
-      "available": true
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
     },
     {
       "section": "weapons",
@@ -5130,12 +5062,14 @@
         576
       ],
       "box": [
-        84,
-        481,
-        154,
-        551
+        81,
+        478,
+        157,
+        554
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5151,7 +5085,9 @@
         173,
         760
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5167,7 +5103,9 @@
         277,
         760
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5183,7 +5121,9 @@
         381,
         760
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5199,7 +5139,9 @@
         485,
         760
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5215,7 +5157,9 @@
         173,
         865
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5231,7 +5175,9 @@
         277,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5247,7 +5193,9 @@
         381,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5263,7 +5211,9 @@
         485,
         865
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5279,7 +5229,9 @@
         173,
         970
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5295,7 +5247,9 @@
         277,
         970
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5311,7 +5265,9 @@
         381,
         970
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5327,7 +5283,9 @@
         485,
         970
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5343,7 +5301,9 @@
         173,
         1075
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5359,7 +5319,9 @@
         277,
         1075
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "teams",
@@ -5375,7 +5337,9 @@
         381,
         1075
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "teams",
@@ -5391,7 +5355,25 @@
         485,
         1075
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        544,
+        86,
+        832,
+        509
+      ],
+      "available": true
     },
     {
       "section": "identity",
@@ -5403,9 +5385,9 @@
       ],
       "box": [
         563,
-        554,
+        525,
         582,
-        573
+        544
       ],
       "available": true
     },
@@ -5419,9 +5401,9 @@
       ],
       "box": [
         587,
-        554,
+        525,
         606,
-        573
+        544
       ],
       "available": true
     },
@@ -5435,9 +5417,9 @@
       ],
       "box": [
         611,
-        554,
+        525,
         630,
-        573
+        544
       ],
       "available": true
     },
@@ -5451,9 +5433,9 @@
       ],
       "box": [
         635,
-        554,
+        525,
         654,
-        573
+        544
       ],
       "available": true
     },
@@ -5467,9 +5449,9 @@
       ],
       "box": [
         659,
-        554,
+        525,
         678,
-        573
+        544
       ],
       "available": true
     },
@@ -5483,9 +5465,9 @@
       ],
       "box": [
         683,
-        554,
+        525,
         702,
-        573
+        544
       ],
       "available": true
     },
@@ -5499,9 +5481,9 @@
       ],
       "box": [
         563,
-        695,
+        663,
         587,
-        719
+        687
       ],
       "available": true
     },
@@ -5515,9 +5497,9 @@
       ],
       "box": [
         563,
-        729,
+        697,
         587,
-        753
+        721
       ],
       "available": true
     },
@@ -5531,9 +5513,9 @@
       ],
       "box": [
         563,
-        763,
+        731,
         587,
-        787
+        755
       ],
       "available": true
     },
@@ -5547,9 +5529,9 @@
       ],
       "box": [
         563,
-        916,
+        884,
         584,
-        937
+        905
       ],
       "available": true
     },
@@ -5563,9 +5545,73 @@
       ],
       "box": [
         694,
-        916,
+        884,
         715,
-        937
+        905
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        975,
+        585,
+        997
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        694,
+        975,
+        716,
+        997
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        1025,
+        585,
+        1047
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        694,
+        1025,
+        716,
+        1047
       ],
       "available": true
     },
@@ -6223,7 +6269,9 @@
         135,
         1313
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "synergies",
@@ -6239,7 +6287,9 @@
         265,
         1313
       ],
-      "available": false
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "synergies",
@@ -6255,7 +6305,9 @@
         395,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
     },
     {
       "section": "synergies",
@@ -6271,7 +6323,9 @@
         525,
         1313
       ],
-      "available": true
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
     },
     {
       "section": "potentials",
@@ -6381,6 +6435,22 @@
         1504,
         1229,
         1552,
+        1277
+      ],
+      "available": true
+    },
+    {
+      "section": "priority",
+      "region": [
+        1466,
+        1132,
+        1892,
+        1388
+      ],
+      "box": [
+        1604,
+        1229,
+        1652,
         1277
       ],
       "available": true
@@ -6527,13 +6597,14 @@
     "14": 50,
     "15": 10,
     "16": 11,
-    "17": 17,
+    "17": 21,
     "18": 16,
     "19": 4,
-    "20": 22,
+    "20": 21,
     "21": 12,
-    "22": 15,
+    "22": 3,
     "23": 7,
+    "25": 4,
     "26": 9,
     "27": 2,
     "29": 1,
@@ -6541,25 +6612,12 @@
     "31": 2,
     "88": 1
   },
-  "missing_assets": [
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_card.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_full.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
-    "https://enka.network/ui/ef/skillicon/icon_ultimate_skill_lifeng_01.png"
-  ],
+  "missing_assets": [],
   "source_url": "https://www.prydwen.gg/arknights-endfield/characters/lifeng",
-  "source_fetched_at": "2026-11-28T16:58:25.253663+00:00",
+  "source_fetched_at": "2026-11-28T17:58:40.850694+00:00",
   "enka_revision": "26b4ddcd045a1264d0a8ef3ef5a3a3e33cbe16ce",
   "enka_character": "chr_0015_lifeng",
-  "placeholder_assets": [
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_card.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_full.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_icon.webp",
-    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
-    "https://enka.network/ui/ef/skillicon/icon_ultimate_skill_lifeng_01.png"
-  ],
+  "placeholder_assets": [],
+  "fallback_assets": [],
   "rotations_retained_in_data": 3
 }

@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 from datetime import UTC, datetime
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -23,7 +24,7 @@ from skport import ClientConfig
 from skport.assets import AssetManager, enka_image
 from skport.transport import Transport
 
-from .data import AssetStore
+from .data import AssetStore, enka_character
 from .model.builds import BuildCardImage, BuildCharacter, BuildMetadata
 from .render import BuildCardRenderer
 from .surface import Theme
@@ -53,22 +54,24 @@ class BuildDataUnavailable(ValueError):
     """A Prydwen index entry exists but its core guide data is not published yet."""
 
 
-def _image_urls(value: Any) -> set[str]:
+def _image_urls(value: Any, enka: dict[str, Any] | None = None) -> set[str]:
     """Collect source-backed image references from a Pydantic JSON payload."""
     result: set[str] = set()
     if isinstance(value, dict):
         if isinstance(value.get("url"), str) and value.get("alt") is not None:
             result.add(value["url"])
+        if enka and "assets" in value and "name" in value:
+            result.update(enka_character(value, enka).get("images", {}).values())
         for child in value.values():
-            result.update(_image_urls(child))
+            result.update(_image_urls(child, enka))
     elif isinstance(value, list):
         for child in value:
-            result.update(_image_urls(child))
+            result.update(_image_urls(child, enka))
     return result
 
 
 def _enka_index(snapshot: Any) -> dict[str, Any]:
-    """Build the compact character-to-skill-icon index from one verified snapshot."""
+    """Index canonical character artwork and skills from one verified snapshot."""
     english = snapshot.table("locs").get("en", {})
     characters: dict[str, dict[str, Any]] = {}
     for avatar_id, avatar in snapshot.table("avatars").items():
@@ -85,9 +88,16 @@ def _enka_index(snapshot: Any) -> dict[str, Any]:
             "name": name,
             "avatar_id": avatar_id,
             "canonical_id": identifier,
+            "images": {
+                "icon": enka_image(f"charremoteicon/icon_{identifier}.png"),
+                "portrait": enka_image(f"splash/{identifier}.webp"),
+            },
             "skills": skills,
             "base_hp_by_level": avatar.get("BaseHpByLevel", []),
             "base_atk_by_level": avatar.get("BaseAtkByLevel", []),
+            "base_attributes": avatar.get("BaseAttributes", {}),
+            "main_attribute": avatar.get("MainAttrId"),
+            "sub_attribute": avatar.get("SubAttrId"),
         }
     return {"revision": snapshot.revision, "characters": characters}
 
@@ -356,7 +366,7 @@ class EF_Guide:
             manifest = {}
         urls: set[str] = set()
         for build in builds:
-            urls.update(_image_urls(build.model_dump(mode="json", round_trip=True)))
+            urls.update(_image_urls(build.model_dump(mode="json", round_trip=True), enka))
             avatar = self._avatar(build, enka)
             urls.update(url for url in avatar.get("skills", {}).values() if url)
         urls = {url for url in urls if _safe_image_url(url)}
@@ -369,6 +379,8 @@ class EF_Guide:
                 try:
                     with Image.open(self.root / relative) as image:
                         image.verify()
+                    with Image.open(self.root / relative) as image:
+                        image.load()
                     return
                 except (OSError, ValueError):
                     manifest.pop(url, None)
@@ -387,9 +399,15 @@ class EF_Guide:
                             return
                         if int(response.headers.get("Content-Length", "0") or 0) > MAX_IMAGE_BYTES:
                             return
-                        content = await response.content.read(MAX_IMAGE_BYTES + 1)
-                        if not content or len(content) > MAX_IMAGE_BYTES:
-                            return
+                        content = bytearray()
+                        async for chunk in response.content.iter_chunked(64 * 1024):
+                            content.extend(chunk)
+                            if len(content) > MAX_IMAGE_BYTES:
+                                return
+                    with Image.open(BytesIO(content)) as image:
+                        image.verify()
+                    with Image.open(BytesIO(content)) as image:
+                        image.load()
                     target.parent.mkdir(parents=True, exist_ok=True)
                     temporary = target.with_suffix(target.suffix + ".tmp")
                     temporary.write_bytes(content)
@@ -407,15 +425,7 @@ class EF_Guide:
         return manifest
 
     def _avatar(self, build: CharacterBuild, enka: dict[str, Any]) -> dict[str, Any]:
-        match = next(
-            (
-                avatar
-                for avatar in enka.get("characters", {}).values()
-                if avatar["name"].casefold() == build.character.name.casefold()
-            ),
-            None,
-        )
-        return match or {}
+        return enka_character(build.character, enka)
 
     def _render_image(
         self,
@@ -428,7 +438,7 @@ class EF_Guide:
         avatar = self._avatar(build, enka)
         profile = dict(profile)
         profile["enka_character"] = avatar.get("canonical_id")
-        renderer = BuildCardRenderer(AssetStore(self.root, manifest), enka)
+        renderer = BuildCardRenderer(AssetStore(self.root, manifest, enka=enka), enka)
         image = renderer.render(build, profile=profile, theme=theme)
         slug = re.sub(r"[^a-z0-9-]+", "-", build.character.identifier.casefold()).strip("-")
         directory = self.output / slug
@@ -533,6 +543,9 @@ class EF_Guide:
                 for character in metadata.characters
                 for team in character.teams
                 for image in team.images.values()
+            )
+            retained_paths.update(
+                {Path(path).with_suffix(".audit.json").as_posix() for path in retained_paths}
             )
             for directory in self.output.iterdir():
                 if not directory.is_dir() or directory.name.startswith("."):

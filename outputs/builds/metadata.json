@@ -1,6 +1,6 @@
 {
   "model_version": "1.0.0",
-  "updated_at": "2026-11-28T17:23:19.675620Z",
+  "updated_at": "2026-11-28T19:06:38.780090Z",
   "characters": [
     {
       "identifier": "akekuri",
@@ -9,13 +9,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/akekuri/akekuri_light.png",
-          "raw_git_url": "outputs/builds/akekuri/akekuri_light.png",
-          "blob_url": "outputs/builds/akekuri/akekuri_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/akekuri/akekuri_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/akekuri/akekuri_light.png"
         },
         "dark": {
           "path": "outputs/builds/akekuri/akekuri_dark.png",
-          "raw_git_url": "outputs/builds/akekuri/akekuri_dark.png",
-          "blob_url": "outputs/builds/akekuri/akekuri_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/akekuri/akekuri_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/akekuri/akekuri_dark.png"
         }
       },
       "teams": []
@@ -27,13 +27,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/alesh/alesh_light.png",
-          "raw_git_url": "outputs/builds/alesh/alesh_light.png",
-          "blob_url": "outputs/builds/alesh/alesh_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/alesh/alesh_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/alesh/alesh_light.png"
         },
         "dark": {
           "path": "outputs/builds/alesh/alesh_dark.png",
-          "raw_git_url": "outputs/builds/alesh/alesh_dark.png",
-          "blob_url": "outputs/builds/alesh/alesh_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/alesh/alesh_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/alesh/alesh_dark.png"
         }
       },
       "teams": []
@@ -45,13 +45,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/antal/antal_light.png",
-          "raw_git_url": "outputs/builds/antal/antal_light.png",
-          "blob_url": "outputs/builds/antal/antal_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/antal/antal_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/antal/antal_light.png"
         },
         "dark": {
           "path": "outputs/builds/antal/antal_dark.png",
-          "raw_git_url": "outputs/builds/antal/antal_dark.png",
-          "blob_url": "outputs/builds/antal/antal_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/antal/antal_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/antal/antal_dark.png"
         }
       },
       "teams": []
@@ -63,13 +63,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/arcane/arcane_light.png",
-          "raw_git_url": "outputs/builds/arcane/arcane_light.png",
-          "blob_url": "outputs/builds/arcane/arcane_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/arcane/arcane_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/arcane/arcane_light.png"
         },
         "dark": {
           "path": "outputs/builds/arcane/arcane_dark.png",
-          "raw_git_url": "outputs/builds/arcane/arcane_dark.png",
-          "blob_url": "outputs/builds/arcane/arcane_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/arcane/arcane_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/arcane/arcane_dark.png"
         }
       },
       "teams": []
@@ -81,13 +81,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/arclight/arclight_light.png",
-          "raw_git_url": "outputs/builds/arclight/arclight_light.png",
-          "blob_url": "outputs/builds/arclight/arclight_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/arclight/arclight_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/arclight/arclight_light.png"
         },
         "dark": {
           "path": "outputs/builds/arclight/arclight_dark.png",
-          "raw_git_url": "outputs/builds/arclight/arclight_dark.png",
-          "blob_url": "outputs/builds/arclight/arclight_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/arclight/arclight_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/arclight/arclight_dark.png"
         }
       },
       "teams": []
@@ -99,13 +99,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/ardelia/ardelia_light.png",
-          "raw_git_url": "outputs/builds/ardelia/ardelia_light.png",
-          "blob_url": "outputs/builds/ardelia/ardelia_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/ardelia/ardelia_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/ardelia/ardelia_light.png"
         },
         "dark": {
           "path": "outputs/builds/ardelia/ardelia_dark.png",
-          "raw_git_url": "outputs/builds/ardelia/ardelia_dark.png",
-          "blob_url": "outputs/builds/ardelia/ardelia_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/ardelia/ardelia_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/ardelia/ardelia_dark.png"
         }
       },
       "teams": []
@@ -117,13 +117,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/argent-flow/argent-flow_light.png",
-          "raw_git_url": "outputs/builds/argent-flow/argent-flow_light.png",
-          "blob_url": "outputs/builds/argent-flow/argent-flow_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/argent-flow/argent-flow_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/argent-flow/argent-flow_light.png"
         },
         "dark": {
           "path": "outputs/builds/argent-flow/argent-flow_dark.png",
-          "raw_git_url": "outputs/builds/argent-flow/argent-flow_dark.png",
-          "blob_url": "outputs/builds/argent-flow/argent-flow_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/argent-flow/argent-flow_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/argent-flow/argent-flow_dark.png"
         }
       },
       "teams": []
@@ -135,13 +135,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/avywenna/avywenna_light.png",
-          "raw_git_url": "outputs/builds/avywenna/avywenna_light.png",
-          "blob_url": "outputs/builds/avywenna/avywenna_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/avywenna/avywenna_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/avywenna/avywenna_light.png"
         },
         "dark": {
           "path": "outputs/builds/avywenna/avywenna_dark.png",
-          "raw_git_url": "outputs/builds/avywenna/avywenna_dark.png",
-          "blob_url": "outputs/builds/avywenna/avywenna_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/avywenna/avywenna_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/avywenna/avywenna_dark.png"
         }
       },
       "teams": []
@@ -153,13 +153,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/camille/camille_light.png",
-          "raw_git_url": "outputs/builds/camille/camille_light.png",
-          "blob_url": "outputs/builds/camille/camille_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/camille/camille_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/camille/camille_light.png"
         },
         "dark": {
           "path": "outputs/builds/camille/camille_dark.png",
-          "raw_git_url": "outputs/builds/camille/camille_dark.png",
-          "blob_url": "outputs/builds/camille/camille_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/camille/camille_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/camille/camille_dark.png"
         }
       },
       "teams": []
@@ -171,13 +171,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/catcher/catcher_light.png",
-          "raw_git_url": "outputs/builds/catcher/catcher_light.png",
-          "blob_url": "outputs/builds/catcher/catcher_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/catcher/catcher_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/catcher/catcher_light.png"
         },
         "dark": {
           "path": "outputs/builds/catcher/catcher_dark.png",
-          "raw_git_url": "outputs/builds/catcher/catcher_dark.png",
-          "blob_url": "outputs/builds/catcher/catcher_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/catcher/catcher_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/catcher/catcher_dark.png"
         }
       },
       "teams": []
@@ -189,13 +189,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/chen-qianyu/chen-qianyu_light.png",
-          "raw_git_url": "outputs/builds/chen-qianyu/chen-qianyu_light.png",
-          "blob_url": "outputs/builds/chen-qianyu/chen-qianyu_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/chen-qianyu/chen-qianyu_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/chen-qianyu/chen-qianyu_light.png"
         },
         "dark": {
           "path": "outputs/builds/chen-qianyu/chen-qianyu_dark.png",
-          "raw_git_url": "outputs/builds/chen-qianyu/chen-qianyu_dark.png",
-          "blob_url": "outputs/builds/chen-qianyu/chen-qianyu_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/chen-qianyu/chen-qianyu_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/chen-qianyu/chen-qianyu_dark.png"
         }
       },
       "teams": []
@@ -207,13 +207,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/da-pan/da-pan_light.png",
-          "raw_git_url": "outputs/builds/da-pan/da-pan_light.png",
-          "blob_url": "outputs/builds/da-pan/da-pan_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/da-pan/da-pan_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/da-pan/da-pan_light.png"
         },
         "dark": {
           "path": "outputs/builds/da-pan/da-pan_dark.png",
-          "raw_git_url": "outputs/builds/da-pan/da-pan_dark.png",
-          "blob_url": "outputs/builds/da-pan/da-pan_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/da-pan/da-pan_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/da-pan/da-pan_dark.png"
         }
       },
       "teams": []
@@ -225,13 +225,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/ember/ember_light.png",
-          "raw_git_url": "outputs/builds/ember/ember_light.png",
-          "blob_url": "outputs/builds/ember/ember_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/ember/ember_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/ember/ember_light.png"
         },
         "dark": {
           "path": "outputs/builds/ember/ember_dark.png",
-          "raw_git_url": "outputs/builds/ember/ember_dark.png",
-          "blob_url": "outputs/builds/ember/ember_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/ember/ember_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/ember/ember_dark.png"
         }
       },
       "teams": []
@@ -243,13 +243,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/endministrator/endministrator_light.png",
-          "raw_git_url": "outputs/builds/endministrator/endministrator_light.png",
-          "blob_url": "outputs/builds/endministrator/endministrator_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/endministrator/endministrator_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/endministrator/endministrator_light.png"
         },
         "dark": {
           "path": "outputs/builds/endministrator/endministrator_dark.png",
-          "raw_git_url": "outputs/builds/endministrator/endministrator_dark.png",
-          "blob_url": "outputs/builds/endministrator/endministrator_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/endministrator/endministrator_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/endministrator/endministrator_dark.png"
         }
       },
       "teams": []
@@ -261,13 +261,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/estella/estella_light.png",
-          "raw_git_url": "outputs/builds/estella/estella_light.png",
-          "blob_url": "outputs/builds/estella/estella_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/estella/estella_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/estella/estella_light.png"
         },
         "dark": {
           "path": "outputs/builds/estella/estella_dark.png",
-          "raw_git_url": "outputs/builds/estella/estella_dark.png",
-          "blob_url": "outputs/builds/estella/estella_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/estella/estella_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/estella/estella_dark.png"
         }
       },
       "teams": []
@@ -279,13 +279,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/fluorite/fluorite_light.png",
-          "raw_git_url": "outputs/builds/fluorite/fluorite_light.png",
-          "blob_url": "outputs/builds/fluorite/fluorite_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/fluorite/fluorite_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/fluorite/fluorite_light.png"
         },
         "dark": {
           "path": "outputs/builds/fluorite/fluorite_dark.png",
-          "raw_git_url": "outputs/builds/fluorite/fluorite_dark.png",
-          "blob_url": "outputs/builds/fluorite/fluorite_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/fluorite/fluorite_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/fluorite/fluorite_dark.png"
         }
       },
       "teams": []
@@ -297,13 +297,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/gilberta/gilberta_light.png",
-          "raw_git_url": "outputs/builds/gilberta/gilberta_light.png",
-          "blob_url": "outputs/builds/gilberta/gilberta_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/gilberta/gilberta_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/gilberta/gilberta_light.png"
         },
         "dark": {
           "path": "outputs/builds/gilberta/gilberta_dark.png",
-          "raw_git_url": "outputs/builds/gilberta/gilberta_dark.png",
-          "blob_url": "outputs/builds/gilberta/gilberta_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/gilberta/gilberta_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/gilberta/gilberta_dark.png"
         }
       },
       "teams": []
@@ -315,13 +315,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/kay/kay_light.png",
-          "raw_git_url": "outputs/builds/kay/kay_light.png",
-          "blob_url": "outputs/builds/kay/kay_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/kay/kay_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/kay/kay_light.png"
         },
         "dark": {
           "path": "outputs/builds/kay/kay_dark.png",
-          "raw_git_url": "outputs/builds/kay/kay_dark.png",
-          "blob_url": "outputs/builds/kay/kay_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/kay/kay_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/kay/kay_dark.png"
         }
       },
       "teams": []
@@ -333,13 +333,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/laevatain/laevatain_light.png",
-          "raw_git_url": "outputs/builds/laevatain/laevatain_light.png",
-          "blob_url": "outputs/builds/laevatain/laevatain_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/laevatain/laevatain_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/laevatain/laevatain_light.png"
         },
         "dark": {
           "path": "outputs/builds/laevatain/laevatain_dark.png",
-          "raw_git_url": "outputs/builds/laevatain/laevatain_dark.png",
-          "blob_url": "outputs/builds/laevatain/laevatain_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/laevatain/laevatain_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/laevatain/laevatain_dark.png"
         }
       },
       "teams": []
@@ -351,13 +351,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/last-rite/last-rite_light.png",
-          "raw_git_url": "outputs/builds/last-rite/last-rite_light.png",
-          "blob_url": "outputs/builds/last-rite/last-rite_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/last-rite/last-rite_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/last-rite/last-rite_light.png"
         },
         "dark": {
           "path": "outputs/builds/last-rite/last-rite_dark.png",
-          "raw_git_url": "outputs/builds/last-rite/last-rite_dark.png",
-          "blob_url": "outputs/builds/last-rite/last-rite_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/last-rite/last-rite_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/last-rite/last-rite_dark.png"
         }
       },
       "teams": []
@@ -369,13 +369,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/lifeng/lifeng_light.png",
-          "raw_git_url": "outputs/builds/lifeng/lifeng_light.png",
-          "blob_url": "outputs/builds/lifeng/lifeng_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/lifeng/lifeng_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/lifeng/lifeng_light.png"
         },
         "dark": {
           "path": "outputs/builds/lifeng/lifeng_dark.png",
-          "raw_git_url": "outputs/builds/lifeng/lifeng_dark.png",
-          "blob_url": "outputs/builds/lifeng/lifeng_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/lifeng/lifeng_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/lifeng/lifeng_dark.png"
         }
       },
       "teams": []
@@ -387,13 +387,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/liino/liino_light.png",
-          "raw_git_url": "outputs/builds/liino/liino_light.png",
-          "blob_url": "outputs/builds/liino/liino_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/liino/liino_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/liino/liino_light.png"
         },
         "dark": {
           "path": "outputs/builds/liino/liino_dark.png",
-          "raw_git_url": "outputs/builds/liino/liino_dark.png",
-          "blob_url": "outputs/builds/liino/liino_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/liino/liino_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/liino/liino_dark.png"
         }
       },
       "teams": []
@@ -405,31 +405,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/mi-fu/mi-fu_light.png",
-          "raw_git_url": "outputs/builds/mi-fu/mi-fu_light.png",
-          "blob_url": "outputs/builds/mi-fu/mi-fu_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/mi-fu/mi-fu_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/mi-fu/mi-fu_light.png"
         },
         "dark": {
           "path": "outputs/builds/mi-fu/mi-fu_dark.png",
-          "raw_git_url": "outputs/builds/mi-fu/mi-fu_dark.png",
-          "blob_url": "outputs/builds/mi-fu/mi-fu_dark.png"
-        }
-      },
-      "teams": []
-    },
-    {
-      "identifier": "mimino",
-      "name": "Mimino",
-      "slug": "mimino",
-      "images": {
-        "light": {
-          "path": "outputs/builds/mimino/mimino_light.png",
-          "raw_git_url": "outputs/builds/mimino/mimino_light.png",
-          "blob_url": "outputs/builds/mimino/mimino_light.png"
-        },
-        "dark": {
-          "path": "outputs/builds/mimino/mimino_dark.png",
-          "raw_git_url": "outputs/builds/mimino/mimino_dark.png",
-          "blob_url": "outputs/builds/mimino/mimino_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/mi-fu/mi-fu_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/mi-fu/mi-fu_dark.png"
         }
       },
       "teams": []
@@ -441,13 +423,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/perlica/perlica_light.png",
-          "raw_git_url": "outputs/builds/perlica/perlica_light.png",
-          "blob_url": "outputs/builds/perlica/perlica_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/perlica/perlica_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/perlica/perlica_light.png"
         },
         "dark": {
           "path": "outputs/builds/perlica/perlica_dark.png",
-          "raw_git_url": "outputs/builds/perlica/perlica_dark.png",
-          "blob_url": "outputs/builds/perlica/perlica_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/perlica/perlica_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/perlica/perlica_dark.png"
         }
       },
       "teams": []
@@ -459,13 +441,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/pogranichnik/pogranichnik_light.png",
-          "raw_git_url": "outputs/builds/pogranichnik/pogranichnik_light.png",
-          "blob_url": "outputs/builds/pogranichnik/pogranichnik_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/pogranichnik/pogranichnik_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/pogranichnik/pogranichnik_light.png"
         },
         "dark": {
           "path": "outputs/builds/pogranichnik/pogranichnik_dark.png",
-          "raw_git_url": "outputs/builds/pogranichnik/pogranichnik_dark.png",
-          "blob_url": "outputs/builds/pogranichnik/pogranichnik_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/pogranichnik/pogranichnik_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/pogranichnik/pogranichnik_dark.png"
         }
       },
       "teams": []
@@ -477,13 +459,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/purrchena/purrchena_light.png",
-          "raw_git_url": "outputs/builds/purrchena/purrchena_light.png",
-          "blob_url": "outputs/builds/purrchena/purrchena_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/purrchena/purrchena_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/purrchena/purrchena_light.png"
         },
         "dark": {
           "path": "outputs/builds/purrchena/purrchena_dark.png",
-          "raw_git_url": "outputs/builds/purrchena/purrchena_dark.png",
-          "blob_url": "outputs/builds/purrchena/purrchena_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/purrchena/purrchena_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/purrchena/purrchena_dark.png"
         }
       },
       "teams": []
@@ -495,13 +477,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/rossi/rossi_light.png",
-          "raw_git_url": "outputs/builds/rossi/rossi_light.png",
-          "blob_url": "outputs/builds/rossi/rossi_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/rossi/rossi_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/rossi/rossi_light.png"
         },
         "dark": {
           "path": "outputs/builds/rossi/rossi_dark.png",
-          "raw_git_url": "outputs/builds/rossi/rossi_dark.png",
-          "blob_url": "outputs/builds/rossi/rossi_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/rossi/rossi_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/rossi/rossi_dark.png"
         }
       },
       "teams": []
@@ -513,13 +495,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/si/si_light.png",
-          "raw_git_url": "outputs/builds/si/si_light.png",
-          "blob_url": "outputs/builds/si/si_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/si/si_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/si/si_light.png"
         },
         "dark": {
           "path": "outputs/builds/si/si_dark.png",
-          "raw_git_url": "outputs/builds/si/si_dark.png",
-          "blob_url": "outputs/builds/si/si_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/si/si_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/si/si_dark.png"
         }
       },
       "teams": []
@@ -531,13 +513,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/snowshine/snowshine_light.png",
-          "raw_git_url": "outputs/builds/snowshine/snowshine_light.png",
-          "blob_url": "outputs/builds/snowshine/snowshine_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/snowshine/snowshine_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/snowshine/snowshine_light.png"
         },
         "dark": {
           "path": "outputs/builds/snowshine/snowshine_dark.png",
-          "raw_git_url": "outputs/builds/snowshine/snowshine_dark.png",
-          "blob_url": "outputs/builds/snowshine/snowshine_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/snowshine/snowshine_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/snowshine/snowshine_dark.png"
         }
       },
       "teams": []
@@ -549,13 +531,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/tangtang/tangtang_light.png",
-          "raw_git_url": "outputs/builds/tangtang/tangtang_light.png",
-          "blob_url": "outputs/builds/tangtang/tangtang_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/tangtang/tangtang_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/tangtang/tangtang_light.png"
         },
         "dark": {
           "path": "outputs/builds/tangtang/tangtang_dark.png",
-          "raw_git_url": "outputs/builds/tangtang/tangtang_dark.png",
-          "blob_url": "outputs/builds/tangtang/tangtang_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/tangtang/tangtang_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/tangtang/tangtang_dark.png"
         }
       },
       "teams": []
@@ -567,13 +549,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/typhoeus/typhoeus_light.png",
-          "raw_git_url": "outputs/builds/typhoeus/typhoeus_light.png",
-          "blob_url": "outputs/builds/typhoeus/typhoeus_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/typhoeus/typhoeus_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/typhoeus/typhoeus_light.png"
         },
         "dark": {
           "path": "outputs/builds/typhoeus/typhoeus_dark.png",
-          "raw_git_url": "outputs/builds/typhoeus/typhoeus_dark.png",
-          "blob_url": "outputs/builds/typhoeus/typhoeus_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/typhoeus/typhoeus_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/typhoeus/typhoeus_dark.png"
         }
       },
       "teams": []
@@ -585,13 +567,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/wulfgard/wulfgard_light.png",
-          "raw_git_url": "outputs/builds/wulfgard/wulfgard_light.png",
-          "blob_url": "outputs/builds/wulfgard/wulfgard_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/wulfgard/wulfgard_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/wulfgard/wulfgard_light.png"
         },
         "dark": {
           "path": "outputs/builds/wulfgard/wulfgard_dark.png",
-          "raw_git_url": "outputs/builds/wulfgard/wulfgard_dark.png",
-          "blob_url": "outputs/builds/wulfgard/wulfgard_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/wulfgard/wulfgard_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/wulfgard/wulfgard_dark.png"
         }
       },
       "teams": []
@@ -603,13 +585,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/xaihi/xaihi_light.png",
-          "raw_git_url": "outputs/builds/xaihi/xaihi_light.png",
-          "blob_url": "outputs/builds/xaihi/xaihi_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/xaihi/xaihi_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/xaihi/xaihi_light.png"
         },
         "dark": {
           "path": "outputs/builds/xaihi/xaihi_dark.png",
-          "raw_git_url": "outputs/builds/xaihi/xaihi_dark.png",
-          "blob_url": "outputs/builds/xaihi/xaihi_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/xaihi/xaihi_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/xaihi/xaihi_dark.png"
         }
       },
       "teams": []
@@ -621,13 +603,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/yvonne/yvonne_light.png",
-          "raw_git_url": "outputs/builds/yvonne/yvonne_light.png",
-          "blob_url": "outputs/builds/yvonne/yvonne_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/yvonne/yvonne_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/yvonne/yvonne_light.png"
         },
         "dark": {
           "path": "outputs/builds/yvonne/yvonne_dark.png",
-          "raw_git_url": "outputs/builds/yvonne/yvonne_dark.png",
-          "blob_url": "outputs/builds/yvonne/yvonne_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/yvonne/yvonne_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/yvonne/yvonne_dark.png"
         }
       },
       "teams": []
@@ -639,13 +621,13 @@
       "images": {
         "light": {
           "path": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png",
-          "raw_git_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png",
-          "blob_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png"
         },
         "dark": {
           "path": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png",
-          "raw_git_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png",
-          "blob_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png"
+          "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png",
+          "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png"
         }
       },
       "teams": []

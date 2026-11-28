@@ -20,7 +20,7 @@ Install the library with python -m pip install . The public client is asynchrono
 - list_characters() returns Prydwen's current Endfield character index.
 - render_build_card(character, theme) fetches the selected guide and image assets, then writes a PNG under outputs/builds/{character}/{character}_{theme}.png.
 - render_all_builds(theme) renders every indexed character concurrently and raises BuildRenderError after the pass with all failed character names.
-- Missing Enka character or skill assets use renderer placeholders; complete Prydwen build data can still render.
+- Character portraits and team/synergy icons prefer Prydwen artwork, then use cached Enka artwork. The fallback follows Enka's character index automatically for future characters. Placeholders appear only when neither source has usable art; missing skill icons also use placeholders.
 - EF_Guide defaults to the current repository root. Set GITHUB_REPOSITORY or pass repository to publish raw and blob links in metadata.
 
 The consumer model is in src/endfield_guide/model/builds.py. Bot projects can copy these Pydantic models to validate and cache outputs/builds/metadata.json; the document includes a model version, character IDs/names, and per-theme raw GitHub and blob URLs. The schema reserves optional team-card variants.
@@ -49,11 +49,15 @@ The gallery supports filtering and dark/light themes. It reads docs/builds.json,
     python -m pytest
     ruff check src tools tests
 
---no-refresh uses available caches and is useful for smoke tests. The scheduled path refreshes both sources. Each PNG has an audit sidecar; verification checks option coverage, dimensions, text bounds and overlap, and icon/portrait placements within their assigned card sections. Missing assets are reported as placeholders rather than treated as render failures.
+--no-refresh uses available caches and is useful for smoke tests. The scheduled path refreshes both sources. Each PNG has an audit sidecar; verification checks option coverage, dimensions, text bounds and overlap, and icon/portrait placements within their assigned card sections. Audits distinguish failed source requests, successful Enka fallbacks, and unresolved placeholders. Missing artwork does not fail the render. Skill and potential glyphs keep dark green backgrounds in both themes.
 
 ## Card design and attribution
 
-Cards are 1920x1440 (4:3), with a fixed maximum icon and type scale. Dense sections reduce their item sizes; sparse sections keep the established sizes and use the available space without enlarging icons or labels. Artwork credit is printed as @perlicaXbot. Game artwork remains the property of its respective owners; font and asset notices are in assets/licenses/.
+Cards are 1920x1440 (4:3). Weapons, teams, loadouts, piece columns, potentials, and skill priorities start at fixed default positions and keep their established icon and type sizes until content overflows. A single gear set spans both columns while keeping the established icon and type sizes. Gear alternatives use the default text size and normal line spacing, with compression only when their measured text cannot fit. Synergies retain their count-based layout. Character and weapon tiles use the Endfield Cards rarity palette: orange for six stars, gold for five, purple for four, and blue for three.
+
+Base attributes prefer the published Prydwen kit data. If that request is unavailable or individual attributes are missing, STR, AGI, INT, and WILL are calculated from Enka's base growth at the displayed level, with the main and secondary attributes marked. HP and ATK also use Enka's level curves. Identity panels display rarity stars without a redundant star-count label.
+
+Artwork credit is printed as @perlicaXbot. Game artwork remains the property of its respective owners; font and asset notices are in assets/licenses/.
 
 ## Source data
 
