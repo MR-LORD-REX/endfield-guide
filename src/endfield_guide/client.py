@@ -5,8 +5,10 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import json
+import logging
 import os
 import re
+import subprocess
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -14,6 +16,7 @@ from urllib.parse import urlsplit
 
 import aiohttp
 from bs4 import BeautifulSoup
+from PIL import Image
 from prydwen import Prydwen
 from prydwen.games.endfield.models.builds import CharacterBuild
 from skport import ClientConfig
@@ -26,6 +29,7 @@ from .render import BuildCardRenderer
 from .surface import Theme
 
 MODEL_VERSION = "1.0.0"
+LOGGER = logging.getLogger(__name__)
 MAX_IMAGE_BYTES = 16_000_000
 IMAGE_HOSTS = {"cdn.prydwen.gg", "enka.network"}
 SKILL_TYPES = {
@@ -43,6 +47,10 @@ class BuildRenderError(RuntimeError):
         self.errors = errors
         details = "\n".join(f"- {name}: {error}" for name, error in errors)
         super().__init__(f"{len(errors)} build card(s) failed:\n{details}")
+
+
+class BuildDataUnavailable(ValueError):
+    """A Prydwen index entry exists but its core guide data is not published yet."""
 
 
 def _image_urls(value: Any) -> set[str]:
@@ -117,6 +125,46 @@ def _safe_image_url(url: str) -> bool:
     return parsed.scheme == "https" and parsed.hostname in IMAGE_HOSTS
 
 
+def _git_repository(root: Path) -> str | None:
+    """Infer owner/repository from a GitHub origin when no action env is present."""
+    try:
+        result = subprocess.run(
+            ["git", "remote", "get-url", "origin"],
+            cwd=root,
+            capture_output=True,
+            check=True,
+            text=True,
+            timeout=3,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    remote = result.stdout.strip()
+    if remote.startswith("git@github.com:"):
+        path = remote.partition(":")[2]
+    else:
+        parsed = urlsplit(remote)
+        if parsed.hostname not in {"github.com", "www.github.com"}:
+            return None
+        path = parsed.path.lstrip("/")
+    path = path.removesuffix(".git")
+    parts = path.split("/")
+    return "/".join(parts[:2]) if len(parts) == 2 and all(parts) else None
+
+
+def _validate_build_data(build: CharacterBuild) -> None:
+    """Do not publish empty shell cards when Prydwen has not released a build guide."""
+    missing = [name for name in ("weapons", "gear_sets") if not getattr(build, name)]
+    if not missing:
+        return
+    pending = [
+        name
+        for name in missing
+        if build.availability.get(name) and build.availability[name].status == "pending"
+    ]
+    detail = f"; pending sections: {', '.join(pending)}" if pending else ""
+    raise BuildDataUnavailable(f"{build.character.name} has no published core build data{detail}")
+
+
 class EF_Guide:
     """Build-card pipeline designed for scheduled repository rendering jobs."""
 
@@ -133,7 +181,7 @@ class EF_Guide:
         self.root = Path(root or Path(__file__).resolve().parents[2]).expanduser().resolve()
         self.output = self.root / "outputs" / "builds"
         self.asset_cache = self.output / ".asset-cache"
-        self.repository = repository or os.getenv("GITHUB_REPOSITORY")
+        self.repository = repository or os.getenv("GITHUB_REPOSITORY") or _git_repository(self.root)
         self.concurrency = concurrency
         self.request_interval = request_interval
 
@@ -156,7 +204,6 @@ class EF_Guide:
         """Fetch and render one Prydwen character build in the selected theme."""
         self._validate_theme(theme)
         identifier = getattr(character, "identifier", character)
-        name = getattr(character, "name", str(identifier))
         async with Prydwen.Endfield(
             cache_dir=self.root / ".prywen_cache",
             timeout=60,
@@ -176,8 +223,8 @@ class EF_Guide:
             )
             if match is None:
                 raise ValueError(f"No Prydwen character matches {identifier!r}")
-            name = match.name
             build = await prydwen.character_build(match.identifier, force_new=refresh)
+            _validate_build_data(build)
             profile = await self._fetch_profile(session, build)
             enka = await self._fetch_enka(refresh=refresh)
             manifest = await self._cache_build_assets(session, [build], enka)
@@ -194,6 +241,7 @@ class EF_Guide:
         """Render all listed characters concurrently and raise once with any failures."""
         self._validate_theme(theme)
         errors: list[tuple[str, str]] = []
+        unavailable_identifiers: set[str] = set()
         async with Prydwen.Endfield(
             cache_dir=self.root / ".prywen_cache",
             timeout=60,
@@ -207,6 +255,7 @@ class EF_Guide:
             async def fetch(entry: Any) -> tuple[Any, dict[str, Any]]:
                 async with semaphore:
                     build = await prydwen.character_build(entry.identifier, force_new=refresh)
+                    _validate_build_data(build)
                     profile = await self._fetch_profile(session, build)
                     return build, profile
 
@@ -215,12 +264,22 @@ class EF_Guide:
             )
             ready: list[tuple[CharacterBuild, dict[str, Any]]] = []
             for entry, result in zip(characters, fetched, strict=True):
-                if isinstance(result, BaseException):
+                if isinstance(result, Exception):
                     errors.append((entry.name, f"{type(result).__name__}: {result}"))
+                    if isinstance(result, BuildDataUnavailable):
+                        unavailable_identifiers.add(entry.identifier)
+                elif isinstance(result, BaseException):
+                    raise result
                 else:
                     ready.append(result)
-            enka = await self._fetch_enka(refresh=refresh)
-            manifest = await self._cache_build_assets(session, [build for build, _ in ready], enka)
+            if ready:
+                enka = await self._fetch_enka(refresh=refresh)
+                manifest = await self._cache_build_assets(
+                    session, [build for build, _ in ready], enka
+                )
+            else:
+                enka = {"revision": "unavailable", "characters": {}}
+                manifest = {}
         async def render_one(build: CharacterBuild, profile: dict[str, Any]) -> Path | None:
             try:
                 return await asyncio.to_thread(
@@ -237,8 +296,13 @@ class EF_Guide:
             for (build, _), path in zip(ready, rendered, strict=True)
             if path is not None
         ]
-        await asyncio.to_thread(self._publish_metadata, published)
+        await asyncio.to_thread(
+            self._publish_metadata,
+            published,
+            {entry.identifier for entry in characters} - unavailable_identifiers,
+        )
         if errors:
+            errors.sort(key=lambda item: item[0].casefold())
             raise BuildRenderError(errors)
         return results
 
@@ -247,8 +311,17 @@ class EF_Guide:
         transport = Transport(config)
         manager = AssetManager(config, transport)
         try:
-            snapshot = (await manager.update()).snapshot if refresh else await manager.ensure()
-            return _enka_index(snapshot)
+            try:
+                snapshot = (await manager.update()).snapshot if refresh else await manager.ensure()
+                return _enka_index(snapshot)
+            except Exception as exc:
+                if refresh:
+                    try:
+                        return _enka_index(await manager.ensure())
+                    except Exception:
+                        pass
+                LOGGER.warning("Enka assets are unavailable; rendering with placeholders: %s", exc)
+                return {"revision": "unavailable", "characters": {}}
         finally:
             await manager.close()
             await transport.close()
@@ -266,7 +339,7 @@ class EF_Guide:
                 if int(response.headers.get("Content-Length", "0") or 0) > 8_000_000:
                     return {"level": 90, "attributes": []}
                 return _profile_data(await response.text())
-        except (aiohttp.ClientError, asyncio.TimeoutError, ValueError):
+        except (aiohttp.ClientError, TimeoutError, ValueError):
             return {"level": 90, "attributes": []}
 
     async def _cache_build_assets(
@@ -293,7 +366,12 @@ class EF_Guide:
         async def download(url: str) -> None:
             relative = manifest.get(url)
             if relative and (self.root / relative).is_file():
-                return
+                try:
+                    with Image.open(self.root / relative) as image:
+                        image.verify()
+                    return
+                except (OSError, ValueError):
+                    manifest.pop(url, None)
             parsed = urlsplit(url)
             suffix = Path(parsed.path).suffix.lower()
             if suffix not in {".png", ".jpg", ".jpeg", ".webp", ".avif"}:
@@ -317,7 +395,7 @@ class EF_Guide:
                     temporary.write_bytes(content)
                     temporary.replace(target)
                     manifest[url] = relative.relative_to(self.root).as_posix()
-                except (aiohttp.ClientError, asyncio.TimeoutError, OSError, ValueError):
+                except (aiohttp.ClientError, TimeoutError, OSError, ValueError):
                     return
 
         await asyncio.gather(*(download(url) for url in sorted(urls)))
@@ -359,10 +437,20 @@ class EF_Guide:
         temporary = path.with_suffix(".tmp")
         image.save(temporary, format="PNG", optimize=True, compress_level=9)
         temporary.replace(path)
+        audit_path = path.with_suffix(".audit.json")
+        temporary_audit = audit_path.with_suffix(".tmp")
+        temporary_audit.write_text(
+            json.dumps(renderer.audit, indent=2, ensure_ascii=True), encoding="utf-8"
+        )
+        temporary_audit.replace(audit_path)
         return path
 
-    def _publish_metadata(self, rendered: list[tuple[CharacterBuild, Theme, Path]]) -> None:
-        if not rendered:
+    def _publish_metadata(
+        self,
+        rendered: list[tuple[CharacterBuild, Theme, Path]],
+        available_identifiers: set[str] | None = None,
+    ) -> None:
+        if not rendered and available_identifiers is None:
             return
         self.output.mkdir(parents=True, exist_ok=True)
         metadata_path = self.output / "metadata.json"
@@ -371,21 +459,55 @@ class EF_Guide:
             characters = {entry.identifier: entry for entry in existing.characters}
         except (OSError, ValueError):
             characters = {}
+        if available_identifiers is not None:
+            characters = {
+                identifier: entry
+                for identifier, entry in characters.items()
+                if identifier in available_identifiers
+            }
         raw_root = blob_root = ""
         if self.repository:
             repository = self.repository.removesuffix(".git")
-            ref = os.getenv("GITHUB_REF_NAME", "master")
+            ref = os.getenv("GITHUB_REF_NAME", "main")
             server = os.getenv("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
             raw_root = f"https://raw.githubusercontent.com/{repository}/{ref}/"
             blob_root = f"{server}/{repository}/blob/{ref}/"
+
+        def image_link(image: BuildCardImage) -> BuildCardImage:
+            return BuildCardImage(
+                path=image.path,
+                raw_git_url=raw_root + image.path if raw_root else image.path,
+                blob_url=blob_root + image.path if blob_root else image.path,
+            )
+
+        characters = {
+            identifier: character.model_copy(
+                update={
+                    "images": {theme: image_link(image) for theme, image in character.images.items()},
+                    "teams": [
+                        team.model_copy(
+                            update={
+                                "images": {
+                                    theme: image_link(image)
+                                    for theme, image in team.images.items()
+                                }
+                            }
+                        )
+                        for team in character.teams
+                    ],
+                }
+            )
+            for identifier, character in characters.items()
+        }
         for build, theme, path in rendered:
             slug = path.parent.name
             relative = path.relative_to(self.root).as_posix()
-            raw_url = raw_root + relative if raw_root else relative
-            blob_url = blob_root + relative if blob_root else relative
+            linked_image = image_link(
+                BuildCardImage(path=relative, raw_git_url="", blob_url="")
+            )
             current = characters.get(build.character.identifier)
             images = dict(current.images) if current else {}
-            images[theme] = BuildCardImage(path=relative, raw_git_url=raw_url, blob_url=blob_url)
+            images[theme] = linked_image
             characters[build.character.identifier] = BuildCharacter(
                 identifier=build.character.identifier,
                 name=build.character.name,
@@ -400,6 +522,31 @@ class EF_Guide:
         temporary = metadata_path.with_suffix(".tmp")
         temporary.write_text(metadata.model_dump_json(indent=2) + "\n", encoding="utf-8")
         temporary.replace(metadata_path)
+        if available_identifiers is not None:
+            retained_paths = {
+                image.path
+                for character in metadata.characters
+                for image in character.images.values()
+            }
+            retained_paths.update(
+                image.path
+                for character in metadata.characters
+                for team in character.teams
+                for image in team.images.values()
+            )
+            for directory in self.output.iterdir():
+                if not directory.is_dir() or directory.name.startswith("."):
+                    continue
+                for card_path in directory.iterdir():
+                    if not card_path.is_file() or not card_path.name.endswith(
+                        ("_light.png", "_dark.png", "_light.audit.json", "_dark.audit.json")
+                    ):
+                        continue
+                    relative = card_path.relative_to(self.root).as_posix()
+                    if relative not in retained_paths:
+                        card_path.unlink()
+                if not any(directory.iterdir()):
+                    directory.rmdir()
 
     @staticmethod
     def _validate_theme(theme: str) -> None:

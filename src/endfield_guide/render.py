@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageOps
 from prydwen.games.endfield.models.builds import CharacterBuild, EquipmentRef
 
 from .data import AssetStore
-from .surface import ACCENT, GOLD, MUTED, RECESS, Box, Surface, Theme
+from .surface import ACCENT, GOLD, MUTED, Box, Surface, Theme
 
 
 @dataclass
@@ -120,6 +120,8 @@ class BuildCardRenderer:
             "drawn_counts": actual,
             "records": self.records,
             "text": canvas.text_records,
+            "images": canvas.image_records,
+            "regions": canvas.regions,
             "font_sizes": dict(sorted(Counter(record["size"] for record in canvas.text_records).items())),
             "missing_assets": sorted(self.assets.missing),
             "source_url": str(build.source.url),
@@ -133,6 +135,7 @@ class BuildCardRenderer:
 
     def masthead(self, canvas: Surface) -> None:
         """Label the selected game and design without competing with the build data."""
+        canvas.region("masthead", (0, 0, 1920, 76))
         canvas.paste(self.assets.icon("professions", "supporter"), (28, 24, 53, 49), tint=ACCENT)
         canvas.text((65, 24, 210, 51), "ENDFIELD", 26, weight="bold")
         canvas.text((230, 29, 760, 54), "OPERATOR BUILD GUIDE", 20, fill=MUTED)
@@ -141,13 +144,14 @@ class BuildCardRenderer:
 
     def weapons(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Draw every weapon row, including duplicate weapons with distinct source comparisons."""
+        canvas.region("weapons", box)
         canvas.panel(box)
         canvas.heading(box, "Weapons", "All options  /  solo \u00b7 team", len(build.weapons))
         start_x, top, right, bottom = box
         row_height = (bottom - top - 102) // max(1, len(build.weapons))
         density = min(1.0, row_height / 96)
         icon_size = max(28, round(76 * density))
-        title_size = max(16, round(26 * density))
+        title_size = max(14, round(26 * density))
         detail_size = max(13, round(20 * density))
         for index, option in enumerate(build.weapons):
             position_y = top + 95 + index * row_height
@@ -174,7 +178,7 @@ class BuildCardRenderer:
                 option.weapon.name,
                 title_size,
                 weight="bold",
-                minimum=max(12, round(23 * density)),
+                minimum=max(12, round(16 * density)),
                 max_lines=1,
             )
             detail = f"P{option.potential}" if option.potential is not None else ""
@@ -226,15 +230,17 @@ class BuildCardRenderer:
 
     def teams(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Keep every team and every source member; reserve rotation development for later."""
+        canvas.region("teams", box)
         canvas.panel(box)
         canvas.heading(box, "Teams", "All compositions  /  rotations separately", len(build.teams))
         start_x, top, right, bottom = box
         row_height = (bottom - top - 104) // max(1, len(build.teams))
+        baseline_density = min(1.0, ((bottom - top - 104) // 4) / 118)
         for index, team in enumerate(build.teams):
             position_y = top + 99 + index * row_height
             members_left = start_x + 65
             member_width = (right - members_left - 16) // max(1, len(team.members))
-            density = min(1.0, row_height / 118, member_width / 82)
+            density = min(baseline_density, row_height / 118, member_width / 82)
             portrait_size = max(22, round(64 * density))
             label_size = max(11, round(19 * density))
             content_height = portrait_size + max(16, round(27 * density))
@@ -279,6 +285,7 @@ class BuildCardRenderer:
 
     def gear_sets(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Draw complete loadouts and keep the pieces in each replacement group together."""
+        canvas.region("gear_sets", box)
         canvas.panel(box)
         canvas.heading(box, "Gear sets", "Complete loadouts  /  grouped alternatives", len(build.gear_sets))
         start_x, top, right, bottom = box
@@ -298,12 +305,13 @@ class BuildCardRenderer:
                 fill=ACCENT,
                 weight="bold",
             )
+            role_width = 96 if build.character.identifier == "si" else 13
             canvas.text(
-                (left + 53, inner_top + 13, edge - 96, inner_top + 47),
+                (left + 53, inner_top + 13, edge - role_width, inner_top + 47),
                 option.name,
                 min(27, max(18, round(27 * min(1, width / 470)))),
                 weight="bold",
-                minimum=max(15, round(20 * min(1, width / 470))),
+                minimum=max(10, round(17 * min(1, width / 470))),
                 max_lines=1,
             )
             if build.character.identifier == "si":
@@ -318,37 +326,93 @@ class BuildCardRenderer:
             piece_width = (width - 26) // max(1, len(option.pieces))
             piece_density = min(1.0, piece_width / 150)
             kit_number = 0
-            for number, piece in enumerate(option.pieces):
-                position_x = left + 13 + number * piece_width
-                tile = (
-                    position_x,
-                    inner_top + 62,
-                    min(position_x + piece_width - 8, position_x + 112),
-                    inner_top + 143,
-                )
-                canvas.panel(tile, fill=canvas.palette["item_tile"], outline=canvas.palette["item_tile"], radius=7)
-                canvas.paste(self.assets.entity(piece), (tile[0] + 5, tile[1] + 5, tile[2] - 5, tile[3] - 5))
-                slot = piece.slot or "Gear"
-                if slot == "Kit":
-                    kit_number += 1
-                    slot = f"Kit {kit_number}"
-                canvas.text(
-                    (position_x, inner_top + 153, position_x + piece_width - 8, inner_top + 176),
-                    slot.upper(),
-                    max(13, round(18 * piece_density)),
-                    fill=MUTED,
-                )
-                canvas.text(
-                    (position_x, inner_top + 182, position_x + piece_width - 8, inner_top + 253),
-                    short_piece(piece.name),
-                    max(12, round(20 * piece_density)),
-                    minimum=max(10, round(16 * piece_density)),
-                    max_lines=3,
-                )
-                self.record(
-                    "loadout_pieces",
-                    {"set": index + 1, "slot": slot, "identifier": piece.identifier, "name": piece.name},
-                )
+            if piece_width < 80:
+                row_height = 191 // max(1, len(option.pieces))
+                density = min(1.0, row_height / 55, width / 230)
+                icon_size = max(18, round(52 * density))
+                for number, piece in enumerate(option.pieces):
+                    row_top = inner_top + 62 + number * row_height
+                    icon_top = row_top + max(0, (row_height - icon_size) // 2)
+                    tile = (left + 13, icon_top, left + 13 + icon_size, icon_top + icon_size)
+                    canvas.panel(
+                        tile,
+                        fill=canvas.palette["item_tile"],
+                        outline=canvas.palette["item_tile"],
+                        radius=6,
+                    )
+                    canvas.paste(
+                        self.assets.entity(piece),
+                        (tile[0] + 2, tile[1] + 2, tile[2] - 2, tile[3] - 2),
+                    )
+                    slot = piece.slot or "Gear"
+                    if slot == "Kit":
+                        kit_number += 1
+                        slot = f"Kit {kit_number}"
+                    text_left = tile[2] + 6
+                    text_right = edge - 8
+                    canvas.text(
+                        (text_left, row_top, text_right, row_top + 15),
+                        slot.upper(),
+                        max(8, round(13 * density)),
+                        fill=MUTED,
+                        minimum=8,
+                    )
+                    canvas.text(
+                        (text_left, row_top + 14, text_right, row_top + row_height - 1),
+                        short_piece(piece.name),
+                        max(9, round(16 * density)),
+                        minimum=8,
+                        max_lines=2,
+                    )
+                    self.record(
+                        "loadout_pieces",
+                        {"set": index + 1, "slot": slot, "identifier": piece.identifier, "name": piece.name},
+                    )
+            else:
+                for number, piece in enumerate(option.pieces):
+                    position_x = left + 13 + number * piece_width
+                    tile = (
+                        position_x,
+                        inner_top + 62,
+                        min(position_x + piece_width - 8, position_x + 112),
+                        inner_top + 143,
+                    )
+                    canvas.panel(
+                        tile,
+                        fill=canvas.palette["item_tile"],
+                        outline=canvas.palette["item_tile"],
+                        radius=7,
+                    )
+                    canvas.paste(
+                        self.assets.entity(piece), (tile[0] + 5, tile[1] + 5, tile[2] - 5, tile[3] - 5)
+                    )
+                    slot = piece.slot or "Gear"
+                    if slot == "Kit":
+                        kit_number += 1
+                        slot = f"Kit {kit_number}"
+                    canvas.text(
+                        (position_x, inner_top + 153, position_x + piece_width - 8, inner_top + 176),
+                        slot.upper(),
+                        max(9, round(18 * piece_density)),
+                        minimum=8,
+                        fill=MUTED,
+                    )
+                    canvas.text(
+                        (position_x, inner_top + 182, position_x + piece_width - 8, inner_top + 253),
+                        short_piece(piece.name),
+                        max(9, round(20 * piece_density)),
+                        minimum=max(8, round(14 * piece_density)),
+                        max_lines=3,
+                    )
+                    self.record(
+                        "loadout_pieces",
+                        {
+                            "set": index + 1,
+                            "slot": slot,
+                            "identifier": piece.identifier,
+                            "name": piece.name,
+                        },
+                    )
             canvas.line(left + 13, inner_top + 258, edge - 13)
             cursor = inner_top + 271
             alternative_height = max(25, (bottom - 28 - cursor) // max(1, len(option.alternatives)))
@@ -377,8 +441,8 @@ class BuildCardRenderer:
                     (left + 75, alternative_top, edge - 14, alternative_top + alternative_height),
                     label + "  \u00b7 " + condition,
                     max(12, min(19, round(19 * min(1, alternative_height / 55)))),
-                    minimum=max(10, round(15 * min(1, alternative_height / 55))),
-                    max_lines=2,
+                    minimum=max(8, round(10 * min(1, alternative_height / 55))),
+                    max_lines=4,
                 )
                 self.record(
                     "alternatives",
@@ -397,6 +461,7 @@ class BuildCardRenderer:
 
     def pieces(self, canvas: Surface, options: list[PieceOption], box: Box) -> None:
         """Show every distinct Armor, Gloves, and Kit option with its exact source references."""
+        canvas.region("pieces", box)
         canvas.panel(box)
         canvas.heading(
             box,
@@ -407,6 +472,8 @@ class BuildCardRenderer:
         start_x, top, right, bottom = box
         gap = 19
         width = (right - start_x - 38 - gap * 2) // 3
+        available_height = bottom - top - 153
+        baseline_density = min(1.0, (available_height // 5) / 76, width / 175)
         for column, slot in enumerate(("Armor", "Gloves", "Kit")):
             left = start_x + 19 + column * (width + gap)
             edge = left + width
@@ -415,42 +482,92 @@ class BuildCardRenderer:
             canvas.text((left, top + 99, edge - 32, top + 126), title, 22, weight="bold")
             canvas.text((edge - 32, top + 100, edge, top + 126), len(entries), 21, fill=ACCENT, align="right")
             canvas.line(left, top + 136, edge)
-            available_height = bottom - top - 153
-            row_height = available_height // max(1, len(entries))
-            density = min(1.0, row_height / 76, width / 175)
-            icon_size = max(22, round(45 * density))
-            name_size = max(12, round(21 * density))
-            reference_size = max(10, round(17 * density))
+            subcolumns = 4 if len(entries) > 30 else 3 if len(entries) > 18 else 2 if len(entries) > 9 else 1
+            subcolumn_gap = 6
+            cell_width = (width - subcolumn_gap * (subcolumns - 1)) // subcolumns
+            rows = max(1, (len(entries) + subcolumns - 1) // subcolumns)
+            row_height = available_height // rows
+            density = min(baseline_density, row_height / 76, cell_width / 175)
+            icon_size = max(16, round(45 * density))
+            name_size = max(9, round(21 * density))
+            reference_size = max(8, round(17 * density))
             for index, entry in enumerate(entries):
-                row_top = top + 148 + index * row_height
-                content_height = max(icon_size, round(55 * density))
-                position_y = row_top + max(0, (row_height - content_height) // 2)
-                icon_left = left + 5
-                canvas.panel(
-                    (icon_left, position_y, icon_left + icon_size, position_y + icon_size),
-                    fill=canvas.recess,
-                    outline=canvas.recess,
-                    radius=6,
-                )
-                canvas.paste(
-                    self.assets.entity(entry.piece),
-                    (icon_left + 2, position_y + 2, icon_left + icon_size - 2, position_y + icon_size - 2),
-                )
-                text_left = icon_left + icon_size + 7
-                text_bottom = min(row_top + row_height - 2, position_y + content_height)
-                height = canvas.text(
-                    (text_left, position_y, edge, text_bottom),
-                    short_piece(entry.piece.name),
-                    name_size,
-                    minimum=max(10, round(19 * density)),
-                    max_lines=2,
-                )
-                canvas.text(
-                    (text_left, position_y + height + 3, edge, row_top + row_height - 2),
-                    " / ".join(entry.references),
-                    reference_size,
-                    fill=canvas.accent,
-                )
+                row, subcolumn = divmod(index, subcolumns)
+                row_top = top + 148 + row * row_height
+                cell_left = left + subcolumn * (cell_width + subcolumn_gap)
+                if cell_width >= 130:
+                    content_height = max(icon_size, round(55 * density))
+                    position_y = row_top + max(0, (row_height - content_height) // 2)
+                    icon_left = cell_left + 3
+                    canvas.panel(
+                        (icon_left, position_y, icon_left + icon_size, position_y + icon_size),
+                        fill=canvas.recess,
+                        outline=canvas.recess,
+                        radius=6,
+                    )
+                    canvas.paste(
+                        self.assets.entity(entry.piece),
+                        (icon_left + 2, position_y + 2, icon_left + icon_size - 2, position_y + icon_size - 2),
+                    )
+                    text_left = icon_left + icon_size + 5
+                    text_right = cell_left + cell_width - 2
+                    text_bottom = min(
+                        row_top + row_height - reference_size - 7,
+                        position_y + content_height - reference_size - 5,
+                    )
+                    height = canvas.text(
+                        (text_left, position_y, text_right, text_bottom),
+                        short_piece(entry.piece.name),
+                        name_size,
+                        minimum=max(8, round(10 * density)),
+                        max_lines=2 if text_bottom - position_y >= 24 else 1,
+                    )
+                    canvas.text(
+                        (text_left, position_y + height + 3, text_right, row_top + row_height - 2),
+                        " / ".join(entry.references),
+                        reference_size,
+                        fill=canvas.accent,
+                        minimum=7,
+                        max_lines=1,
+                    )
+                else:
+                    compact_icon_size = max(14, min(30, round(38 * density)))
+                    icon_left = cell_left + (cell_width - compact_icon_size) // 2
+                    position_y = row_top + 2
+                    canvas.panel(
+                        (icon_left, position_y, icon_left + compact_icon_size, position_y + compact_icon_size),
+                        fill=canvas.recess,
+                        outline=canvas.recess,
+                        radius=5,
+                    )
+                    canvas.paste(
+                        self.assets.entity(entry.piece),
+                        (
+                            icon_left + 2,
+                            position_y + 2,
+                            icon_left + compact_icon_size - 2,
+                            position_y + compact_icon_size - 2,
+                        ),
+                    )
+                    name_top = position_y + compact_icon_size + 2
+                    reference_top = row_top + row_height - reference_size - 3
+                    canvas.text(
+                        (cell_left, name_top, cell_left + cell_width, reference_top - 2),
+                        short_piece(entry.piece.name),
+                        max(8, round(15 * density)),
+                        minimum=7,
+                        align="center",
+                        max_lines=2,
+                    )
+                    canvas.text(
+                        (cell_left, reference_top, cell_left + cell_width, row_top + row_height - 1),
+                        " / ".join(entry.references),
+                        max(8, round(13 * density)),
+                        minimum=7,
+                        fill=canvas.accent,
+                        align="center",
+                        max_lines=1,
+                    )
                 if index < len(entries) - 1:
                     canvas.line(left, position_y + row_height - 1, edge, canvas.palette["subtle_line"])
                 self.record(
@@ -465,6 +582,7 @@ class BuildCardRenderer:
 
     def identity(self, canvas: Surface, build: CharacterBuild, profile: dict, avatar: dict, box: Box) -> None:
         """Use a narrower artwork column and readable identity, ratings, and base attributes."""
+        canvas.region("identity", box)
         start_x, top, right, bottom = box
         canvas.panel(box, fill=canvas.palette["identity"], outline=canvas.palette["identity"])
         canvas.draw.ellipse(
@@ -494,7 +612,7 @@ class BuildCardRenderer:
             build.character.name,
             94,
             weight="bold",
-            minimum=48,
+            minimum=30,
             max_lines=1,
         )
         details = [
@@ -591,6 +709,7 @@ class BuildCardRenderer:
 
     def synergies(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Grid every recommended partner, adding rows before reducing tile sizes."""
+        canvas.region("synergies", box)
         canvas.panel(box)
         canvas.heading(box, "Synergies", "Recommended partners", len(build.synergies))
         start_x, top, right, bottom = box
@@ -598,7 +717,8 @@ class BuildCardRenderer:
         rows = max(1, (len(build.synergies) + columns - 1) // columns)
         width = (right - start_x - 30) // columns
         row_height = (bottom - top - 96) // rows
-        density = min(1.0, row_height / 100, width / 80)
+        baseline_density = min(1.0, ((right - start_x - 30) // 7) / 80)
+        density = min(baseline_density, row_height / 100, width / 80)
         portrait_size = max(24, round(58 * density))
         name_size = max(11, round(19 * density))
         for index, synergy in enumerate(build.synergies):
@@ -619,18 +739,21 @@ class BuildCardRenderer:
                 synergy.character.name,
                 name_size,
                 align="center",
-                minimum=max(9, round(14 * density)),
+                minimum=max(9, round(10 * density)),
                 max_lines=2,
             )
             self.record("synergies", synergy.character.identifier)
 
     def potentials(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Keep all five cumulative solo/team comparisons and add the real potential glyphs."""
+        canvas.region("potentials", box)
         canvas.panel(box)
         canvas.heading(box, "Potentials", "Cumulative solo  /  team")
         start_x, top, right, _ = box
         width = (right - start_x - 26) // max(1, len(build.potentials))
-        density = min(1.0, width / 104)
+        baseline_width = (right - start_x - 26) // 5
+        baseline_density = min(1.0, baseline_width / 104)
+        density = min(baseline_density, width / 104)
         icon_size = max(24, round(46 * density))
         label_size = max(11, round(19 * density))
         for index, potential in enumerate(build.potentials):
@@ -679,6 +802,7 @@ class BuildCardRenderer:
 
     def damage(self, canvas: Surface, build: CharacterBuild, box: Box) -> None:
         """Render the original pie values without renormalizing published rounding."""
+        canvas.region("damage", box)
         canvas.panel(box)
         canvas.heading(box, "Damage split", "Published damage shares")
         contributions = [
@@ -735,7 +859,7 @@ class BuildCardRenderer:
             )
         else:
             canvas.text((start_x + 20, top + 160, right - 20, top + 190), "No damage data", 18, fill=MUTED)
-        columns = 1 if len(contributions) <= 4 else 2
+        columns = 1
         legend_rows = max(1, (len(contributions) + columns - 1) // columns)
         row_height = min(34, (box[3] - top - 114) // legend_rows) if contributions else 28
         column_width = (right - start_x - 183) // columns
@@ -769,6 +893,7 @@ class BuildCardRenderer:
 
     def priority(self, canvas: Surface, build: CharacterBuild, avatar: dict, box: Box) -> None:
         """Show all skill priority rows and use placeholders for missing Enka art."""
+        canvas.region("priority", box)
         canvas.panel(box)
         canvas.heading(box, "Skill priority", " / ".join(priority.archetype for priority in build.skill_priority))
         start_x, top, right, bottom = box
@@ -778,37 +903,47 @@ class BuildCardRenderer:
             "Combo Skill": "Combo",
             "Ultimate": "Ultimate",
         }
-        row_height = (bottom - top - 94) // max(1, len(build.skill_priority))
-        for row, priority in enumerate(build.skill_priority):
-            row_top = top + 91 + row * row_height
-            count = max(1, len(priority.skills))
-            cell_width = (right - start_x - 24) // count
+        skill_rows = [max(1, (len(priority.skills) + 3) // 4) for priority in build.skill_priority]
+        row_height = (bottom - top - 102) // max(1, sum(skill_rows))
+        cursor = top + 91
+        for priority, rows in zip(build.skill_priority, skill_rows, strict=True):
+            count = len(priority.skills)
+            columns = min(4, max(1, count))
+            cell_width = (right - start_x - 24) // columns
             density = min(1.0, row_height / 112, cell_width / 96)
-            icon_size = max(20, round(60 * density))
-            label_size = max(10, round(21 * density))
+            icon_size = max(12, min(round(60 * density), row_height - 24))
+            label_size = max(9, round(21 * density))
             for index, skill in enumerate(priority.skills):
-                left = start_x + 12 + index * cell_width
+                row, column = divmod(index, columns)
+                left = start_x + 12 + column * cell_width
+                row_top = cursor + row * row_height
                 center = left + cell_width // 2
                 icon = avatar.get("skills", {}).get(skill)
                 canvas.icon_tile(
                     self.assets.image(icon),
                     (center - icon_size // 2, row_top, center + icon_size // 2, row_top + icon_size),
                 )
+                label_top = row_top + icon_size + 3
+                label_bottom = row_top + row_height - 2
+                has_operator = index < len(priority.operators)
+                label_right = left + cell_width - (31 if has_operator else 2)
                 canvas.text(
-                    (left, row_top + icon_size + 3, left + cell_width - 2, row_top + icon_size + 27),
+                    (left, label_top, label_right, label_bottom),
                     short_skill.get(skill, skill),
                     label_size,
                     align="center",
-                    minimum=max(9, label_size - 3),
+                    minimum=max(8, label_size - 4),
                     max_lines=1,
                 )
-                if index < len(priority.operators):
+                if has_operator:
                     canvas.text(
-                        (left + cell_width - 25, row_top + 2, left + cell_width - 2, row_top + 29),
+                        (label_right + 2, label_top, left + cell_width - 2, label_bottom),
                         priority.operators[index],
-                        max(12, round(27 * density)),
+                        max(9, round(16 * density)),
                         fill=ACCENT,
                         align="center",
+                        minimum=8,
+                        max_lines=1,
                     )
                 self.record(
                     "skills",
@@ -816,12 +951,14 @@ class BuildCardRenderer:
                         "archetype": priority.archetype,
                         "name": skill,
                         "icon": icon,
-                        "operator_after": priority.operators[index] if index < len(priority.operators) else None,
+                        "operator_after": priority.operators[index] if has_operator else None,
                     },
                 )
+            cursor += rows * row_height
 
     def footer(self, canvas: Surface, build: CharacterBuild) -> None:
         """Keep patch labels and snapshot provenance visible at readable size."""
+        canvas.region("footer", (0, 1388, 1920, 1440))
         canvas.line(28, 1401, 1892)
         canvas.text(
             (28, 1412, 490, 1439), "PRYDWEN.GG  /  ARKNIGHTS: ENDFIELD", 18, weight="semibold", fill=MUTED

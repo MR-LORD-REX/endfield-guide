@@ -8,3 +8,5 @@ dist/
 __pycache__/
 *.pyc
 node_modules/
+outputs/builds/.asset-cache/
+outputs/builds/.assets.json

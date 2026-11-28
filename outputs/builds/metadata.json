@@ -1,0 +1,654 @@
+{
+  "model_version": "1.0.0",
+  "updated_at": "2026-11-28T17:23:19.675620Z",
+  "characters": [
+    {
+      "identifier": "akekuri",
+      "name": "Akekuri",
+      "slug": "akekuri",
+      "images": {
+        "light": {
+          "path": "outputs/builds/akekuri/akekuri_light.png",
+          "raw_git_url": "outputs/builds/akekuri/akekuri_light.png",
+          "blob_url": "outputs/builds/akekuri/akekuri_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/akekuri/akekuri_dark.png",
+          "raw_git_url": "outputs/builds/akekuri/akekuri_dark.png",
+          "blob_url": "outputs/builds/akekuri/akekuri_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "alesh",
+      "name": "Alesh",
+      "slug": "alesh",
+      "images": {
+        "light": {
+          "path": "outputs/builds/alesh/alesh_light.png",
+          "raw_git_url": "outputs/builds/alesh/alesh_light.png",
+          "blob_url": "outputs/builds/alesh/alesh_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/alesh/alesh_dark.png",
+          "raw_git_url": "outputs/builds/alesh/alesh_dark.png",
+          "blob_url": "outputs/builds/alesh/alesh_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "antal",
+      "name": "Antal",
+      "slug": "antal",
+      "images": {
+        "light": {
+          "path": "outputs/builds/antal/antal_light.png",
+          "raw_git_url": "outputs/builds/antal/antal_light.png",
+          "blob_url": "outputs/builds/antal/antal_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/antal/antal_dark.png",
+          "raw_git_url": "outputs/builds/antal/antal_dark.png",
+          "blob_url": "outputs/builds/antal/antal_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "arcane",
+      "name": "Arcane",
+      "slug": "arcane",
+      "images": {
+        "light": {
+          "path": "outputs/builds/arcane/arcane_light.png",
+          "raw_git_url": "outputs/builds/arcane/arcane_light.png",
+          "blob_url": "outputs/builds/arcane/arcane_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/arcane/arcane_dark.png",
+          "raw_git_url": "outputs/builds/arcane/arcane_dark.png",
+          "blob_url": "outputs/builds/arcane/arcane_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "arclight",
+      "name": "Arclight",
+      "slug": "arclight",
+      "images": {
+        "light": {
+          "path": "outputs/builds/arclight/arclight_light.png",
+          "raw_git_url": "outputs/builds/arclight/arclight_light.png",
+          "blob_url": "outputs/builds/arclight/arclight_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/arclight/arclight_dark.png",
+          "raw_git_url": "outputs/builds/arclight/arclight_dark.png",
+          "blob_url": "outputs/builds/arclight/arclight_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "ardelia",
+      "name": "Ardelia",
+      "slug": "ardelia",
+      "images": {
+        "light": {
+          "path": "outputs/builds/ardelia/ardelia_light.png",
+          "raw_git_url": "outputs/builds/ardelia/ardelia_light.png",
+          "blob_url": "outputs/builds/ardelia/ardelia_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/ardelia/ardelia_dark.png",
+          "raw_git_url": "outputs/builds/ardelia/ardelia_dark.png",
+          "blob_url": "outputs/builds/ardelia/ardelia_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "argent-flow",
+      "name": "Argent Flow",
+      "slug": "argent-flow",
+      "images": {
+        "light": {
+          "path": "outputs/builds/argent-flow/argent-flow_light.png",
+          "raw_git_url": "outputs/builds/argent-flow/argent-flow_light.png",
+          "blob_url": "outputs/builds/argent-flow/argent-flow_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/argent-flow/argent-flow_dark.png",
+          "raw_git_url": "outputs/builds/argent-flow/argent-flow_dark.png",
+          "blob_url": "outputs/builds/argent-flow/argent-flow_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "avywenna",
+      "name": "Avywenna",
+      "slug": "avywenna",
+      "images": {
+        "light": {
+          "path": "outputs/builds/avywenna/avywenna_light.png",
+          "raw_git_url": "outputs/builds/avywenna/avywenna_light.png",
+          "blob_url": "outputs/builds/avywenna/avywenna_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/avywenna/avywenna_dark.png",
+          "raw_git_url": "outputs/builds/avywenna/avywenna_dark.png",
+          "blob_url": "outputs/builds/avywenna/avywenna_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "camille",
+      "name": "Camille",
+      "slug": "camille",
+      "images": {
+        "light": {
+          "path": "outputs/builds/camille/camille_light.png",
+          "raw_git_url": "outputs/builds/camille/camille_light.png",
+          "blob_url": "outputs/builds/camille/camille_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/camille/camille_dark.png",
+          "raw_git_url": "outputs/builds/camille/camille_dark.png",
+          "blob_url": "outputs/builds/camille/camille_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "catcher",
+      "name": "Catcher",
+      "slug": "catcher",
+      "images": {
+        "light": {
+          "path": "outputs/builds/catcher/catcher_light.png",
+          "raw_git_url": "outputs/builds/catcher/catcher_light.png",
+          "blob_url": "outputs/builds/catcher/catcher_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/catcher/catcher_dark.png",
+          "raw_git_url": "outputs/builds/catcher/catcher_dark.png",
+          "blob_url": "outputs/builds/catcher/catcher_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "chen-qianyu",
+      "name": "Chen Qianyu",
+      "slug": "chen-qianyu",
+      "images": {
+        "light": {
+          "path": "outputs/builds/chen-qianyu/chen-qianyu_light.png",
+          "raw_git_url": "outputs/builds/chen-qianyu/chen-qianyu_light.png",
+          "blob_url": "outputs/builds/chen-qianyu/chen-qianyu_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/chen-qianyu/chen-qianyu_dark.png",
+          "raw_git_url": "outputs/builds/chen-qianyu/chen-qianyu_dark.png",
+          "blob_url": "outputs/builds/chen-qianyu/chen-qianyu_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "da-pan",
+      "name": "Da Pan",
+      "slug": "da-pan",
+      "images": {
+        "light": {
+          "path": "outputs/builds/da-pan/da-pan_light.png",
+          "raw_git_url": "outputs/builds/da-pan/da-pan_light.png",
+          "blob_url": "outputs/builds/da-pan/da-pan_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/da-pan/da-pan_dark.png",
+          "raw_git_url": "outputs/builds/da-pan/da-pan_dark.png",
+          "blob_url": "outputs/builds/da-pan/da-pan_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "ember",
+      "name": "Ember",
+      "slug": "ember",
+      "images": {
+        "light": {
+          "path": "outputs/builds/ember/ember_light.png",
+          "raw_git_url": "outputs/builds/ember/ember_light.png",
+          "blob_url": "outputs/builds/ember/ember_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/ember/ember_dark.png",
+          "raw_git_url": "outputs/builds/ember/ember_dark.png",
+          "blob_url": "outputs/builds/ember/ember_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "endministrator",
+      "name": "Endministrator",
+      "slug": "endministrator",
+      "images": {
+        "light": {
+          "path": "outputs/builds/endministrator/endministrator_light.png",
+          "raw_git_url": "outputs/builds/endministrator/endministrator_light.png",
+          "blob_url": "outputs/builds/endministrator/endministrator_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/endministrator/endministrator_dark.png",
+          "raw_git_url": "outputs/builds/endministrator/endministrator_dark.png",
+          "blob_url": "outputs/builds/endministrator/endministrator_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "estella",
+      "name": "Estella",
+      "slug": "estella",
+      "images": {
+        "light": {
+          "path": "outputs/builds/estella/estella_light.png",
+          "raw_git_url": "outputs/builds/estella/estella_light.png",
+          "blob_url": "outputs/builds/estella/estella_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/estella/estella_dark.png",
+          "raw_git_url": "outputs/builds/estella/estella_dark.png",
+          "blob_url": "outputs/builds/estella/estella_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "fluorite",
+      "name": "Fluorite",
+      "slug": "fluorite",
+      "images": {
+        "light": {
+          "path": "outputs/builds/fluorite/fluorite_light.png",
+          "raw_git_url": "outputs/builds/fluorite/fluorite_light.png",
+          "blob_url": "outputs/builds/fluorite/fluorite_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/fluorite/fluorite_dark.png",
+          "raw_git_url": "outputs/builds/fluorite/fluorite_dark.png",
+          "blob_url": "outputs/builds/fluorite/fluorite_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "gilberta",
+      "name": "Gilberta",
+      "slug": "gilberta",
+      "images": {
+        "light": {
+          "path": "outputs/builds/gilberta/gilberta_light.png",
+          "raw_git_url": "outputs/builds/gilberta/gilberta_light.png",
+          "blob_url": "outputs/builds/gilberta/gilberta_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/gilberta/gilberta_dark.png",
+          "raw_git_url": "outputs/builds/gilberta/gilberta_dark.png",
+          "blob_url": "outputs/builds/gilberta/gilberta_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "kay",
+      "name": "Kay",
+      "slug": "kay",
+      "images": {
+        "light": {
+          "path": "outputs/builds/kay/kay_light.png",
+          "raw_git_url": "outputs/builds/kay/kay_light.png",
+          "blob_url": "outputs/builds/kay/kay_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/kay/kay_dark.png",
+          "raw_git_url": "outputs/builds/kay/kay_dark.png",
+          "blob_url": "outputs/builds/kay/kay_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "laevatain",
+      "name": "Laevatain",
+      "slug": "laevatain",
+      "images": {
+        "light": {
+          "path": "outputs/builds/laevatain/laevatain_light.png",
+          "raw_git_url": "outputs/builds/laevatain/laevatain_light.png",
+          "blob_url": "outputs/builds/laevatain/laevatain_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/laevatain/laevatain_dark.png",
+          "raw_git_url": "outputs/builds/laevatain/laevatain_dark.png",
+          "blob_url": "outputs/builds/laevatain/laevatain_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "last-rite",
+      "name": "Last Rite",
+      "slug": "last-rite",
+      "images": {
+        "light": {
+          "path": "outputs/builds/last-rite/last-rite_light.png",
+          "raw_git_url": "outputs/builds/last-rite/last-rite_light.png",
+          "blob_url": "outputs/builds/last-rite/last-rite_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/last-rite/last-rite_dark.png",
+          "raw_git_url": "outputs/builds/last-rite/last-rite_dark.png",
+          "blob_url": "outputs/builds/last-rite/last-rite_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "lifeng",
+      "name": "Lifeng",
+      "slug": "lifeng",
+      "images": {
+        "light": {
+          "path": "outputs/builds/lifeng/lifeng_light.png",
+          "raw_git_url": "outputs/builds/lifeng/lifeng_light.png",
+          "blob_url": "outputs/builds/lifeng/lifeng_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/lifeng/lifeng_dark.png",
+          "raw_git_url": "outputs/builds/lifeng/lifeng_dark.png",
+          "blob_url": "outputs/builds/lifeng/lifeng_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "liino",
+      "name": "Liino",
+      "slug": "liino",
+      "images": {
+        "light": {
+          "path": "outputs/builds/liino/liino_light.png",
+          "raw_git_url": "outputs/builds/liino/liino_light.png",
+          "blob_url": "outputs/builds/liino/liino_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/liino/liino_dark.png",
+          "raw_git_url": "outputs/builds/liino/liino_dark.png",
+          "blob_url": "outputs/builds/liino/liino_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "mi-fu",
+      "name": "Mi Fu",
+      "slug": "mi-fu",
+      "images": {
+        "light": {
+          "path": "outputs/builds/mi-fu/mi-fu_light.png",
+          "raw_git_url": "outputs/builds/mi-fu/mi-fu_light.png",
+          "blob_url": "outputs/builds/mi-fu/mi-fu_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/mi-fu/mi-fu_dark.png",
+          "raw_git_url": "outputs/builds/mi-fu/mi-fu_dark.png",
+          "blob_url": "outputs/builds/mi-fu/mi-fu_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "mimino",
+      "name": "Mimino",
+      "slug": "mimino",
+      "images": {
+        "light": {
+          "path": "outputs/builds/mimino/mimino_light.png",
+          "raw_git_url": "outputs/builds/mimino/mimino_light.png",
+          "blob_url": "outputs/builds/mimino/mimino_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/mimino/mimino_dark.png",
+          "raw_git_url": "outputs/builds/mimino/mimino_dark.png",
+          "blob_url": "outputs/builds/mimino/mimino_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "perlica",
+      "name": "Perlica",
+      "slug": "perlica",
+      "images": {
+        "light": {
+          "path": "outputs/builds/perlica/perlica_light.png",
+          "raw_git_url": "outputs/builds/perlica/perlica_light.png",
+          "blob_url": "outputs/builds/perlica/perlica_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/perlica/perlica_dark.png",
+          "raw_git_url": "outputs/builds/perlica/perlica_dark.png",
+          "blob_url": "outputs/builds/perlica/perlica_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "pogranichnik",
+      "name": "Pogranichnik",
+      "slug": "pogranichnik",
+      "images": {
+        "light": {
+          "path": "outputs/builds/pogranichnik/pogranichnik_light.png",
+          "raw_git_url": "outputs/builds/pogranichnik/pogranichnik_light.png",
+          "blob_url": "outputs/builds/pogranichnik/pogranichnik_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/pogranichnik/pogranichnik_dark.png",
+          "raw_git_url": "outputs/builds/pogranichnik/pogranichnik_dark.png",
+          "blob_url": "outputs/builds/pogranichnik/pogranichnik_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "purrchena",
+      "name": "Purrchena",
+      "slug": "purrchena",
+      "images": {
+        "light": {
+          "path": "outputs/builds/purrchena/purrchena_light.png",
+          "raw_git_url": "outputs/builds/purrchena/purrchena_light.png",
+          "blob_url": "outputs/builds/purrchena/purrchena_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/purrchena/purrchena_dark.png",
+          "raw_git_url": "outputs/builds/purrchena/purrchena_dark.png",
+          "blob_url": "outputs/builds/purrchena/purrchena_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "rossi",
+      "name": "Rossi",
+      "slug": "rossi",
+      "images": {
+        "light": {
+          "path": "outputs/builds/rossi/rossi_light.png",
+          "raw_git_url": "outputs/builds/rossi/rossi_light.png",
+          "blob_url": "outputs/builds/rossi/rossi_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/rossi/rossi_dark.png",
+          "raw_git_url": "outputs/builds/rossi/rossi_dark.png",
+          "blob_url": "outputs/builds/rossi/rossi_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "si",
+      "name": "Si",
+      "slug": "si",
+      "images": {
+        "light": {
+          "path": "outputs/builds/si/si_light.png",
+          "raw_git_url": "outputs/builds/si/si_light.png",
+          "blob_url": "outputs/builds/si/si_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/si/si_dark.png",
+          "raw_git_url": "outputs/builds/si/si_dark.png",
+          "blob_url": "outputs/builds/si/si_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "snowshine",
+      "name": "Snowshine",
+      "slug": "snowshine",
+      "images": {
+        "light": {
+          "path": "outputs/builds/snowshine/snowshine_light.png",
+          "raw_git_url": "outputs/builds/snowshine/snowshine_light.png",
+          "blob_url": "outputs/builds/snowshine/snowshine_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/snowshine/snowshine_dark.png",
+          "raw_git_url": "outputs/builds/snowshine/snowshine_dark.png",
+          "blob_url": "outputs/builds/snowshine/snowshine_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "tangtang",
+      "name": "Tangtang",
+      "slug": "tangtang",
+      "images": {
+        "light": {
+          "path": "outputs/builds/tangtang/tangtang_light.png",
+          "raw_git_url": "outputs/builds/tangtang/tangtang_light.png",
+          "blob_url": "outputs/builds/tangtang/tangtang_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/tangtang/tangtang_dark.png",
+          "raw_git_url": "outputs/builds/tangtang/tangtang_dark.png",
+          "blob_url": "outputs/builds/tangtang/tangtang_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "typhoeus",
+      "name": "Typhoeus",
+      "slug": "typhoeus",
+      "images": {
+        "light": {
+          "path": "outputs/builds/typhoeus/typhoeus_light.png",
+          "raw_git_url": "outputs/builds/typhoeus/typhoeus_light.png",
+          "blob_url": "outputs/builds/typhoeus/typhoeus_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/typhoeus/typhoeus_dark.png",
+          "raw_git_url": "outputs/builds/typhoeus/typhoeus_dark.png",
+          "blob_url": "outputs/builds/typhoeus/typhoeus_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "wulfgard",
+      "name": "Wulfgard",
+      "slug": "wulfgard",
+      "images": {
+        "light": {
+          "path": "outputs/builds/wulfgard/wulfgard_light.png",
+          "raw_git_url": "outputs/builds/wulfgard/wulfgard_light.png",
+          "blob_url": "outputs/builds/wulfgard/wulfgard_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/wulfgard/wulfgard_dark.png",
+          "raw_git_url": "outputs/builds/wulfgard/wulfgard_dark.png",
+          "blob_url": "outputs/builds/wulfgard/wulfgard_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "xaihi",
+      "name": "Xaihi",
+      "slug": "xaihi",
+      "images": {
+        "light": {
+          "path": "outputs/builds/xaihi/xaihi_light.png",
+          "raw_git_url": "outputs/builds/xaihi/xaihi_light.png",
+          "blob_url": "outputs/builds/xaihi/xaihi_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/xaihi/xaihi_dark.png",
+          "raw_git_url": "outputs/builds/xaihi/xaihi_dark.png",
+          "blob_url": "outputs/builds/xaihi/xaihi_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "yvonne",
+      "name": "Yvonne",
+      "slug": "yvonne",
+      "images": {
+        "light": {
+          "path": "outputs/builds/yvonne/yvonne_light.png",
+          "raw_git_url": "outputs/builds/yvonne/yvonne_light.png",
+          "blob_url": "outputs/builds/yvonne/yvonne_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/yvonne/yvonne_dark.png",
+          "raw_git_url": "outputs/builds/yvonne/yvonne_dark.png",
+          "blob_url": "outputs/builds/yvonne/yvonne_dark.png"
+        }
+      },
+      "teams": []
+    },
+    {
+      "identifier": "zhuang-fangyi",
+      "name": "Zhuang Fangyi",
+      "slug": "zhuang-fangyi",
+      "images": {
+        "light": {
+          "path": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png",
+          "raw_git_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png",
+          "blob_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_light.png"
+        },
+        "dark": {
+          "path": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png",
+          "raw_git_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png",
+          "blob_url": "outputs/builds/zhuang-fangyi/zhuang-fangyi_dark.png"
+        }
+      },
+      "teams": []
+    }
+  ]
+}

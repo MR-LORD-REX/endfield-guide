@@ -1,0 +1,6798 @@
+{
+  "character": "da-pan",
+  "design": "white-concise-studio",
+  "theme": "dark",
+  "width": 1920,
+  "height": 1440,
+  "expected_counts": {
+    "weapons": 6,
+    "sets": 3,
+    "alternatives": 2,
+    "loadout_pieces": 12,
+    "alternative_pieces": 2,
+    "pieces": 27,
+    "teams": 4,
+    "team_members": 16,
+    "synergies": 6,
+    "potentials": 5,
+    "slices": 5,
+    "skills": 4,
+    "attributes": 0,
+    "ratings": 1
+  },
+  "drawn_counts": {
+    "weapons": 6,
+    "sets": 3,
+    "alternatives": 2,
+    "loadout_pieces": 12,
+    "alternative_pieces": 2,
+    "pieces": 27,
+    "teams": 4,
+    "team_members": 16,
+    "synergies": 6,
+    "potentials": 5,
+    "slices": 5,
+    "skills": 4,
+    "attributes": 0,
+    "ratings": 1
+  },
+  "records": {
+    "weapons": [
+      {
+        "identifier": "weapon-69",
+        "potential": 0,
+        "solo": "125.1%",
+        "team": "109.7%"
+      },
+      {
+        "identifier": "weapon-27",
+        "potential": 0,
+        "solo": "116.8%",
+        "team": "106.5%"
+      },
+      {
+        "identifier": "weapon-71",
+        "potential": 5,
+        "solo": "104.5%",
+        "team": "101.7%"
+      },
+      {
+        "identifier": "weapon-29",
+        "potential": 0,
+        "solo": "100%",
+        "team": "100%"
+      },
+      {
+        "identifier": "weapon-22",
+        "potential": 5,
+        "solo": "97.9%",
+        "team": "99.2%"
+      },
+      {
+        "identifier": "weapon-19",
+        "potential": 5,
+        "solo": "79%",
+        "team": "91.8%"
+      }
+    ],
+    "team_members": [
+      {
+        "team": 1,
+        "character": "da-pan"
+      },
+      {
+        "team": 1,
+        "character": "lifeng"
+      },
+      {
+        "team": 1,
+        "character": "chen-qianyu"
+      },
+      {
+        "team": 1,
+        "character": "ardelia"
+      },
+      {
+        "team": 2,
+        "character": "da-pan"
+      },
+      {
+        "team": 2,
+        "character": "pogranichnik"
+      },
+      {
+        "team": 2,
+        "character": "chen-qianyu"
+      },
+      {
+        "team": 2,
+        "character": "ardelia"
+      },
+      {
+        "team": 3,
+        "character": "da-pan"
+      },
+      {
+        "team": 3,
+        "character": "endministrator"
+      },
+      {
+        "team": 3,
+        "character": "chen-qianyu"
+      },
+      {
+        "team": 3,
+        "character": "ardelia"
+      },
+      {
+        "team": 4,
+        "character": "da-pan"
+      },
+      {
+        "team": 4,
+        "character": "lifeng"
+      },
+      {
+        "team": 4,
+        "character": "chen-qianyu"
+      },
+      {
+        "team": 4,
+        "character": "pogranichnik"
+      }
+    ],
+    "teams": [
+      {
+        "index": 1,
+        "name": "Team #1",
+        "members": [
+          "da-pan",
+          "lifeng",
+          "chen-qianyu",
+          "ardelia"
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Team #2",
+        "members": [
+          "da-pan",
+          "pogranichnik",
+          "chen-qianyu",
+          "ardelia"
+        ]
+      },
+      {
+        "index": 3,
+        "name": "Team #3",
+        "members": [
+          "da-pan",
+          "endministrator",
+          "chen-qianyu",
+          "ardelia"
+        ]
+      },
+      {
+        "index": 4,
+        "name": "Team #4",
+        "members": [
+          "da-pan",
+          "lifeng",
+          "chen-qianyu",
+          "pogranichnik"
+        ]
+      }
+    ],
+    "ratings": [
+      {
+        "role": "Damage",
+        "tier": "T1"
+      }
+    ],
+    "loadout_pieces": [
+      {
+        "set": 1,
+        "slot": "Armor",
+        "identifier": "gear-129",
+        "name": "Grizzled Edge Armor"
+      },
+      {
+        "set": 1,
+        "slot": "Gloves",
+        "identifier": "gear-127",
+        "name": "Grizzled Edge Gauntlets"
+      },
+      {
+        "set": 1,
+        "slot": "Kit 1",
+        "identifier": "gear-125",
+        "name": "Grizzled Edge Push Knife"
+      },
+      {
+        "set": 1,
+        "slot": "Kit 2",
+        "identifier": "gear-81",
+        "name": "Swordmancer NAV Beacon"
+      },
+      {
+        "set": 2,
+        "slot": "Armor",
+        "identifier": "gear-80",
+        "name": "Swordmancer Light Armor"
+      },
+      {
+        "set": 2,
+        "slot": "Gloves",
+        "identifier": "gear-117",
+        "name": "Swordmancer TAC Gauntlets T1"
+      },
+      {
+        "set": 2,
+        "slot": "Kit 1",
+        "identifier": "gear-81",
+        "name": "Swordmancer NAV Beacon"
+      },
+      {
+        "set": 2,
+        "slot": "Kit 2",
+        "identifier": "gear-81",
+        "name": "Swordmancer NAV Beacon"
+      },
+      {
+        "set": 3,
+        "slot": "Armor",
+        "identifier": "gear-3",
+        "name": "Aethertech Plating"
+      },
+      {
+        "set": 3,
+        "slot": "Gloves",
+        "identifier": "gear-64",
+        "name": "Swordmancer TAC Gloves"
+      },
+      {
+        "set": 3,
+        "slot": "Kit 1",
+        "identifier": "gear-4",
+        "name": "Aethertech Stabilizer"
+      },
+      {
+        "set": 3,
+        "slot": "Kit 2",
+        "identifier": "gear-4",
+        "name": "Aethertech Stabilizer"
+      }
+    ],
+    "sets": [
+      {
+        "index": 1,
+        "name": "Grizzled Edge"
+      },
+      {
+        "index": 2,
+        "name": "Swordmancer"
+      },
+      {
+        "index": 3,
+        "name": "Aethertech"
+      }
+    ],
+    "alternatives": [
+      {
+        "reference": "A2.1",
+        "pieces": [
+          "gear-79"
+        ],
+        "condition": "Alternative"
+      },
+      {
+        "reference": "A2.2",
+        "pieces": [
+          "gear-70"
+        ],
+        "condition": "Energy"
+      }
+    ],
+    "alternative_pieces": [
+      {
+        "reference": "A2.1",
+        "identifier": "gear-79"
+      },
+      {
+        "reference": "A2.2",
+        "identifier": "gear-70"
+      }
+    ],
+    "pieces": [
+      {
+        "identifier": "gear-129",
+        "slot": "Armor",
+        "name": "Grizzled Edge Armor",
+        "references": [
+          "S1"
+        ]
+      },
+      {
+        "identifier": "gear-80",
+        "slot": "Armor",
+        "name": "Swordmancer Light Armor",
+        "references": [
+          "S2"
+        ]
+      },
+      {
+        "identifier": "gear-70",
+        "slot": "Armor",
+        "name": "Type 50 Yinglung Heavy Armor",
+        "references": [
+          "A2.2",
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-3",
+        "slot": "Armor",
+        "name": "Aethertech Plating",
+        "references": [
+          "S3",
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-8",
+        "slot": "Armor",
+        "name": "Bonekrusha Heavy Armor T1",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-11",
+        "slot": "Armor",
+        "name": "Bonekrusha Poncho",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-62",
+        "slot": "Armor",
+        "name": "Swordmancer Heavy Armor",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-73",
+        "slot": "Armor",
+        "name": "Type 50 Yinglung Light Armor",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-127",
+        "slot": "Gloves",
+        "name": "Grizzled Edge Gauntlets",
+        "references": [
+          "S1"
+        ]
+      },
+      {
+        "identifier": "gear-117",
+        "slot": "Gloves",
+        "name": "Swordmancer TAC Gauntlets T1",
+        "references": [
+          "S2"
+        ]
+      },
+      {
+        "identifier": "gear-64",
+        "slot": "Gloves",
+        "name": "Swordmancer TAC Gloves",
+        "references": [
+          "S3",
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-2",
+        "slot": "Gloves",
+        "name": "Aethertech Gloves",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-63",
+        "slot": "Gloves",
+        "name": "Swordmancer TAC Gauntlets",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-68",
+        "slot": "Gloves",
+        "name": "Type 50 Yinglung Gloves",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-69",
+        "slot": "Gloves",
+        "name": "Type 50 Yinglung Gloves T1",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-125",
+        "slot": "Kit",
+        "name": "Grizzled Edge Push Knife",
+        "references": [
+          "S1"
+        ]
+      },
+      {
+        "identifier": "gear-81",
+        "slot": "Kit",
+        "name": "Swordmancer NAV Beacon",
+        "references": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "identifier": "gear-79",
+        "slot": "Kit",
+        "name": "Swordmancer Micro Filter",
+        "references": [
+          "A2.1"
+        ]
+      },
+      {
+        "identifier": "gear-4",
+        "slot": "Kit",
+        "name": "Aethertech Stabilizer",
+        "references": [
+          "S3",
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-1",
+        "slot": "Kit",
+        "name": "Aethertech Analysis Band",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-9",
+        "slot": "Kit",
+        "name": "Bonekrusha Mask",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-24",
+        "slot": "Kit",
+        "name": "Frontiers Comm",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-41",
+        "slot": "Kit",
+        "name": "LYNX Slab",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-61",
+        "slot": "Kit",
+        "name": "Swordmancer Flint",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-67",
+        "slot": "Kit",
+        "name": "Turbid Cutting Torch",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-72",
+        "slot": "Kit",
+        "name": "Type 50 Yinglung Knife T1",
+        "references": [
+          "Comparison"
+        ]
+      },
+      {
+        "identifier": "gear-74",
+        "slot": "Kit",
+        "name": "Type 50 Yinglung Radar",
+        "references": [
+          "Comparison"
+        ]
+      }
+    ],
+    "synergies": [
+      "chen-qianyu",
+      "pogranichnik",
+      "lifeng",
+      "ardelia",
+      "endministrator",
+      "rossi"
+    ],
+    "potentials": [
+      {
+        "potential": 1,
+        "name": "Fine Cooking",
+        "solo": "100%",
+        "team": "100%"
+      },
+      {
+        "potential": 2,
+        "name": "Harmonized Flavors",
+        "solo": "100%",
+        "team": "100%"
+      },
+      {
+        "potential": 3,
+        "name": "Model Employee",
+        "solo": "105.67%",
+        "team": "102.2%"
+      },
+      {
+        "potential": 4,
+        "name": "Special Blend",
+        "solo": "106.41%",
+        "team": "102.5%"
+      },
+      {
+        "potential": 5,
+        "name": "Fire it Up",
+        "solo": "106.41%",
+        "team": "102.5%"
+      }
+    ],
+    "slices": [
+      {
+        "chart": "Da Pan Damage Split",
+        "label": "Basic Attack",
+        "percent": "14.07"
+      },
+      {
+        "chart": "Da Pan Damage Split",
+        "label": "Battle Skill",
+        "percent": "7.79"
+      },
+      {
+        "chart": "Da Pan Damage Split",
+        "label": "Combo Skill",
+        "percent": "16.71"
+      },
+      {
+        "chart": "Da Pan Damage Split",
+        "label": "Ultimate",
+        "percent": "3.95"
+      },
+      {
+        "chart": "Da Pan Damage Split",
+        "label": "Reactions",
+        "percent": "57.49"
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "name": "Basic Attack",
+        "icon": "https://enka.network/ui/ef/skillicon/icon_attack_claym.png",
+        "operator_after": ">"
+      },
+      {
+        "archetype": "Main Field",
+        "name": "Combo Skill",
+        "icon": "https://enka.network/ui/ef/skillicon/icon_combo_skill_dapan_01.png",
+        "operator_after": ">"
+      },
+      {
+        "archetype": "Main Field",
+        "name": "Battle Skill",
+        "icon": "https://enka.network/ui/ef/skillicon/icon_skill_dapan_01.png",
+        "operator_after": "="
+      },
+      {
+        "archetype": "Main Field",
+        "name": "Ultimate",
+        "icon": "https://enka.network/ui/ef/skillicon/icon_ultimate_skill_dapan_01.png",
+        "operator_after": null
+      }
+    ]
+  },
+  "text": [
+    {
+      "value": "ENDFIELD",
+      "size": 26,
+      "weight": "bold",
+      "box": [
+        65,
+        24,
+        210,
+        51
+      ],
+      "ink": [
+        [
+          65.0,
+          24,
+          181.0,
+          43
+        ]
+      ],
+      "section": "masthead"
+    },
+    {
+      "value": "OPERATOR BUILD GUIDE",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        230,
+        29,
+        760,
+        54
+      ],
+      "ink": [
+        [
+          230.0,
+          29,
+          442.0,
+          44
+        ]
+      ],
+      "section": "masthead"
+    },
+    {
+      "value": "STUDIO  /  WHITE CONCISE",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        1460,
+        29,
+        1892,
+        54
+      ],
+      "ink": [
+        [
+          1667.0,
+          29,
+          1892.0,
+          44
+        ]
+      ],
+      "section": "masthead"
+    },
+    {
+      "value": "Weapons",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        62,
+        92,
+        468,
+        128
+      ],
+      "ink": [
+        [
+          62.0,
+          92,
+          185.0,
+          119
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "All options  /  solo \u00b7 team",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        48,
+        132,
+        508,
+        157
+      ],
+      "ink": [
+        [
+          48.0,
+          132,
+          235.0,
+          147
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "06",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        478,
+        98,
+        510,
+        122
+      ],
+      "ink": [
+        [
+          483.0,
+          98,
+          505.0,
+          113
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "01",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        189,
+        76,
+        218
+      ],
+      "ink": [
+        [
+          46.0,
+          189,
+          59.0,
+          200
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Amaranthine Tassel",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        177,
+        427,
+        198
+      ],
+      "ink": [
+        [
+          145.0,
+          177,
+          308.0,
+          191
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P0  \u00b7  ATK 510",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        203,
+        427,
+        221
+      ],
+      "ink": [
+        [
+          145.0,
+          203,
+          219.0,
+          214
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "125.1%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        177,
+        510,
+        198
+      ],
+      "ink": [
+        [
+          458.0,
+          177,
+          510.0,
+          190
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "109.7%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        203,
+        510,
+        221
+      ],
+      "ink": [
+        [
+          467.0,
+          203,
+          510.0,
+          214
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "02",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        255,
+        76,
+        284
+      ],
+      "ink": [
+        [
+          46.0,
+          255,
+          62.0,
+          266
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Exemplar",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        243,
+        427,
+        264
+      ],
+      "ink": [
+        [
+          145.0,
+          243,
+          222.0,
+          260
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P0  \u00b7  ATK 500",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        269,
+        427,
+        287
+      ],
+      "ink": [
+        [
+          145.0,
+          269,
+          222.0,
+          280
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "116.8%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        243,
+        510,
+        264
+      ],
+      "ink": [
+        [
+          458.0,
+          243,
+          510.0,
+          256
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "106.5%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        269,
+        510,
+        287
+      ],
+      "ink": [
+        [
+          467.0,
+          269,
+          510.0,
+          280
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "03",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        321,
+        76,
+        350
+      ],
+      "ink": [
+        [
+          46.0,
+          321,
+          61.0,
+          332
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Phantom Pain",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        309,
+        427,
+        330
+      ],
+      "ink": [
+        [
+          145.0,
+          309,
+          258.0,
+          323
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P5  \u00b7  ATK 490",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        335,
+        427,
+        353
+      ],
+      "ink": [
+        [
+          145.0,
+          335,
+          221.0,
+          346
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "104.5%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        309,
+        510,
+        330
+      ],
+      "ink": [
+        [
+          453.0,
+          309,
+          510.0,
+          322
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "101.7%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        335,
+        510,
+        353
+      ],
+      "ink": [
+        [
+          469.0,
+          335,
+          510.0,
+          346
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "04",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        387,
+        76,
+        416
+      ],
+      "ink": [
+        [
+          46.0,
+          387,
+          62.0,
+          398
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Sundered Prince",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        375,
+        427,
+        396
+      ],
+      "ink": [
+        [
+          145.0,
+          375,
+          280.0,
+          389
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P0  \u00b7  ATK 490",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        401,
+        427,
+        419
+      ],
+      "ink": [
+        [
+          145.0,
+          401,
+          222.0,
+          412
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "100%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        375,
+        510,
+        396
+      ],
+      "ink": [
+        [
+          469.0,
+          375,
+          510.0,
+          388
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "100%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        401,
+        510,
+        419
+      ],
+      "ink": [
+        [
+          477.0,
+          401,
+          510.0,
+          412
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "05",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        453,
+        76,
+        482
+      ],
+      "ink": [
+        [
+          46.0,
+          453,
+          61.0,
+          464
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Ancient Canal",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        441,
+        427,
+        462
+      ],
+      "ink": [
+        [
+          145.0,
+          441,
+          258.0,
+          455
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P5  \u00b7  ATK 411",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        467,
+        427,
+        485
+      ],
+      "ink": [
+        [
+          145.0,
+          467,
+          216.0,
+          478
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "97.9%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        441,
+        510,
+        462
+      ],
+      "ink": [
+        [
+          461.0,
+          441,
+          510.0,
+          454
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "99.2%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        467,
+        510,
+        485
+      ],
+      "ink": [
+        [
+          472.0,
+          467,
+          510.0,
+          478
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "06",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        46,
+        519,
+        76,
+        548
+      ],
+      "ink": [
+        [
+          46.0,
+          519,
+          61.0,
+          530
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Industry 0.1",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        145,
+        507,
+        427,
+        528
+      ],
+      "ink": [
+        [
+          145.0,
+          507,
+          237.0,
+          524
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "P5  \u00b7  ATK 341",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        145,
+        533,
+        427,
+        551
+      ],
+      "ink": [
+        [
+          145.0,
+          533,
+          218.0,
+          544
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "79%",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        426,
+        507,
+        510,
+        528
+      ],
+      "ink": [
+        [
+          476.0,
+          507,
+          510.0,
+          520
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "91.8%",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        426,
+        533,
+        510,
+        551
+      ],
+      "ink": [
+        [
+          475.0,
+          533,
+          510.0,
+          544
+        ]
+      ],
+      "section": "weapons"
+    },
+    {
+      "value": "Teams",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        62,
+        608,
+        468,
+        644
+      ],
+      "ink": [
+        [
+          62.0,
+          608,
+          152.0,
+          629
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "All compositions  /  rotations separately",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        48,
+        648,
+        508,
+        673
+      ],
+      "ink": [
+        [
+          48.0,
+          648,
+          360.0,
+          663
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "04",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        478,
+        614,
+        510,
+        638
+      ],
+      "ink": [
+        [
+          482.5,
+          614,
+          505.5,
+          629
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "01",
+      "size": 23,
+      "weight": "bold",
+      "box": [
+        46,
+        728,
+        81,
+        759
+      ],
+      "ink": [
+        [
+          46.0,
+          728,
+          67.0,
+          744
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Da Pan",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        93,
+        762,
+        197,
+        794
+      ],
+      "ink": [
+        [
+          119.5,
+          762,
+          170.5,
+          774
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Lifeng",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        197,
+        762,
+        301,
+        794
+      ],
+      "ink": [
+        [
+          225.5,
+          762,
+          272.5,
+          777
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        301,
+        762,
+        405,
+        794
+      ],
+      "ink": [
+        [
+          308.5,
+          762,
+          397.5,
+          777
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Ardelia",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        405,
+        762,
+        509,
+        794
+      ],
+      "ink": [
+        [
+          430.5,
+          762,
+          483.5,
+          774
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "02",
+      "size": 23,
+      "weight": "bold",
+      "box": [
+        46,
+        833,
+        81,
+        864
+      ],
+      "ink": [
+        [
+          46.0,
+          833,
+          72.0,
+          849
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Da Pan",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        93,
+        867,
+        197,
+        899
+      ],
+      "ink": [
+        [
+          119.5,
+          867,
+          170.5,
+          879
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        220,
+        808,
+        277,
+        865
+      ],
+      "ink": [
+        [
+          243.0,
+          808,
+          254.0,
+          824
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Pogranichnik",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        197,
+        867,
+        301,
+        899
+      ],
+      "ink": [
+        [
+          201.0,
+          867,
+          297.0,
+          882
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        301,
+        867,
+        405,
+        899
+      ],
+      "ink": [
+        [
+          308.5,
+          867,
+          397.5,
+          882
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Ardelia",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        405,
+        867,
+        509,
+        899
+      ],
+      "ink": [
+        [
+          430.5,
+          867,
+          483.5,
+          879
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "03",
+      "size": 23,
+      "weight": "bold",
+      "box": [
+        46,
+        938,
+        81,
+        969
+      ],
+      "ink": [
+        [
+          46.0,
+          938,
+          71.0,
+          954
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Da Pan",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        93,
+        972,
+        197,
+        1004
+      ],
+      "ink": [
+        [
+          119.5,
+          972,
+          170.5,
+          984
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        220,
+        913,
+        277,
+        970
+      ],
+      "ink": [
+        [
+          243.0,
+          913,
+          254.0,
+          929
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Endministrator",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        197,
+        972,
+        301,
+        1004
+      ],
+      "ink": [
+        [
+          199.0,
+          972,
+          299.0,
+          983
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        301,
+        972,
+        405,
+        1004
+      ],
+      "ink": [
+        [
+          308.5,
+          972,
+          397.5,
+          987
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Ardelia",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        405,
+        972,
+        509,
+        1004
+      ],
+      "ink": [
+        [
+          430.5,
+          972,
+          483.5,
+          984
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "04",
+      "size": 23,
+      "weight": "bold",
+      "box": [
+        46,
+        1043,
+        81,
+        1074
+      ],
+      "ink": [
+        [
+          46.0,
+          1043,
+          73.0,
+          1059
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Da Pan",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        93,
+        1077,
+        197,
+        1109
+      ],
+      "ink": [
+        [
+          119.5,
+          1077,
+          170.5,
+          1089
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Lifeng",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        197,
+        1077,
+        301,
+        1109
+      ],
+      "ink": [
+        [
+          225.5,
+          1077,
+          272.5,
+          1092
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        301,
+        1077,
+        405,
+        1109
+      ],
+      "ink": [
+        [
+          308.5,
+          1077,
+          397.5,
+          1092
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        428,
+        1018,
+        485,
+        1075
+      ],
+      "ink": [
+        [
+          451.0,
+          1018,
+          462.0,
+          1034
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "Pogranichnik",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        405,
+        1077,
+        509,
+        1109
+      ],
+      "ink": [
+        [
+          409.0,
+          1077,
+          505.0,
+          1092
+        ]
+      ],
+      "section": "teams"
+    },
+    {
+      "value": "DP",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        584,
+        176,
+        792,
+        426
+      ],
+      "ink": [
+        [
+          674.5,
+          176,
+          701.5,
+          192
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "5 STAR OPERATOR",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        563,
+        519,
+        813,
+        547
+      ],
+      "ink": [
+        [
+          563.0,
+          519,
+          728.0,
+          534
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "Da Pan",
+      "size": 84,
+      "weight": "bold",
+      "box": [
+        560,
+        588,
+        813,
+        684
+      ],
+      "ink": [
+        [
+          560.0,
+          588,
+          813.0,
+          648
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "Physical",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        598,
+        696,
+        813,
+        723
+      ],
+      "ink": [
+        [
+          598.0,
+          696,
+          683.0,
+          717
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "Striker",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        598,
+        730,
+        813,
+        757
+      ],
+      "ink": [
+        [
+          598.0,
+          730,
+          669.0,
+          747
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "Greatsword",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        598,
+        764,
+        813,
+        791
+      ],
+      "ink": [
+        [
+          598.0,
+          764,
+          718.0,
+          780
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "T1 Damage",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        568,
+        814,
+        800,
+        839
+      ],
+      "ink": [
+        [
+          637.0,
+          814,
+          731.0,
+          833
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "BASE  /  LV. 90",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        563,
+        876,
+        813,
+        901
+      ],
+      "ink": [
+        [
+          563.0,
+          876,
+          679.0,
+          889
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "HP",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        591,
+        915,
+        682,
+        940
+      ],
+      "ink": [
+        [
+          591.0,
+          915,
+          614.0,
+          928
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "5,495",
+      "size": 31,
+      "weight": "bold",
+      "box": [
+        563,
+        947,
+        682,
+        984
+      ],
+      "ink": [
+        [
+          563.0,
+          947,
+          640.0,
+          971
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "ATK",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        722,
+        915,
+        813,
+        940
+      ],
+      "ink": [
+        [
+          722.0,
+          915,
+          757.0,
+          928
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "303",
+      "size": 31,
+      "weight": "bold",
+      "box": [
+        694,
+        947,
+        813,
+        984
+      ],
+      "ink": [
+        [
+          694.0,
+          947,
+          746.0,
+          968
+        ]
+      ],
+      "section": "identity"
+    },
+    {
+      "value": "Gear sets",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        882,
+        92,
+        1832,
+        128
+      ],
+      "ink": [
+        [
+          882.0,
+          92,
+          1006.0,
+          113
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Complete loadouts  /  grouped alternatives",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        868,
+        132,
+        1872,
+        157
+      ],
+      "ink": [
+        [
+          868.0,
+          132,
+          1201.0,
+          147
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "03",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        1842,
+        98,
+        1874,
+        122
+      ],
+      "ink": [
+        [
+          1847.0,
+          98,
+          1869.0,
+          113
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "S1",
+      "size": 21,
+      "weight": "bold",
+      "box": [
+        879,
+        185,
+        913,
+        213
+      ],
+      "ink": [
+        [
+          879.0,
+          185,
+          899.0,
+          200
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Grizzled Edge",
+      "size": 19,
+      "weight": "bold",
+      "box": [
+        919,
+        183,
+        1178,
+        217
+      ],
+      "ink": [
+        [
+          919.0,
+          183,
+          1034.0,
+          201
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "ARMOR",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        929,
+        232,
+        1183,
+        247
+      ],
+      "ink": [
+        [
+          929.0,
+          232,
+          965.0,
+          240
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Grizzled Edge Armor",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        929,
+        246,
+        1183,
+        278
+      ],
+      "ink": [
+        [
+          929.0,
+          246,
+          1056.0,
+          260
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "GLOVES",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        929,
+        279,
+        1183,
+        294
+      ],
+      "ink": [
+        [
+          929.0,
+          279,
+          970.0,
+          287
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Grizzled Edge Gauntlets",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        929,
+        293,
+        1183,
+        325
+      ],
+      "ink": [
+        [
+          929.0,
+          293,
+          1076.0,
+          307
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 1",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        929,
+        326,
+        1183,
+        341
+      ],
+      "ink": [
+        [
+          929.0,
+          326,
+          951.0,
+          334
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Grizzled Edge Push Knife",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        929,
+        340,
+        1183,
+        372
+      ],
+      "ink": [
+        [
+          929.0,
+          340,
+          1084.0,
+          354
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 2",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        929,
+        373,
+        1183,
+        388
+      ],
+      "ink": [
+        [
+          929.0,
+          373,
+          953.0,
+          381
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer NAV Beacon",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        929,
+        387,
+        1183,
+        419
+      ],
+      "ink": [
+        [
+          929.0,
+          387,
+          1096.0,
+          398
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "S2",
+      "size": 21,
+      "weight": "bold",
+      "box": [
+        1220,
+        185,
+        1254,
+        213
+      ],
+      "ink": [
+        [
+          1220.0,
+          185,
+          1245.0,
+          200
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer",
+      "size": 19,
+      "weight": "bold",
+      "box": [
+        1260,
+        183,
+        1519,
+        217
+      ],
+      "ink": [
+        [
+          1260.0,
+          183,
+          1379.0,
+          196
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "ARMOR",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1270,
+        232,
+        1524,
+        247
+      ],
+      "ink": [
+        [
+          1270.0,
+          232,
+          1306.0,
+          240
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer Light Armor",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1270,
+        246,
+        1524,
+        278
+      ],
+      "ink": [
+        [
+          1270.0,
+          246,
+          1436.0,
+          260
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "GLOVES",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1270,
+        279,
+        1524,
+        294
+      ],
+      "ink": [
+        [
+          1270.0,
+          279,
+          1311.0,
+          287
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer TAC Gauntlets T1",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1270,
+        293,
+        1524,
+        325
+      ],
+      "ink": [
+        [
+          1270.0,
+          293,
+          1465.0,
+          304
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 1",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1270,
+        326,
+        1524,
+        341
+      ],
+      "ink": [
+        [
+          1270.0,
+          326,
+          1292.0,
+          334
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer NAV Beacon",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1270,
+        340,
+        1524,
+        372
+      ],
+      "ink": [
+        [
+          1270.0,
+          340,
+          1437.0,
+          351
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 2",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1270,
+        373,
+        1524,
+        388
+      ],
+      "ink": [
+        [
+          1270.0,
+          373,
+          1294.0,
+          381
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer NAV Beacon",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1270,
+        387,
+        1524,
+        419
+      ],
+      "ink": [
+        [
+          1270.0,
+          387,
+          1437.0,
+          398
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "A2.1",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        1220,
+        441,
+        1273,
+        466
+      ],
+      "ink": [
+        [
+          1220.0,
+          441,
+          1253.0,
+          454
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer Micro Filter  \u00b7 Alternative",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        1282,
+        441,
+        1518,
+        494
+      ],
+      "ink": [
+        [
+          1282.0,
+          441,
+          1499.0,
+          453
+        ],
+        [
+          1282.0,
+          463,
+          1372.0,
+          475
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "A2.2",
+      "size": 18,
+      "weight": "bold",
+      "box": [
+        1220,
+        507,
+        1273,
+        532
+      ],
+      "ink": [
+        [
+          1220.0,
+          507,
+          1257.0,
+          520
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Yinglung Heavy Armor  \u00b7 Energy",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        1282,
+        507,
+        1518,
+        560
+      ],
+      "ink": [
+        [
+          1282.0,
+          507,
+          1467.0,
+          522
+        ],
+        [
+          1282.0,
+          529,
+          1339.0,
+          544
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "S3",
+      "size": 21,
+      "weight": "bold",
+      "box": [
+        1561,
+        185,
+        1595,
+        213
+      ],
+      "ink": [
+        [
+          1561.0,
+          185,
+          1585.0,
+          200
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Aethertech",
+      "size": 19,
+      "weight": "bold",
+      "box": [
+        1601,
+        183,
+        1860,
+        217
+      ],
+      "ink": [
+        [
+          1601.0,
+          183,
+          1695.0,
+          196
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "ARMOR",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1611,
+        232,
+        1865,
+        247
+      ],
+      "ink": [
+        [
+          1611.0,
+          232,
+          1647.0,
+          240
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Aethertech Plating",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1611,
+        246,
+        1865,
+        278
+      ],
+      "ink": [
+        [
+          1611.0,
+          246,
+          1728.0,
+          260
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "GLOVES",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1611,
+        279,
+        1865,
+        294
+      ],
+      "ink": [
+        [
+          1611.0,
+          279,
+          1652.0,
+          287
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Swordmancer TAC Gloves",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1611,
+        293,
+        1865,
+        325
+      ],
+      "ink": [
+        [
+          1611.0,
+          293,
+          1772.0,
+          304
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 1",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1611,
+        326,
+        1865,
+        341
+      ],
+      "ink": [
+        [
+          1611.0,
+          326,
+          1633.0,
+          334
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Aethertech Stabilizer",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1611,
+        340,
+        1865,
+        372
+      ],
+      "ink": [
+        [
+          1611.0,
+          340,
+          1744.0,
+          351
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "KIT 2",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1611,
+        373,
+        1865,
+        388
+      ],
+      "ink": [
+        [
+          1611.0,
+          373,
+          1635.0,
+          381
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Aethertech Stabilizer",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1611,
+        387,
+        1865,
+        419
+      ],
+      "ink": [
+        [
+          1611.0,
+          387,
+          1744.0,
+          398
+        ]
+      ],
+      "section": "gear_sets"
+    },
+    {
+      "value": "Piece options",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        882,
+        608,
+        1832,
+        644
+      ],
+      "ink": [
+        [
+          882.0,
+          608,
+          1063.0,
+          636
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S = loadout  /  A = grouped alternative  /  family names follow the set headers",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        868,
+        648,
+        1872,
+        673
+      ],
+      "ink": [
+        [
+          868.0,
+          648,
+          1464.0,
+          663
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "27",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        1842,
+        614,
+        1874,
+        638
+      ],
+      "ink": [
+        [
+          1847.5,
+          614,
+          1868.5,
+          629
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "ARMOR",
+      "size": 22,
+      "weight": "bold",
+      "box": [
+        867,
+        691,
+        1157,
+        718
+      ],
+      "ink": [
+        [
+          867.0,
+          691,
+          940.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "8",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1157,
+        692,
+        1189,
+        718
+      ],
+      "ink": [
+        [
+          1178.0,
+          692,
+          1189.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Grizzled Edge Armor",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        746,
+        1187,
+        764
+      ],
+      "ink": [
+        [
+          902.0,
+          746,
+          1018.0,
+          758
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S1",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        762,
+        1187,
+        784
+      ],
+      "ink": [
+        [
+          902.0,
+          762,
+          912.0,
+          770
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer Light Armor",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        792,
+        1187,
+        810
+      ],
+      "ink": [
+        [
+          902.0,
+          792,
+          1054.0,
+          804
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S2",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        808,
+        1187,
+        830
+      ],
+      "ink": [
+        [
+          902.0,
+          808,
+          914.0,
+          816
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Heavy Armor",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        838,
+        1187,
+        856
+      ],
+      "ink": [
+        [
+          902.0,
+          838,
+          1028.0,
+          850
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "A2.2 / Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        854,
+        1187,
+        876
+      ],
+      "ink": [
+        [
+          902.0,
+          854,
+          985.0,
+          864
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Aethertech Plating",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        884,
+        1187,
+        902
+      ],
+      "ink": [
+        [
+          902.0,
+          884,
+          1010.0,
+          896
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S3 / Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        900,
+        1187,
+        922
+      ],
+      "ink": [
+        [
+          902.0,
+          900,
+          975.0,
+          910
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Bonekrusha Heavy Armor T1",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        930,
+        1187,
+        948
+      ],
+      "ink": [
+        [
+          902.0,
+          930,
+          1063.0,
+          942
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        946,
+        1187,
+        968
+      ],
+      "ink": [
+        [
+          902.0,
+          946,
+          956.0,
+          956
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Bonekrusha Poncho",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        976,
+        1187,
+        994
+      ],
+      "ink": [
+        [
+          902.0,
+          976,
+          1016.0,
+          985
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        992,
+        1187,
+        1014
+      ],
+      "ink": [
+        [
+          902.0,
+          992,
+          956.0,
+          1002
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer Heavy Armor",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        1022,
+        1187,
+        1040
+      ],
+      "ink": [
+        [
+          902.0,
+          1022,
+          1060.0,
+          1034
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        1038,
+        1187,
+        1060
+      ],
+      "ink": [
+        [
+          902.0,
+          1038,
+          956.0,
+          1048
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Light Armor",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        902,
+        1068,
+        1187,
+        1086
+      ],
+      "ink": [
+        [
+          902.0,
+          1068,
+          1022.0,
+          1080
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 10,
+      "weight": "semibold",
+      "box": [
+        902,
+        1084,
+        1187,
+        1106
+      ],
+      "ink": [
+        [
+          902.0,
+          1084,
+          956.0,
+          1094
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "GLOVES",
+      "size": 22,
+      "weight": "bold",
+      "box": [
+        1208,
+        691,
+        1498,
+        718
+      ],
+      "ink": [
+        [
+          1208.0,
+          691,
+          1288.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "7",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1498,
+        692,
+        1530,
+        718
+      ],
+      "ink": [
+        [
+          1520.0,
+          692,
+          1530.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Grizzled Edge Gauntlets",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        747,
+        1528,
+        768
+      ],
+      "ink": [
+        [
+          1247.0,
+          747,
+          1403.0,
+          761
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S1",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        765,
+        1528,
+        791
+      ],
+      "ink": [
+        [
+          1247.0,
+          765,
+          1258.0,
+          774
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer TAC Gauntlets T1",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        800,
+        1528,
+        821
+      ],
+      "ink": [
+        [
+          1247.0,
+          800,
+          1454.0,
+          811
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S2",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        818,
+        1528,
+        844
+      ],
+      "ink": [
+        [
+          1247.0,
+          818,
+          1261.0,
+          827
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer TAC Gloves",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        853,
+        1528,
+        874
+      ],
+      "ink": [
+        [
+          1247.0,
+          853,
+          1417.0,
+          864
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S3 / Comparison",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        871,
+        1528,
+        897
+      ],
+      "ink": [
+        [
+          1247.0,
+          871,
+          1334.0,
+          883
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Aethertech Gloves",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        906,
+        1528,
+        927
+      ],
+      "ink": [
+        [
+          1247.0,
+          906,
+          1370.0,
+          917
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        924,
+        1528,
+        950
+      ],
+      "ink": [
+        [
+          1247.0,
+          924,
+          1312.0,
+          936
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer TAC Gauntlets",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        959,
+        1528,
+        980
+      ],
+      "ink": [
+        [
+          1247.0,
+          959,
+          1437.0,
+          970
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        977,
+        1528,
+        1003
+      ],
+      "ink": [
+        [
+          1247.0,
+          977,
+          1312.0,
+          989
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Gloves",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        1012,
+        1528,
+        1033
+      ],
+      "ink": [
+        [
+          1247.0,
+          1012,
+          1351.0,
+          1026
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        1030,
+        1528,
+        1056
+      ],
+      "ink": [
+        [
+          1247.0,
+          1030,
+          1312.0,
+          1042
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Gloves T1",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1247,
+        1065,
+        1528,
+        1086
+      ],
+      "ink": [
+        [
+          1247.0,
+          1065,
+          1368.0,
+          1079
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1247,
+        1083,
+        1528,
+        1109
+      ],
+      "ink": [
+        [
+          1247.0,
+          1083,
+          1312.0,
+          1095
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "KITS  \u00d7 2 SLOTS",
+      "size": 22,
+      "weight": "bold",
+      "box": [
+        1549,
+        691,
+        1839,
+        718
+      ],
+      "ink": [
+        [
+          1549.0,
+          691,
+          1695.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "12",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1839,
+        692,
+        1871,
+        718
+      ],
+      "ink": [
+        [
+          1852.0,
+          692,
+          1871.0,
+          707
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Grizzled Edge Push Knife",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1593,
+        748,
+        1705,
+        773
+      ],
+      "ink": [
+        [
+          1593.0,
+          748,
+          1685.0,
+          758
+        ],
+        [
+          1593.0,
+          761,
+          1619.0,
+          769
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S1",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        775,
+        1705,
+        799
+      ],
+      "ink": [
+        [
+          1593.0,
+          775,
+          1606.0,
+          786
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer NAV Beacon",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1757,
+        748,
+        1869,
+        773
+      ],
+      "ink": [
+        [
+          1757.0,
+          748,
+          1848.0,
+          756
+        ],
+        [
+          1757.0,
+          761,
+          1794.0,
+          769
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S1 / S2",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        775,
+        1869,
+        799
+      ],
+      "ink": [
+        [
+          1757.0,
+          775,
+          1798.0,
+          786
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer Micro Filter",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1593,
+        809,
+        1705,
+        834
+      ],
+      "ink": [
+        [
+          1593.0,
+          809,
+          1690.0,
+          817
+        ],
+        [
+          1593.0,
+          822,
+          1619.0,
+          830
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "A2.1",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        836,
+        1705,
+        860
+      ],
+      "ink": [
+        [
+          1593.0,
+          836,
+          1619.0,
+          847
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Aethertech Stabilizer",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1757,
+        809,
+        1869,
+        834
+      ],
+      "ink": [
+        [
+          1757.0,
+          809,
+          1867.0,
+          818
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "S3 / Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        824,
+        1869,
+        860
+      ],
+      "ink": [
+        [
+          1757.0,
+          824,
+          1860.0,
+          838
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Aethertech Analysis Band",
+      "size": 11,
+      "weight": "semibold",
+      "box": [
+        1593,
+        870,
+        1705,
+        895
+      ],
+      "ink": [
+        [
+          1593.0,
+          870,
+          1691.0,
+          880
+        ],
+        [
+          1593.0,
+          883,
+          1618.0,
+          891
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        897,
+        1705,
+        921
+      ],
+      "ink": [
+        [
+          1593.0,
+          897,
+          1669.0,
+          911
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Bonekrusha Mask",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        870,
+        1869,
+        895
+      ],
+      "ink": [
+        [
+          1757.0,
+          870,
+          1866.0,
+          881
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        887,
+        1869,
+        921
+      ],
+      "ink": [
+        [
+          1757.0,
+          887,
+          1833.0,
+          901
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Frontiers Comm",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1593,
+        931,
+        1705,
+        956
+      ],
+      "ink": [
+        [
+          1593.0,
+          931,
+          1698.0,
+          942
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        949,
+        1705,
+        982
+      ],
+      "ink": [
+        [
+          1593.0,
+          949,
+          1669.0,
+          963
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "LYNX Slab",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        1757,
+        931,
+        1869,
+        956
+      ],
+      "ink": [
+        [
+          1757.0,
+          931,
+          1834.0,
+          943
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        951,
+        1869,
+        982
+      ],
+      "ink": [
+        [
+          1757.0,
+          951,
+          1833.0,
+          965
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Swordmancer Flint",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        1593,
+        992,
+        1705,
+        1017
+      ],
+      "ink": [
+        [
+          1593.0,
+          992,
+          1702.0,
+          1001
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        1008,
+        1705,
+        1043
+      ],
+      "ink": [
+        [
+          1593.0,
+          1008,
+          1669.0,
+          1022
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Turbid Cutting Torch",
+      "size": 12,
+      "weight": "semibold",
+      "box": [
+        1757,
+        992,
+        1869,
+        1017
+      ],
+      "ink": [
+        [
+          1757.0,
+          992,
+          1866.0,
+          1004
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        1007,
+        1869,
+        1043
+      ],
+      "ink": [
+        [
+          1757.0,
+          1007,
+          1833.0,
+          1021
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Knife T1",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        1593,
+        1053,
+        1705,
+        1078
+      ],
+      "ink": [
+        [
+          1593.0,
+          1053,
+          1705.0,
+          1067
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1593,
+        1071,
+        1705,
+        1104
+      ],
+      "ink": [
+        [
+          1593.0,
+          1071,
+          1669.0,
+          1085
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Yinglung Radar",
+      "size": 17,
+      "weight": "semibold",
+      "box": [
+        1757,
+        1053,
+        1869,
+        1078
+      ],
+      "ink": [
+        [
+          1757.0,
+          1053,
+          1868.0,
+          1068
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Comparison",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        1757,
+        1073,
+        1869,
+        1104
+      ],
+      "ink": [
+        [
+          1757.0,
+          1073,
+          1833.0,
+          1087
+        ]
+      ],
+      "section": "pieces"
+    },
+    {
+      "value": "Synergies",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        62,
+        1148,
+        518,
+        1184
+      ],
+      "ink": [
+        [
+          62.0,
+          1148,
+          194.0,
+          1176
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Recommended partners",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        48,
+        1188,
+        558,
+        1213
+      ],
+      "ink": [
+        [
+          48.0,
+          1188,
+          242.0,
+          1203
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "06",
+      "size": 20,
+      "weight": "semibold",
+      "box": [
+        528,
+        1154,
+        560,
+        1178
+      ],
+      "ink": [
+        [
+          533.0,
+          1154,
+          555.0,
+          1169
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        43,
+        1316,
+        129,
+        1382
+      ],
+      "ink": [
+        [
+          65.5,
+          1316,
+          106.5,
+          1328
+        ],
+        [
+          59.0,
+          1338,
+          113.0,
+          1353
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        145,
+        1259,
+        199,
+        1313
+      ],
+      "ink": [
+        [
+          166.5,
+          1259,
+          177.5,
+          1275
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Pogranichnik",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        129,
+        1316,
+        215,
+        1382
+      ],
+      "ink": [
+        [
+          131.0,
+          1316,
+          213.0,
+          1330
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Lifeng",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        215,
+        1316,
+        301,
+        1382
+      ],
+      "ink": [
+        [
+          232.0,
+          1316,
+          284.0,
+          1331
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Ardelia",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        301,
+        1316,
+        387,
+        1382
+      ],
+      "ink": [
+        [
+          315.5,
+          1316,
+          372.5,
+          1328
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        403,
+        1259,
+        457,
+        1313
+      ],
+      "ink": [
+        [
+          424.5,
+          1259,
+          435.5,
+          1275
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Endministrator",
+      "size": 13,
+      "weight": "semibold",
+      "box": [
+        387,
+        1316,
+        473,
+        1382
+      ],
+      "ink": [
+        [
+          387.0,
+          1316,
+          473.0,
+          1325
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "?",
+      "size": 22,
+      "weight": "semibold",
+      "box": [
+        489,
+        1259,
+        543,
+        1313
+      ],
+      "ink": [
+        [
+          510.5,
+          1259,
+          521.5,
+          1275
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Rossi",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        473,
+        1316,
+        559,
+        1382
+      ],
+      "ink": [
+        [
+          494.0,
+          1316,
+          538.0,
+          1328
+        ]
+      ],
+      "section": "synergies"
+    },
+    {
+      "value": "Potentials",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        628,
+        1148,
+        954,
+        1184
+      ],
+      "ink": [
+        [
+          628.0,
+          1148,
+          763.0,
+          1170
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "Cumulative solo  /  team",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        614,
+        1188,
+        994,
+        1213
+      ],
+      "ink": [
+        [
+          614.0,
+          1188,
+          798.0,
+          1200
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "P1",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        607,
+        1282,
+        685,
+        1306
+      ],
+      "ink": [
+        [
+          639.5,
+          1282,
+          652.5,
+          1293
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "100%",
+      "size": 20,
+      "weight": "bold",
+      "box": [
+        607,
+        1317,
+        685,
+        1349
+      ],
+      "ink": [
+        [
+          623.0,
+          1317,
+          669.0,
+          1332
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "100%",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        607,
+        1356,
+        685,
+        1381
+      ],
+      "ink": [
+        [
+          628.0,
+          1356,
+          664.0,
+          1367
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "P2",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        685,
+        1282,
+        763,
+        1306
+      ],
+      "ink": [
+        [
+          716.0,
+          1282,
+          732.0,
+          1293
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "100%",
+      "size": 20,
+      "weight": "bold",
+      "box": [
+        685,
+        1317,
+        763,
+        1349
+      ],
+      "ink": [
+        [
+          701.0,
+          1317,
+          747.0,
+          1332
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "100%",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        685,
+        1356,
+        763,
+        1381
+      ],
+      "ink": [
+        [
+          706.0,
+          1356,
+          742.0,
+          1367
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "P3",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        763,
+        1282,
+        841,
+        1306
+      ],
+      "ink": [
+        [
+          794.5,
+          1282,
+          809.5,
+          1293
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "105.67%",
+      "size": 20,
+      "weight": "bold",
+      "box": [
+        763,
+        1317,
+        841,
+        1349
+      ],
+      "ink": [
+        [
+          766.0,
+          1317,
+          838.0,
+          1332
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "102.2%",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        763,
+        1356,
+        841,
+        1381
+      ],
+      "ink": [
+        [
+          778.5,
+          1356,
+          825.5,
+          1367
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "P4",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        841,
+        1282,
+        919,
+        1306
+      ],
+      "ink": [
+        [
+          872.0,
+          1282,
+          888.0,
+          1293
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "106.41%",
+      "size": 20,
+      "weight": "bold",
+      "box": [
+        841,
+        1317,
+        919,
+        1349
+      ],
+      "ink": [
+        [
+          845.0,
+          1317,
+          915.0,
+          1332
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "102.5%",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        841,
+        1356,
+        919,
+        1381
+      ],
+      "ink": [
+        [
+          856.5,
+          1356,
+          903.5,
+          1367
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "P5",
+      "size": 14,
+      "weight": "semibold",
+      "box": [
+        919,
+        1282,
+        997,
+        1306
+      ],
+      "ink": [
+        [
+          950.5,
+          1282,
+          965.5,
+          1293
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "106.41%",
+      "size": 20,
+      "weight": "bold",
+      "box": [
+        919,
+        1317,
+        997,
+        1349
+      ],
+      "ink": [
+        [
+          923.0,
+          1317,
+          993.0,
+          1332
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "102.5%",
+      "size": 15,
+      "weight": "semibold",
+      "box": [
+        919,
+        1356,
+        997,
+        1381
+      ],
+      "ink": [
+        [
+          934.5,
+          1356,
+          981.5,
+          1367
+        ]
+      ],
+      "section": "potentials"
+    },
+    {
+      "value": "Damage split",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        1064,
+        1148,
+        1390,
+        1184
+      ],
+      "ink": [
+        [
+          1064.0,
+          1148,
+          1237.0,
+          1176
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Published damage shares",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        1050,
+        1188,
+        1430,
+        1213
+      ],
+      "ink": [
+        [
+          1050.0,
+          1188,
+          1254.0,
+          1203
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "57.49%",
+      "size": 29,
+      "weight": "bold",
+      "box": [
+        1062,
+        1275,
+        1170,
+        1312
+      ],
+      "ink": [
+        [
+          1068.5,
+          1275,
+          1163.5,
+          1296
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Reactions",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        1066,
+        1317,
+        1166,
+        1342
+      ],
+      "ink": [
+        [
+          1074.0,
+          1317,
+          1158.0,
+          1330
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Basic",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1217,
+        1239,
+        1374,
+        1267
+      ],
+      "ink": [
+        [
+          1217.0,
+          1239,
+          1256.0,
+          1250
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "14.07%",
+      "size": 16,
+      "weight": "bold",
+      "box": [
+        1377,
+        1239,
+        1438,
+        1267
+      ],
+      "ink": [
+        [
+          1388.0,
+          1239,
+          1438.0,
+          1250
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Battle",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1217,
+        1267,
+        1374,
+        1295
+      ],
+      "ink": [
+        [
+          1217.0,
+          1267,
+          1260.0,
+          1278
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "7.79%",
+      "size": 16,
+      "weight": "bold",
+      "box": [
+        1377,
+        1267,
+        1438,
+        1295
+      ],
+      "ink": [
+        [
+          1396.0,
+          1267,
+          1438.0,
+          1278
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Combo",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1217,
+        1295,
+        1374,
+        1323
+      ],
+      "ink": [
+        [
+          1217.0,
+          1295,
+          1267.0,
+          1306
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "16.71%",
+      "size": 16,
+      "weight": "bold",
+      "box": [
+        1377,
+        1295,
+        1438,
+        1323
+      ],
+      "ink": [
+        [
+          1392.0,
+          1295,
+          1438.0,
+          1306
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Ultimate",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1217,
+        1323,
+        1374,
+        1351
+      ],
+      "ink": [
+        [
+          1217.0,
+          1323,
+          1277.0,
+          1334
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "3.95%",
+      "size": 16,
+      "weight": "bold",
+      "box": [
+        1377,
+        1323,
+        1438,
+        1351
+      ],
+      "ink": [
+        [
+          1394.0,
+          1323,
+          1438.0,
+          1334
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Reactions",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1217,
+        1351,
+        1374,
+        1379
+      ],
+      "ink": [
+        [
+          1217.0,
+          1351,
+          1289.0,
+          1362
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "57.49%",
+      "size": 16,
+      "weight": "bold",
+      "box": [
+        1377,
+        1351,
+        1438,
+        1379
+      ],
+      "ink": [
+        [
+          1385.0,
+          1351,
+          1438.0,
+          1362
+        ]
+      ],
+      "section": "damage"
+    },
+    {
+      "value": "Skill priority",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        1500,
+        1148,
+        1832,
+        1184
+      ],
+      "ink": [
+        [
+          1500.0,
+          1148,
+          1660.0,
+          1176
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "Main Field",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        1486,
+        1188,
+        1872,
+        1213
+      ],
+      "ink": [
+        [
+          1486.0,
+          1188,
+          1566.0,
+          1200
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "Basic",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1478,
+        1286,
+        1547,
+        1375
+      ],
+      "ink": [
+        [
+          1487.5,
+          1286,
+          1537.5,
+          1301
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": ">",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1549,
+        1286,
+        1576,
+        1375
+      ],
+      "ink": [
+        [
+          1558.5,
+          1286,
+          1566.5,
+          1295
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "Combo",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1578,
+        1286,
+        1647,
+        1375
+      ],
+      "ink": [
+        [
+          1579.5,
+          1286,
+          1645.5,
+          1301
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": ">",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1649,
+        1286,
+        1676,
+        1375
+      ],
+      "ink": [
+        [
+          1658.5,
+          1286,
+          1666.5,
+          1295
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "Battle",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1678,
+        1286,
+        1747,
+        1375
+      ],
+      "ink": [
+        [
+          1684.5,
+          1286,
+          1740.5,
+          1301
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "=",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1749,
+        1286,
+        1776,
+        1375
+      ],
+      "ink": [
+        [
+          1758.5,
+          1286,
+          1766.5,
+          1294
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "Ultimate",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1778,
+        1286,
+        1876,
+        1375
+      ],
+      "ink": [
+        [
+          1788.0,
+          1286,
+          1866.0,
+          1301
+        ]
+      ],
+      "section": "priority"
+    },
+    {
+      "value": "PRYDWEN.GG  /  ARKNIGHTS: ENDFIELD",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        28,
+        1412,
+        490,
+        1439
+      ],
+      "ink": [
+        [
+          28.0,
+          1412,
+          339.0,
+          1424
+        ]
+      ],
+      "section": "footer"
+    },
+    {
+      "value": "BUILD 1  \u00b7  REVIEW 1  \u00b7  TEAMS 0",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        500,
+        1412,
+        1100,
+        1439
+      ],
+      "ink": [
+        [
+          686.0,
+          1412,
+          914.0,
+          1424
+        ]
+      ],
+      "section": "footer"
+    },
+    {
+      "value": "SNAPSHOT 2026-11-28  /  ENKA ICONS  /  ARTWORK \u00a9 @perlicaXbot",
+      "size": 18,
+      "weight": "semibold",
+      "box": [
+        1110,
+        1412,
+        1892,
+        1439
+      ],
+      "ink": [
+        [
+          1368.0,
+          1412,
+          1892.0,
+          1428
+        ]
+      ],
+      "section": "footer"
+    }
+  ],
+  "images": [
+    {
+      "section": "masthead",
+      "region": [
+        0,
+        0,
+        1920,
+        76
+      ],
+      "box": [
+        28,
+        24,
+        53,
+        49
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        180,
+        130,
+        226
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        246,
+        130,
+        292
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        312,
+        130,
+        358
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        378,
+        130,
+        424
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        444,
+        130,
+        490
+      ],
+      "available": true
+    },
+    {
+      "section": "weapons",
+      "region": [
+        28,
+        76,
+        528,
+        576
+      ],
+      "box": [
+        84,
+        510,
+        130,
+        556
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        116,
+        703,
+        173,
+        760
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        220,
+        703,
+        277,
+        760
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        324,
+        703,
+        381,
+        760
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        428,
+        703,
+        485,
+        760
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        116,
+        808,
+        173,
+        865
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        220,
+        808,
+        277,
+        865
+      ],
+      "available": false
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        324,
+        808,
+        381,
+        865
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        428,
+        808,
+        485,
+        865
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        116,
+        913,
+        173,
+        970
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        220,
+        913,
+        277,
+        970
+      ],
+      "available": false
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        324,
+        913,
+        381,
+        970
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        428,
+        913,
+        485,
+        970
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        116,
+        1018,
+        173,
+        1075
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        220,
+        1018,
+        277,
+        1075
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        324,
+        1018,
+        381,
+        1075
+      ],
+      "available": true
+    },
+    {
+      "section": "teams",
+      "region": [
+        28,
+        592,
+        528,
+        1116
+      ],
+      "box": [
+        428,
+        1018,
+        485,
+        1075
+      ],
+      "available": false
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        554,
+        582,
+        573
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        587,
+        554,
+        606,
+        573
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        611,
+        554,
+        630,
+        573
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        635,
+        554,
+        654,
+        573
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        659,
+        554,
+        678,
+        573
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        695,
+        587,
+        719
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        729,
+        587,
+        753
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        763,
+        587,
+        787
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        563,
+        916,
+        584,
+        937
+      ],
+      "available": true
+    },
+    {
+      "section": "identity",
+      "region": [
+        544,
+        76,
+        832,
+        1116
+      ],
+      "box": [
+        694,
+        916,
+        715,
+        937
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        881,
+        235,
+        921,
+        275
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        881,
+        282,
+        921,
+        322
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        881,
+        329,
+        921,
+        369
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        881,
+        376,
+        921,
+        416
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1222,
+        235,
+        1262,
+        275
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1222,
+        282,
+        1262,
+        322
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1222,
+        329,
+        1262,
+        369
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1222,
+        376,
+        1262,
+        416
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1563,
+        235,
+        1603,
+        275
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1563,
+        282,
+        1603,
+        322
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1563,
+        329,
+        1603,
+        369
+      ],
+      "available": true
+    },
+    {
+      "section": "gear_sets",
+      "region": [
+        848,
+        76,
+        1892,
+        576
+      ],
+      "box": [
+        1563,
+        376,
+        1603,
+        416
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        748,
+        895,
+        771
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        794,
+        895,
+        817
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        840,
+        895,
+        863
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        886,
+        895,
+        909
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        932,
+        895,
+        955
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        978,
+        895,
+        1001
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        1024,
+        895,
+        1047
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        872,
+        1070,
+        895,
+        1093
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        749,
+        1240,
+        776
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        802,
+        1240,
+        829
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        855,
+        1240,
+        882
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        908,
+        1240,
+        935
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        961,
+        1240,
+        988
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        1014,
+        1240,
+        1041
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1213,
+        1067,
+        1240,
+        1094
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        750,
+        1586,
+        782
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        750,
+        1750,
+        782
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        811,
+        1586,
+        843
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        811,
+        1750,
+        843
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        872,
+        1586,
+        904
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        872,
+        1750,
+        904
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        933,
+        1586,
+        965
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        933,
+        1750,
+        965
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        994,
+        1586,
+        1026
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        994,
+        1750,
+        1026
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1554,
+        1055,
+        1586,
+        1087
+      ],
+      "available": true
+    },
+    {
+      "section": "pieces",
+      "region": [
+        848,
+        592,
+        1892,
+        1116
+      ],
+      "box": [
+        1718,
+        1055,
+        1750,
+        1087
+      ],
+      "available": true
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        59,
+        1259,
+        113,
+        1313
+      ],
+      "available": true
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        145,
+        1259,
+        199,
+        1313
+      ],
+      "available": false
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        231,
+        1259,
+        285,
+        1313
+      ],
+      "available": true
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        317,
+        1259,
+        371,
+        1313
+      ],
+      "available": true
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        403,
+        1259,
+        457,
+        1313
+      ],
+      "available": false
+    },
+    {
+      "section": "synergies",
+      "region": [
+        28,
+        1132,
+        578,
+        1388
+      ],
+      "box": [
+        489,
+        1259,
+        543,
+        1313
+      ],
+      "available": false
+    },
+    {
+      "section": "potentials",
+      "region": [
+        594,
+        1132,
+        1014,
+        1388
+      ],
+      "box": [
+        635,
+        1234,
+        657,
+        1256
+      ],
+      "available": true
+    },
+    {
+      "section": "potentials",
+      "region": [
+        594,
+        1132,
+        1014,
+        1388
+      ],
+      "box": [
+        713,
+        1234,
+        735,
+        1256
+      ],
+      "available": true
+    },
+    {
+      "section": "potentials",
+      "region": [
+        594,
+        1132,
+        1014,
+        1388
+      ],
+      "box": [
+        791,
+        1234,
+        813,
+        1256
+      ],
+      "available": true
+    },
+    {
+      "section": "potentials",
+      "region": [
+        594,
+        1132,
+        1014,
+        1388
+      ],
+      "box": [
+        869,
+        1234,
+        891,
+        1256
+      ],
+      "available": true
+    },
+    {
+      "section": "potentials",
+      "region": [
+        594,
+        1132,
+        1014,
+        1388
+      ],
+      "box": [
+        947,
+        1234,
+        969,
+        1256
+      ],
+      "available": true
+    },
+    {
+      "section": "damage",
+      "region": [
+        1030,
+        1132,
+        1450,
+        1388
+      ],
+      "box": [
+        1048,
+        1235,
+        1184,
+        1371
+      ],
+      "available": true
+    },
+    {
+      "section": "priority",
+      "region": [
+        1466,
+        1132,
+        1892,
+        1388
+      ],
+      "box": [
+        1504,
+        1229,
+        1552,
+        1277
+      ],
+      "available": true
+    },
+    {
+      "section": "priority",
+      "region": [
+        1466,
+        1132,
+        1892,
+        1388
+      ],
+      "box": [
+        1604,
+        1229,
+        1652,
+        1277
+      ],
+      "available": true
+    },
+    {
+      "section": "priority",
+      "region": [
+        1466,
+        1132,
+        1892,
+        1388
+      ],
+      "box": [
+        1704,
+        1229,
+        1752,
+        1277
+      ],
+      "available": true
+    },
+    {
+      "section": "priority",
+      "region": [
+        1466,
+        1132,
+        1892,
+        1388
+      ],
+      "box": [
+        1804,
+        1229,
+        1852,
+        1277
+      ],
+      "available": true
+    }
+  ],
+  "regions": [
+    {
+      "name": "masthead",
+      "box": [
+        0,
+        0,
+        1920,
+        76
+      ]
+    },
+    {
+      "name": "weapons",
+      "box": [
+        28,
+        76,
+        528,
+        576
+      ]
+    },
+    {
+      "name": "teams",
+      "box": [
+        28,
+        592,
+        528,
+        1116
+      ]
+    },
+    {
+      "name": "identity",
+      "box": [
+        544,
+        76,
+        832,
+        1116
+      ]
+    },
+    {
+      "name": "gear_sets",
+      "box": [
+        848,
+        76,
+        1892,
+        576
+      ]
+    },
+    {
+      "name": "pieces",
+      "box": [
+        848,
+        592,
+        1892,
+        1116
+      ]
+    },
+    {
+      "name": "synergies",
+      "box": [
+        28,
+        1132,
+        578,
+        1388
+      ]
+    },
+    {
+      "name": "potentials",
+      "box": [
+        594,
+        1132,
+        1014,
+        1388
+      ]
+    },
+    {
+      "name": "damage",
+      "box": [
+        1030,
+        1132,
+        1450,
+        1388
+      ]
+    },
+    {
+      "name": "priority",
+      "box": [
+        1466,
+        1132,
+        1892,
+        1388
+      ]
+    },
+    {
+      "name": "footer",
+      "box": [
+        0,
+        1388,
+        1920,
+        1440
+      ]
+    }
+  ],
+  "font_sizes": {
+    "10": 8,
+    "11": 16,
+    "12": 9,
+    "13": 10,
+    "14": 49,
+    "15": 15,
+    "16": 13,
+    "17": 17,
+    "18": 31,
+    "19": 7,
+    "20": 14,
+    "21": 10,
+    "22": 10,
+    "23": 7,
+    "26": 1,
+    "29": 1,
+    "30": 8,
+    "31": 2,
+    "84": 1
+  },
+  "missing_assets": [
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/da-pan_card.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/da-pan_full.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/rossi_icon.webp"
+  ],
+  "source_url": "https://www.prydwen.gg/arknights-endfield/characters/da-pan",
+  "source_fetched_at": "2026-11-28T16:58:21.224110+00:00",
+  "enka_revision": "26b4ddcd045a1264d0a8ef3ef5a3a3e33cbe16ce",
+  "enka_character": "chr_0018_dapan",
+  "placeholder_assets": [
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/da-pan_card.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/da-pan_full.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
+    "https://cdn.prydwen.gg/images/arknights-endfield/characters/rossi_icon.webp"
+  ],
+  "rotations_retained_in_data": 0
+}

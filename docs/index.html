@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101714">
+    <title>Endfield Guide / Build Archive</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Endfield Guide home">
+        <span class="brand-mark" aria-hidden="true">EF</span>
+        <span><strong>ENDFIELD</strong><small>FIELD INTELLIGENCE / 01</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="status"><i></i> BUILD ARCHIVE</span>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">LIGHT MODE</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">ARKNIGHTS: ENDFIELD / OPERATOR DATABASE</p>
+          <h1>Build <em>archive</em></h1>
+          <p class="intro">Field-ready operator guides, generated from the latest available Prydwen build data.</p>
+        </div>
+        <div class="hero-meta"><span class="meta-label">ARCHIVE STATUS</span><strong id="updated-at">SYNCING</strong><span id="character-count">-- OPERATORS</span></div>
+      </section>
+      <section class="toolbar" aria-label="Build filters">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search operators" autocomplete="off"><kbd>/</kbd></label>
+        <div class="filter-status"><span class="signal"></span><span id="result-count">LOADING RECORDS</span></div>
+      </section>
+      <section id="gallery" class="gallery" aria-live="polite"></section>
+      <section id="empty" class="empty" hidden><span>NO MATCHING OPERATORS</span><p>Try another name or clear the search.</p></section>
+      <footer><span>ENDFIELD GUIDE <b>·</b> COMMUNITY BUILD INDEX</span><span>ARTWORK © @perlicaXbot</span></footer>
+    </main>
+  </body>
+</html>

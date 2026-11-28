@@ -61,8 +61,12 @@ class AssetStore:
         if not path.is_file():
             self.missing.add(key)
             return None
-        with Image.open(path) as image:
-            decoded = image.convert("RGBA")
+        try:
+            with Image.open(path) as image:
+                decoded = image.convert("RGBA")
+        except (OSError, ValueError):
+            self.missing.add(key)
+            return None
         self._images[key] = decoded
         while len(self._images) > 192:
             self._images.popitem(last=False)

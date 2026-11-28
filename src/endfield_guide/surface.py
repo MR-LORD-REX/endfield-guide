@@ -76,6 +76,9 @@ class Surface:
         self.image = Image.new("RGBA", (width, height), self.background)
         self.draw = ImageDraw.Draw(self.image)
         self.text_records: list[dict] = []
+        self.image_records: list[dict] = []
+        self.regions: list[dict] = []
+        self.active_region = ("card", (0, 0, width, height))
 
     @property
     def background(self) -> str:
@@ -136,6 +139,11 @@ class Surface:
             "#B6C9BB": "#789184",
         }
         return colors.get(value.upper(), value)
+
+    def region(self, name: str, box: Box) -> None:
+        """Set the semantic drawing region used by the post-render layout audit."""
+        self.active_region = (name, box)
+        self.regions.append({"name": name, "box": box})
 
     def panel(self, box: Box, fill: str | None = None, outline: str | None = None, radius: int = 12) -> None:
         """Draw one softly rounded white panel."""
@@ -214,12 +222,27 @@ class Surface:
             self.draw.text((position_x, position_y), row, font=face, fill=fill, anchor="lt")
             ink_boxes.append(bounds)
         self.text_records.append(
-            {"value": text, "size": size, "weight": weight, "box": box, "ink": ink_boxes}
+            {
+                "value": text,
+                "size": size,
+                "weight": weight,
+                "box": box,
+                "ink": ink_boxes,
+                "section": self.active_region[0],
+            }
         )
         return height
 
     def paste(self, source: Image.Image | None, box: Box, *, tint: str | None = None) -> None:
         """Contain an icon in its box without stretching or cropping it."""
+        self.image_records.append(
+            {
+                "section": self.active_region[0],
+                "region": self.active_region[1],
+                "box": box,
+                "available": source is not None,
+            }
+        )
         if source is None:
             self.placeholder(box, "?")
             return
@@ -240,6 +263,14 @@ class Surface:
 
     def portrait(self, source: Image.Image | None, box: Box) -> None:
         """Clip a source portrait to a rounded square."""
+        self.image_records.append(
+            {
+                "section": self.active_region[0],
+                "region": self.active_region[1],
+                "box": box,
+                "available": source is not None,
+            }
+        )
         if source is None:
             self.placeholder(box, "?")
             return

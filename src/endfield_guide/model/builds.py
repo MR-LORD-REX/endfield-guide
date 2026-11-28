@@ -18,6 +18,15 @@ class BuildCardImage(BaseModel):
     blob_url: str
 
 
+class BuildTeamCard(BaseModel):
+    """Optional future team-card variants, indexed by their team number."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    number: int
+    images: dict[Literal["light", "dark"], BuildCardImage] = Field(default_factory=dict)
+
+
 class BuildCharacter(BaseModel):
     """Published build-card variants for one Prydwen character."""
 
@@ -27,6 +36,7 @@ class BuildCharacter(BaseModel):
     name: str
     slug: str
     images: dict[Literal["light", "dark"], BuildCardImage] = Field(default_factory=dict)
+    teams: list[BuildTeamCard] = Field(default_factory=list)
 
 
 class BuildMetadata(BaseModel):
