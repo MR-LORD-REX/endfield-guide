@@ -1,0 +1,10 @@
+.venv/
+.prywen_cache/
+.sk_assets/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.pyc
+node_modules/
