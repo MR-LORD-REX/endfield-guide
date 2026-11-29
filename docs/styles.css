@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap');
 
+.card-types { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+.card-types button { padding:10px 15px; border:1px solid var(--line); background:var(--surface); color:var(--muted); font:700 11px Barlow,sans-serif; letter-spacing:.1em; cursor:pointer; }
+.card-types button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); background:var(--surface-2); }
+.gallery[data-card-type="tierlist"],.gallery[data-card-type="team_tierlist"] { grid-template-columns:minmax(0,1fr); }
+.tier-card .card-art { aspect-ratio:auto; }
+.tier-card .card-art img { height:auto; max-height:850px; object-fit:contain; padding:18px; }
+
 :root { color-scheme: dark; --bg:#101714; --surface:#17211d; --surface-2:#1d2a24; --line:#304039; --ink:#eaf1e9; --muted:#91a197; --accent:#75d9a0; --accent-2:#b2ed74; --warning:#e3c77e; --shadow:#0008; }
 html[data-theme="light"] { color-scheme: light; --bg:#edf1e9; --surface:#f9fbf6; --surface-2:#e4ebe1; --line:#cbd6ca; --ink:#1d3029; --muted:#697c70; --accent:#21845b; --accent-2:#607e35; --warning:#987b34; --shadow:#2b3c2614; }
 * { box-sizing:border-box; }

@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from endfield_guide.model import BuildMetadata
+from endfield_guide.model import BuildMetadata, TeamTierListMetadata, TierListMetadata
 
 ROOT = Path(__file__).resolve().parents[1]
 CARD_SIZE = (1920, 1440)
@@ -24,10 +24,12 @@ def contained(inner: list[int], outer: list[int]) -> bool:
     return inner[0] >= outer[0] and inner[1] >= outer[1] and inner[2] <= outer[2] and inner[3] <= outer[3]
 
 
-def verify_audit(identifier: str, theme: str, audit: dict) -> dict[str, object]:
+def verify_audit(
+    identifier: str, theme: str, audit: dict, *, card_size: tuple[int, int] = CARD_SIZE
+) -> dict[str, object]:
     if audit.get("character") != identifier or audit.get("theme") != theme:
         raise ValueError(f"{identifier} {theme}: audit identity does not match metadata")
-    if audit.get("width") != CARD_SIZE[0] or audit.get("height") != CARD_SIZE[1]:
+    if audit.get("width") != card_size[0] or audit.get("height") != card_size[1]:
         raise ValueError(f"{identifier} {theme}: unexpected dimensions in layout audit")
     if audit.get("expected_counts") != audit.get("drawn_counts"):
         raise ValueError(f"{identifier} {theme}: some source options were not drawn")
@@ -64,24 +66,26 @@ def verify_audit(identifier: str, theme: str, audit: dict) -> dict[str, object]:
     return {
         "character": identifier,
         "theme": theme,
-        "dimensions": f"{CARD_SIZE[0]}x{CARD_SIZE[1]}",
+        "dimensions": f"{card_size[0]}x{card_size[1]}",
         "image_placements": len(audit.get("images", [])),
         "placeholder_assets": len(audit.get("placeholder_assets", [])),
         "checks": "passed",
     }
 
 
-def verify_card(identifier: str, theme: str, relative_path: str) -> dict[str, object]:
+def verify_card(
+    identifier: str, theme: str, relative_path: str, *, card_size: tuple[int, int] = CARD_SIZE
+) -> dict[str, object]:
     path = ROOT / relative_path
     audit_path = path.with_suffix(".audit.json")
     if not path.is_file() or not audit_path.is_file():
         raise ValueError(f"{identifier} {theme}: card image or layout audit is missing")
     with Image.open(path) as image:
-        if image.mode != "RGB" or image.size != CARD_SIZE:
-            raise ValueError(f"{identifier} {theme}: expected an RGB {CARD_SIZE} PNG")
+        if image.mode != "RGB" or image.size != card_size:
+            raise ValueError(f"{identifier} {theme}: expected an RGB {card_size} PNG")
         image.verify()
     audit = json.loads(audit_path.read_text(encoding="utf-8"))
-    return verify_audit(identifier, theme, audit)
+    return verify_audit(identifier, theme, audit, card_size=card_size)
 
 
 def main() -> None:
@@ -94,6 +98,21 @@ def main() -> None:
     ]
     if not reports:
         raise ValueError("No rendered build cards were found in metadata")
+    for kind, model in (("tierlist", TierListMetadata), ("team_tierlist", TeamTierListMetadata)):
+        tier_metadata = model.model_validate_json(
+            (ROOT / "outputs" / kind / "metadata.json").read_text(encoding="utf-8")
+        )
+        if set(tier_metadata.images) != {"light", "dark"}:
+            raise ValueError(f"{kind}: both theme variants must be published")
+        for theme, image in tier_metadata.images.items():
+            audit = json.loads((ROOT / image.path).with_suffix(".audit.json").read_text(encoding="utf-8"))
+            if image.rendered_at.isoformat() != audit["rendered_at"] or image.source_sha256 != audit["source_sha256"]:
+                raise ValueError(f"{kind} {theme}: metadata provenance does not match the rendered image")
+            expected_count = len(tier_metadata.placements) if kind == "tierlist" else len(tier_metadata.teams)
+            key = "placements" if kind == "tierlist" else "teams"
+            if audit["drawn_counts"][key] != expected_count:
+                raise ValueError(f"{kind} {theme}: metadata and rendered content disagree")
+            reports.append(verify_card(kind, theme, image.path, card_size=(image.width, image.height)))
     print(json.dumps(reports, indent=2))
 
 

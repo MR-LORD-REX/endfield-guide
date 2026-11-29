@@ -1,4 +1,4 @@
-"""Refresh and render every Prydwen build card in both available themes."""
+"""Refresh builds and both tier-list types, then render both available themes."""
 
 from __future__ import annotations
 
@@ -20,6 +20,14 @@ async def render(refresh: bool) -> list[tuple[str, str]]:
             print(f"Rendered {len(paths)} {theme} cards")
         except BuildRenderError as exc:
             errors.extend((f"{name} ({theme})", message) for name, message in exc.errors)
+        except Exception as exc:
+            errors.append((f"Character builds ({theme})", f"{type(exc).__name__}: {exc}"))
+        for name, method in (("Tier list", guide.tierlist), ("Team tier list", guide.team_tierlist)):
+            try:
+                path = await method(theme, refresh=refresh)
+                print(f"Rendered {name.lower()} ({theme}): {path.relative_to(guide.root)}")
+            except Exception as exc:
+                errors.append((f"{name} ({theme})", f"{type(exc).__name__}: {exc}"))
     error_path = guide.output / "render-errors.json"
     if errors:
         error_path.parent.mkdir(parents=True, exist_ok=True)

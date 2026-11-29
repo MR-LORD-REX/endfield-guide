@@ -1,0 +1,1187 @@
+{
+  "model_version": "1.0.0",
+  "updated_at": "2026-11-28T19:41:10.902731Z",
+  "source_url": "https://www.prydwen.gg/arknights-endfield/team-tier-list",
+  "source_fetched_at": "2026-11-28T19:41:07.596886Z",
+  "source_updated_on": "2026-11-25",
+  "source_sha256": "00149a73fb5b506dab7956c0f45671b0869ca5ac17d59e9b1e4f97a09188fde0",
+  "context": "Arknights: Endfield / Team Tier List Arknights: Endfield Team Tier List Tier list for Arknights: Endfield that rates the best teams in the game based on their performance in Umbral Monument gamemode. Find the best teams to play with our tier list! Last updated: 25/November/2026 Team Tier List - Introduction Arknights: Endfield is a game where team building matters immensely , but at the same time, one where many units are usable only within a single element or team archetype. As a result, rating characters strictly on how they perform within a given category may not give the full picture. So as of release, there are two tier lists: general tier list and team tier list . The team tier list you can find on this page by scrolling down, but if you're looking for the general tier list, go here: Tier List Team Tier List - Information About the Team Tier List About the team tier list Our Arknights: Endfield team tier list ranks the performance of full team compositions relative to one another , factoring in their peak potential in endgame content. For the story and the lower difficulties of permanent game modes, there is no need to be concerned with ratings and tier placements . Players should be able to comfortably clear such types of content so long as a team is built and played correctly. Based on play within the most recent beta and public information pertaining to 1.0, the current hardest content in the game is Umbral Monument . This is the game mode that the criteria and tier lists are constructed around for the time being. It's important to note that in the beta, this mode only required a single team to complete and wasn't challenging to achieve maximum rewards . We expect harder content to release eventually, be it through more difficult Umbral Monument stages or the addition of another game mode. As the game evolves and player priorities shift, we may adjust our criteria and tier list placements. Ratings and Criteria Changelog Team Tier List - Arknights: Endfield You're currently viewing our Arknights: Endfield tier list that rates the teams based on their performance in Umbral Monument . ",
+  "tiers": [
+    "T0",
+    "T0.5",
+    "T1"
+  ],
+  "images": {
+    "light": {
+      "path": "outputs/team_tierlist/team_tierlist_light.png",
+      "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/team_tierlist/team_tierlist_light.png",
+      "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/team_tierlist/team_tierlist_light.png",
+      "rendered_at": "2026-11-28T19:40:10.723853Z",
+      "source_sha256": "00149a73fb5b506dab7956c0f45671b0869ca5ac17d59e9b1e4f97a09188fde0",
+      "width": 1920,
+      "height": 3078
+    },
+    "dark": {
+      "path": "outputs/team_tierlist/team_tierlist_dark.png",
+      "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/team_tierlist/team_tierlist_dark.png",
+      "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/team_tierlist/team_tierlist_dark.png",
+      "rendered_at": "2026-11-28T19:41:10.902731Z",
+      "source_sha256": "00149a73fb5b506dab7956c0f45671b0869ca5ac17d59e9b1e4f97a09188fde0",
+      "width": 1920,
+      "height": 3078
+    }
+  },
+  "card_type": "team_tierlist",
+  "teams": [
+    {
+      "tier": "T0",
+      "identifier": "arcane-hyper",
+      "name": "Arcane Hyper",
+      "archetype": "nature",
+      "core": [
+        {
+          "identifier": "arcane",
+          "name": "Arcane",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "argent-flow-hyper",
+      "name": "Argent Flow Hyper",
+      "archetype": "electric",
+      "core": [
+        {
+          "identifier": "argent-flow",
+          "name": "Argent Flow",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            },
+            {
+              "identifier": "arclight",
+              "name": "Arclight",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            },
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            },
+            {
+              "identifier": "arclight",
+              "name": "Arclight",
+              "rarity": 5
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "last-rite-hyper",
+      "name": "Last Rite Hyper",
+      "archetype": "cryo",
+      "core": [
+        {
+          "identifier": "last-rite",
+          "name": "Last Rite",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "fluorite",
+              "name": "Fluorite",
+              "rarity": 4
+            },
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "mi-fu-hyper",
+      "name": "Mi Fu Hyper",
+      "archetype": "physical",
+      "core": [
+        {
+          "identifier": "mi-fu",
+          "name": "Mi Fu",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "chen-qianyu",
+              "name": "Chen Qianyu",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "pogranichnik",
+              "name": "Pogranichnik",
+              "rarity": 6
+            },
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "lifeng",
+              "name": "Lifeng",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "lifeng",
+              "name": "Lifeng",
+              "rarity": 6
+            },
+            {
+              "identifier": "ember",
+              "name": "Ember",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "rossi-core",
+      "name": "Rossi Core",
+      "archetype": "physical",
+      "core": [
+        {
+          "identifier": "rossi",
+          "name": "Rossi",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "mi-fu",
+              "name": "Mi Fu",
+              "rarity": 6
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "pogranichnik",
+              "name": "Pogranichnik",
+              "rarity": 6
+            },
+            {
+              "identifier": "camille",
+              "name": "Camille",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "camille",
+              "name": "Camille",
+              "rarity": 6
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "si-hyper",
+      "name": "Si Hyper",
+      "archetype": "cryo",
+      "core": [
+        {
+          "identifier": "si",
+          "name": "Si",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            },
+            {
+              "identifier": "estella",
+              "name": "Estella",
+              "rarity": 4
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "typhoeus-hyper",
+      "name": "Typhoeus Hyper",
+      "archetype": "nature",
+      "core": [
+        {
+          "identifier": "typhoeus",
+          "name": "Typhoeus",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "fluorite",
+              "name": "Fluorite",
+              "rarity": 4
+            },
+            {
+              "identifier": "kay",
+              "name": "Kay",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "fluorite",
+              "name": "Fluorite",
+              "rarity": 4
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "kay",
+              "name": "Kay",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0",
+      "identifier": "zhuang-hyper",
+      "name": "Zhuang Hyper",
+      "archetype": "electric",
+      "core": [
+        {
+          "identifier": "zhuang-fangyi",
+          "name": "Zhuang Fangyi",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arclight",
+              "name": "Arclight",
+              "rarity": 5
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0.5",
+      "identifier": "avy-electric",
+      "name": "Avy Electric",
+      "archetype": "electric",
+      "core": [
+        {
+          "identifier": "avywenna",
+          "name": "Avywenna",
+          "rarity": 5
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "arclight",
+              "name": "Arclight",
+              "rarity": 5
+            },
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            },
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "liino",
+              "name": "Liino",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0.5",
+      "identifier": "laevatain-hyper",
+      "name": "Laevatain Hyper",
+      "archetype": "heat",
+      "core": [
+        {
+          "identifier": "laevatain",
+          "name": "Laevatain",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "wulfgard",
+              "name": "Wulfgard",
+              "rarity": 5
+            },
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "camille",
+              "name": "Camille",
+              "rarity": 6
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "akekuri",
+              "name": "Akekuri",
+              "rarity": 4
+            },
+            {
+              "identifier": "camille",
+              "name": "Camille",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "antal",
+              "name": "Antal",
+              "rarity": 4
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0.5",
+      "identifier": "physical-sustainless",
+      "name": "Physical Sustainless",
+      "archetype": "physical",
+      "core": [
+        {
+          "identifier": "pogranichnik",
+          "name": "Pogranichnik",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "chen-qianyu",
+              "name": "Chen Qianyu",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "endministrator",
+              "name": "Endministrator",
+              "rarity": 6
+            },
+            {
+              "identifier": "da-pan",
+              "name": "Da Pan",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "lifeng",
+              "name": "Lifeng",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T0.5",
+      "identifier": "yvonne-hyper",
+      "name": "Yvonne Hyper",
+      "archetype": "cryo",
+      "core": [
+        {
+          "identifier": "yvonne",
+          "name": "Yvonne",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "xaihi",
+              "name": "Xaihi",
+              "rarity": 5
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "gilberta",
+              "name": "Gilberta",
+              "rarity": 6
+            },
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            },
+            {
+              "identifier": "si",
+              "name": "Si",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "tangtang",
+              "name": "Tangtang",
+              "rarity": 6
+            },
+            {
+              "identifier": "alesh",
+              "name": "Alesh",
+              "rarity": 5
+            },
+            {
+              "identifier": "perlica",
+              "name": "Perlica",
+              "rarity": 5
+            },
+            {
+              "identifier": "arcane",
+              "name": "Arcane",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T1",
+      "identifier": "cryo-phys-hybrid",
+      "name": "Cryo/Phys Hybrid",
+      "archetype": "cryo",
+      "core": [
+        {
+          "identifier": "estella",
+          "name": "Estella",
+          "rarity": 4
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "alesh",
+              "name": "Alesh",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "chen-qianyu",
+              "name": "Chen Qianyu",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "endministrator",
+              "name": "Endministrator",
+              "rarity": 6
+            },
+            {
+              "identifier": "mi-fu",
+              "name": "Mi Fu",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T1",
+      "identifier": "da-pan-physical",
+      "name": "Da Pan Physical",
+      "archetype": "physical",
+      "core": [
+        {
+          "identifier": "da-pan",
+          "name": "Da Pan",
+          "rarity": 5
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "chen-qianyu",
+              "name": "Chen Qianyu",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "pogranichnik",
+              "name": "Pogranichnik",
+              "rarity": 6
+            },
+            {
+              "identifier": "lifeng",
+              "name": "Lifeng",
+              "rarity": 6
+            },
+            {
+              "identifier": "endministrator",
+              "name": "Endministrator",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "ember",
+              "name": "Ember",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "T1",
+      "identifier": "endmin-physical",
+      "name": "Endmin Physical",
+      "archetype": "physical",
+      "core": [
+        {
+          "identifier": "endministrator",
+          "name": "Endministrator",
+          "rarity": 6
+        }
+      ],
+      "slots": [
+        {
+          "position": 1,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "chen-qianyu",
+              "name": "Chen Qianyu",
+              "rarity": 5
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "pogranichnik",
+              "name": "Pogranichnik",
+              "rarity": 6
+            },
+            {
+              "identifier": "lifeng",
+              "name": "Lifeng",
+              "rarity": 6
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "role_label": null,
+          "candidates": [
+            {
+              "identifier": "ardelia",
+              "name": "Ardelia",
+              "rarity": 6
+            },
+            {
+              "identifier": "ember",
+              "name": "Ember",
+              "rarity": 6
+            },
+            {
+              "identifier": "argent-flow",
+              "name": "Argent Flow",
+              "rarity": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,11 +4,15 @@ from __future__ import annotations
 
 from collections import Counter
 from dataclasses import dataclass, field
+from datetime import datetime
 from decimal import Decimal
+from math import ceil
 from typing import Any
 
 from PIL import Image, ImageDraw, ImageOps
 from prydwen.games.endfield.models.builds import CharacterBuild, EquipmentRef
+from prydwen.games.endfield.models.teams import TeamComposition, TeamTierList
+from prydwen.games.endfield.models.tiers import TierList, TierPlacement
 
 from .data import AssetStore, character_profile, enka_character
 from .surface import ACCENT, GOLD, MUTED, Box, Surface, Theme
@@ -998,3 +1002,172 @@ class BuildCardRenderer:
             fill=MUTED,
             align="right",
         )
+
+
+class TierListCardRenderer:
+    """Render source-ordered rankings without expanding independent teammate alternatives."""
+
+    TIER_COLORS = ("#DF7971", "#D99574", "#D7AE70", "#C1B577", "#9CBD89", "#79B69F")
+
+    def __init__(self, assets: AssetStore, enka: dict[str, Any]) -> None:
+        self.assets = assets
+        self.enka = enka
+        self.audit: dict[str, Any] = {}
+        self.records: dict[str, list[Any]] = {}
+
+    @staticmethod
+    def roles(data: TierList) -> list[str]:
+        return list(dict.fromkeys(role.role for tier in data.tiers for role in tier.roles))
+
+    def render(
+        self, data: TierList | TeamTierList, *, theme: Theme, rendered_at: datetime
+    ) -> Image.Image:
+        if not data.tiers or not data.total_count:
+            raise ValueError("Prydwen returned an empty tier list; retaining the previous published cards")
+        self.records = {}
+        self.assets.missing.clear()
+        self.assets.placeholders.clear()
+        self.assets.fallbacks.clear()
+        teams = isinstance(data, TeamTierList)
+        kind = "team_tierlist" if teams else "tierlist"
+        roles = [] if teams else self.roles(data)
+        role_width = (1768 - 16 * max(0, len(roles) - 1)) // max(1, len(roles))
+        columns = max(1, min(4, (role_width - 32) // 116))
+        heights = []
+        for tier in data.tiers:
+            if teams:
+                heights.append(sum(
+                    max(self.team_height(team) for team in tier.teams[index:index + 2]) + 16
+                    for index in range(0, len(tier.teams), 2)
+                ) or 92)
+            else:
+                rows = max((ceil(len(role.placements) / columns) for role in tier.roles), default=0)
+                heights.append(max(76, rows * 190 + 24))
+        body_top = 170 if teams else 218
+        height = body_top + sum(heights) + 16 * len(heights) + 76
+        canvas = Surface(self.assets.root, 1920, height, theme=theme)
+        self.header(canvas, data, kind, rendered_at)
+        if not teams:
+            canvas.region("role_headers", (124, 162, 1892, 206))
+            for index, role in enumerate(roles):
+                left = 124 + index * (role_width + 16)
+                canvas.panel((left, 162, left + role_width, 206), fill=canvas.recess)
+                canvas.text((left + 16, 170, left + role_width - 16, 201), role.upper(), 25, weight="bold")
+        cursor = body_top
+        for index, (tier, tier_height) in enumerate(zip(data.tiers, heights, strict=True)):
+            color = self.TIER_COLORS[min(index, len(self.TIER_COLORS) - 1)]
+            canvas.region(f"tier:{index}", (28, cursor, 1892, cursor + tier_height))
+            canvas.panel((28, cursor, 108, cursor + tier_height), fill=color, outline=color)
+            canvas.text(
+                (34, cursor + 20, 102, cursor + 56), tier.tier, 30,
+                fill="#162822", weight="bold", align="center", minimum=18,
+            )
+            if teams:
+                row_top = cursor
+                for offset in range(0, len(tier.teams), 2):
+                    row = tier.teams[offset:offset + 2]
+                    row_height = max(self.team_height(team) for team in row)
+                    for number, team in enumerate(row):
+                        left = 124 + number * 892
+                        self.team(canvas, team, tier.tier, (left, row_top, left + 876, row_top + row_height))
+                    row_top += row_height + 16
+            else:
+                for number, role_name in enumerate(roles):
+                    left = 124 + number * (role_width + 16)
+                    canvas.region(f"tier:{index}:{role_name}", (left, cursor, left + role_width, cursor + tier_height))
+                    canvas.panel((left, cursor, left + role_width, cursor + tier_height))
+                    role = next((role for role in tier.roles if role.role == role_name), None)
+                    placements = role.placements if role else []
+                    cell_width = (role_width - 32) // columns
+                    for position, placement in enumerate(placements):
+                        self.placement(
+                            canvas, placement, tier.tier, role_name,
+                            left + 16 + (position % columns) * cell_width,
+                            cursor + 14 + (position // columns) * 190, cell_width,
+                        )
+                    if not placements:
+                        canvas.text((left + 20, cursor + 18, left + role_width - 20, cursor + 50), "\u2014", 25, fill=MUTED)
+            cursor += tier_height + 16
+        canvas.region("footer", (28, height - 64, 1892, height))
+        canvas.line(28, height - 63, 1892)
+        canvas.text((28, height - 48, 1000, height - 16), "PRYDWEN.GG / SOURCE ORDER AND ALTERNATIVES PRESERVED", 19, fill=MUTED)
+        canvas.text((1030, height - 48, 1892, height - 16), "ENKA ASSET FALLBACK / ARTWORK \u00a9 @perlicaXbot", 19, fill=MUTED, align="right")
+        expected = (
+            {
+                "teams": data.total_count,
+                "slots": sum(len(team.slots) for tier in data.tiers for team in tier.teams),
+                "members": sum(len(team.core) + sum(len(slot.candidates) for slot in team.slots) for tier in data.tiers for team in tier.teams),
+            }
+            if teams else {"placements": data.total_count}
+        )
+        actual = {key: len(self.records.get(key, [])) for key in expected}
+        if expected != actual:
+            raise ValueError(f"Incomplete tier-list coverage: expected {expected}, drew {actual}")
+        self.audit = {
+            "character": kind, "card_type": kind, "theme": theme,
+            "width": 1920, "height": height, "rendered_at": rendered_at.isoformat(),
+            "expected_counts": expected, "drawn_counts": actual, "records": self.records,
+            "text": canvas.text_records, "images": canvas.image_records, "regions": canvas.regions,
+            "source_url": str(data.source.url), "source_fetched_at": data.source.fetched_at.isoformat(),
+            "source_updated_on": data.source.updated_on.isoformat() if data.source.updated_on else None,
+            "source_sha256": data.source.content_sha256, "enka_revision": self.enka.get("revision"),
+            "missing_assets": sorted(self.assets.missing), "placeholder_assets": sorted(self.assets.placeholders),
+            "fallback_assets": self.assets.fallbacks.copy(),
+        }
+        return canvas.image.convert("RGB")
+
+    def header(self, canvas: Surface, data: Any, kind: str, rendered_at: datetime) -> None:
+        canvas.region("header", (28, 12, 1892, 150))
+        canvas.text((28, 17, 1050, 48), "ENDFIELD / FIELD INTELLIGENCE", 23, weight="bold", fill=ACCENT)
+        title = "TEAM TIER LIST" if kind == "team_tierlist" else "CHARACTER TIER LIST"
+        canvas.text((28, 53, 1220, 111), title, 48, weight="bold")
+        description = "Grouped teammate alternatives / choose one per slot" if kind == "team_tierlist" else "Prydwen editorial rankings / forms and role placements"
+        canvas.text((28, 116, 1230, 145), description, 23, fill=MUTED)
+        display_time = rendered_at.astimezone()
+        canvas.text((1240, 28, 1892, 58), f"RENDERED {display_time:%Y-%m-%d %H:%M %z}", 23, align="right", fill=ACCENT)
+        updated = data.source.updated_on.isoformat() if data.source.updated_on else "NOT PROVIDED"
+        canvas.text((1240, 67, 1892, 95), f"PRYDWEN UPDATED {updated}", 21, align="right", fill=MUTED)
+        canvas.text((1240, 108, 1892, 138), f"{data.total_count:02d} {'COMPOSITIONS' if kind == 'team_tierlist' else 'ROLE PLACEMENTS'}", 23, align="right", fill=MUTED)
+
+    def placement(self, canvas: Surface, entry: TierPlacement, tier: str, role: str, left: int, top: int, width: int) -> None:
+        icon_size = min(96, width - 12)
+        canvas.portrait(self.assets.entity(entry.character), (left, top, left + icon_size, top + icon_size), rarity=entry.character.rarity or 0)
+        canvas.text((left, top + 102, left + width - 8, top + 148), entry.character.name, 21, minimum=13, max_lines=2)
+        tags = list(dict.fromkeys([*entry.tags, *([entry.form] if entry.form else [])]))
+        if entry.watchlist and not any("watchlist" in tag.casefold() for tag in tags):
+            tags.append("WATCHLIST")
+        badges = [*(["NEW"] if entry.is_new else []), *([entry.movement.upper()] if entry.movement else [])]
+        canvas.text((left, top + 151, left + width - 8, top + 184), " / ".join([*badges, *tags]), 16, minimum=10, max_lines=2, fill=ACCENT)
+        self.records.setdefault("placements", []).append({"tier": tier, "role": role, **entry.model_dump(mode="json")})
+
+    @staticmethod
+    def team_height(team: TeamComposition) -> int:
+        rows = max([ceil(len(team.core) / 2), *(ceil(len(slot.candidates) / 2) for slot in team.slots), 2])
+        return 92 + rows * 112 + 16
+
+    def team(self, canvas: Surface, team: TeamComposition, tier: str, box: Box) -> None:
+        left, top, right, bottom = box
+        canvas.region(f"team:{team.identifier}", box)
+        canvas.panel(box)
+        canvas.text((left + 18, top + 14, right - 190, top + 52), team.name, 31, minimum=18, max_lines=1, weight="bold")
+        canvas.text((right - 180, top + 21, right - 18, top + 48), (team.archetype or "TEAM").upper(), 19, minimum=12, align="right", fill=ACCENT)
+        canvas.line(left + 18, top + 61, right - 18)
+        group_count = max(4, len(team.slots) + 1)
+        column_width = (right - left - 36) // group_count
+        groups = [("CORE", team.core, None), *[(slot.role_label or f"SLOT {slot.position}", slot.candidates, slot) for slot in team.slots]]
+        for number, (label, candidates, slot) in enumerate(groups):
+            group_left = left + 18 + number * column_width
+            canvas.text((group_left, top + 73, group_left + column_width - 8, top + 96), label.upper(), 18, minimum=10, fill=ACCENT)
+            if slot is not None:
+                self.records.setdefault("slots", []).append({"team": team.identifier, **slot.model_dump(mode="json")})
+            if not candidates:
+                canvas.text((group_left, top + 108, group_left + column_width - 8, top + 138), "\u2014", 23, fill=MUTED)
+            cell_width = column_width // 2
+            icon_size = min(64, cell_width - 12)
+            for index, character in enumerate(candidates):
+                position_x = group_left + (index % 2) * cell_width
+                position_y = top + 104 + (index // 2) * 112
+                canvas.portrait(self.assets.entity(character), (position_x, position_y, position_x + icon_size, position_y + icon_size), rarity=character.rarity or 0)
+                canvas.text((position_x, position_y + icon_size + 5, position_x + cell_width - 7, position_y + 109), character.name, 16, minimum=10, max_lines=2)
+                self.records.setdefault("members", []).append({"team": team.identifier, "slot": slot.position if slot else "core", "identifier": character.identifier})
+        self.records.setdefault("teams", []).append({"tier": tier, "identifier": team.identifier, "name": team.name})

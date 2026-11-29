@@ -20,13 +20,24 @@ from bs4 import BeautifulSoup
 from PIL import Image
 from prydwen import Prydwen
 from prydwen.games.endfield.models.builds import CharacterBuild
+from prydwen.games.endfield.models.teams import TeamTierList
+from prydwen.games.endfield.models.tiers import TierList
 from skport import ClientConfig
 from skport.assets import AssetManager, enka_image
 from skport.transport import Transport
 
 from .data import AssetStore, enka_character
 from .model.builds import BuildCardImage, BuildCharacter, BuildMetadata
-from .render import BuildCardRenderer
+from .model.tierlists import (
+    TeamTierListMetadata,
+    TierCharacter,
+    TierListImage,
+    TierListMetadata,
+    TierListPlacement,
+    TierTeam,
+    TierTeamSlot,
+)
+from .render import BuildCardRenderer, TierListCardRenderer
 from .surface import Theme
 
 MODEL_VERSION = "1.0.0"
@@ -316,6 +327,100 @@ class EF_Guide:
             raise BuildRenderError(errors)
         return results
 
+    async def tierlist(self, theme: Theme = "light", *, refresh: bool = True) -> Path:
+        """Fetch the latest Prydwen character rankings and publish one dated theme variant."""
+        return await self._render_tierlist("tierlist", theme, refresh=refresh)
+
+    async def team_tierlist(self, theme: Theme = "light", *, refresh: bool = True) -> Path:
+        """Fetch the latest ranked teams, retaining each source-defined candidate group."""
+        return await self._render_tierlist("team_tierlist", theme, refresh=refresh)
+
+    async def _render_tierlist(self, kind: str, theme: Theme, *, refresh: bool) -> Path:
+        self._validate_theme(theme)
+        async with Prydwen.Endfield(
+            cache_dir=self.root / ".prywen_cache", timeout=60, request_interval=self.request_interval
+        ) as prydwen, aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=60)) as session:
+            method = prydwen.tier_list if kind == "tierlist" else prydwen.team_tier_list
+            data = await method(force_new=refresh)
+            if not data.tiers or not data.total_count:
+                raise ValueError(f"Prydwen returned no published {kind} data")
+            enka = await self._fetch_enka(refresh=refresh)
+            manifest = await self._cache_build_assets(session, [data], enka)
+        return await asyncio.to_thread(self._render_tier_image, kind, data, enka, manifest, theme)
+
+    def _render_tier_image(
+        self, kind: str, data: TierList | TeamTierList,
+        enka: dict[str, Any], manifest: dict[str, str], theme: Theme,
+    ) -> Path:
+        rendered_at = datetime.now(UTC)
+        renderer = TierListCardRenderer(AssetStore(self.root, manifest, enka=enka), enka)
+        image = renderer.render(data, theme=theme, rendered_at=rendered_at)
+        directory = self.output.parent / kind
+        directory.mkdir(parents=True, exist_ok=True)
+        path = directory / f"{kind}_{theme}.png"
+        temporary = path.with_suffix(".tmp")
+        image.save(temporary, format="PNG", optimize=True, compress_level=9)
+        temporary.replace(path)
+        audit_path = path.with_suffix(".audit.json")
+        temporary_audit = audit_path.with_suffix(".tmp")
+        temporary_audit.write_text(json.dumps(renderer.audit, indent=2) + "\n", encoding="utf-8")
+        temporary_audit.replace(audit_path)
+        self._publish_tier_metadata(kind, data, theme, path, rendered_at, image.size)
+        return path
+
+    def _publish_tier_metadata(
+        self, kind: str, data: TierList | TeamTierList, theme: Theme,
+        path: Path, rendered_at: datetime, size: tuple[int, int],
+    ) -> None:
+        model = TierListMetadata if kind == "tierlist" else TeamTierListMetadata
+        metadata_path = path.parent / "metadata.json"
+        try:
+            previous = model.model_validate_json(metadata_path.read_text(encoding="utf-8"))
+            images = dict(previous.images)
+        except (OSError, ValueError):
+            images = {}
+        images[theme] = TierListImage(
+            **self._image_link(path.relative_to(self.root).as_posix()).model_dump(),
+            rendered_at=rendered_at, source_sha256=data.source.content_sha256,
+            width=size[0], height=size[1],
+        )
+
+        def character(entry: Any) -> TierCharacter:
+            return TierCharacter(identifier=entry.identifier, name=entry.name, rarity=entry.rarity)
+
+        fields: dict[str, Any] = {
+            "model_version": MODEL_VERSION, "updated_at": rendered_at,
+            "source_url": str(data.source.url), "source_fetched_at": data.source.fetched_at,
+            "source_updated_on": data.source.updated_on, "source_sha256": data.source.content_sha256,
+            "context": data.context, "tiers": [tier.tier for tier in data.tiers], "images": images,
+        }
+        if kind == "tierlist":
+            fields["roles"] = TierListCardRenderer.roles(data)
+            fields["placements"] = [
+                TierListPlacement(
+                    tier=tier.tier, role=role.role, character=character(entry.character),
+                    tags=entry.tags, form=entry.form, is_new=entry.is_new,
+                    movement=entry.movement, watchlist=entry.watchlist,
+                )
+                for tier in data.tiers for role in tier.roles for entry in role.placements
+            ]
+        else:
+            fields["teams"] = [
+                TierTeam(
+                    tier=tier.tier, identifier=team.identifier, name=team.name, archetype=team.archetype,
+                    core=[character(entry) for entry in team.core],
+                    slots=[
+                        TierTeamSlot(position=slot.position, role_label=slot.role_label, candidates=[character(entry) for entry in slot.candidates])
+                        for slot in team.slots
+                    ],
+                )
+                for tier in data.tiers for team in tier.teams
+            ]
+        metadata = model(**fields)
+        temporary = metadata_path.with_suffix(".tmp")
+        temporary.write_text(metadata.model_dump_json(indent=2) + "\n", encoding="utf-8")
+        temporary.replace(metadata_path)
+
     async def _fetch_enka(self, *, refresh: bool) -> dict[str, Any]:
         config = ClientConfig(assets_dir=self.root / ".sk_assets", timeout=45)
         transport = Transport(config)
@@ -355,7 +460,7 @@ class EF_Guide:
     async def _cache_build_assets(
         self,
         session: aiohttp.ClientSession,
-        builds: list[CharacterBuild],
+        builds: list[Any],
         enka: dict[str, Any],
     ) -> dict[str, str]:
         self.output.mkdir(parents=True, exist_ok=True)
@@ -367,8 +472,9 @@ class EF_Guide:
         urls: set[str] = set()
         for build in builds:
             urls.update(_image_urls(build.model_dump(mode="json", round_trip=True), enka))
-            avatar = self._avatar(build, enka)
-            urls.update(url for url in avatar.get("skills", {}).values() if url)
+            if hasattr(build, "character"):
+                avatar = self._avatar(build, enka)
+                urls.update(url for url in avatar.get("skills", {}).values() if url)
         urls = {url for url in urls if _safe_image_url(url)}
         self.asset_cache.mkdir(parents=True, exist_ok=True)
         semaphore = asyncio.Semaphore(self.concurrency)
@@ -475,20 +581,8 @@ class EF_Guide:
                 for identifier, entry in characters.items()
                 if identifier in available_identifiers
             }
-        raw_root = blob_root = ""
-        if self.repository:
-            repository = self.repository.removesuffix(".git")
-            ref = os.getenv("GITHUB_REF_NAME", "main")
-            server = os.getenv("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
-            raw_root = f"https://raw.githubusercontent.com/{repository}/{ref}/"
-            blob_root = f"{server}/{repository}/blob/{ref}/"
-
         def image_link(image: BuildCardImage) -> BuildCardImage:
-            return BuildCardImage(
-                path=image.path,
-                raw_git_url=raw_root + image.path if raw_root else image.path,
-                blob_url=blob_root + image.path if blob_root else image.path,
-            )
+            return self._image_link(image.path)
 
         characters = {
             identifier: character.model_copy(
@@ -560,6 +654,16 @@ class EF_Guide:
                         card_path.unlink()
                 if not any(directory.iterdir()):
                     directory.rmdir()
+
+    def _image_link(self, relative: str) -> BuildCardImage:
+        raw_url = blob_url = relative
+        if self.repository:
+            repository = self.repository.removesuffix(".git")
+            ref = os.getenv("GITHUB_REF_NAME", "main")
+            server = os.getenv("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
+            raw_url = f"https://raw.githubusercontent.com/{repository}/{ref}/{relative}"
+            blob_url = f"{server}/{repository}/blob/{ref}/{relative}"
+        return BuildCardImage(path=relative, raw_git_url=raw_url, blob_url=blob_url)
 
     @staticmethod
     def _validate_theme(theme: str) -> None:

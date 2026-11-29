@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#101714">
-    <title>Endfield Guide / Build Archive</title>
+    <title>Endfield Guide / Card Archive</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
   </head>
@@ -15,7 +15,7 @@
         <span><strong>ENDFIELD</strong><small>FIELD INTELLIGENCE / 01</small></span>
       </a>
       <div class="top-actions">
-        <span class="status"><i></i> BUILD ARCHIVE</span>
+        <span class="status"><i></i> CARD ARCHIVE</span>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">LIGHT MODE</button>
       </div>
     </header>
@@ -23,12 +23,17 @@
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow">ARKNIGHTS: ENDFIELD / OPERATOR DATABASE</p>
-          <h1>Build <em>archive</em></h1>
-          <p class="intro">Field-ready operator guides, generated from the latest available Prydwen build data.</p>
+          <h1>Guide <em>archive</em></h1>
+          <p class="intro">Operator builds and dated character and team tier lists, generated from the latest available Prydwen data.</p>
         </div>
         <div class="hero-meta"><span class="meta-label">ARCHIVE STATUS</span><strong id="updated-at">SYNCING</strong><span id="character-count">-- OPERATORS</span></div>
       </section>
-      <section class="toolbar" aria-label="Build filters">
+      <nav class="card-types" aria-label="Card types">
+        <button type="button" data-card-type="builds" aria-pressed="true">BUILDS</button>
+        <button type="button" data-card-type="tierlist" aria-pressed="false">TIER LIST</button>
+        <button type="button" data-card-type="team_tierlist" aria-pressed="false">TEAM TIER LIST</button>
+      </nav>
+      <section class="toolbar" aria-label="Card filters">
         <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search operators" autocomplete="off"><kbd>/</kbd></label>
         <div class="filter-status"><span class="signal"></span><span id="result-count">LOADING RECORDS</span></div>
       </section>

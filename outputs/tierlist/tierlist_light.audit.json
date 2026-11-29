@@ -1,0 +1,4189 @@
+{
+  "character": "tierlist",
+  "card_type": "tierlist",
+  "theme": "light",
+  "width": 1920,
+  "height": 1916,
+  "rendered_at": "2026-11-28T19:40:03.102894+00:00",
+  "expected_counts": {
+    "placements": 38
+  },
+  "drawn_counts": {
+    "placements": 38
+  },
+  "records": {
+    "placements": [
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "arcane",
+          "name": "Arcane",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/arcane",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/arcane_icon.webp",
+              "alt": "Arcane",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [
+          "INT Form"
+        ],
+        "form": "INT Form",
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "argent-flow",
+          "name": "Argent Flow",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/argent-flow",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/argent-flow_icon.webp",
+              "alt": "Argent Flow",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "last-rite",
+          "name": "Last Rite",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/last-rite",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/last-rite_icon.webp",
+              "alt": "Last Rite",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [
+          "Expert"
+        ],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "mi-fu",
+          "name": "Mi Fu",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/mi-fu",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/1779530677177-53e1887951c38a9d216e86462abbfc80.webp",
+              "alt": "Mi Fu",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "rossi",
+          "name": "Rossi",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/rossi",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/rossi_icon.webp",
+              "alt": "Rossi",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [
+          "Watchlist DOWN"
+        ],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": true
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "si",
+          "name": "Si",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/si",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/si_icon.webp",
+              "alt": "Si",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "typhoeus",
+          "name": "Typhoeus",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/typhoeus",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/typhoeus_icon.webp",
+              "alt": "Typhoeus",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Damage",
+        "character": {
+          "identifier": "zhuang-fangyi",
+          "name": "Zhuang Fangyi",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/zhuang-fangyi",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/zhuang-fangyi_icon.webp",
+              "alt": "Zhuang Fangyi",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Enabler",
+        "character": {
+          "identifier": "arcane",
+          "name": "Arcane",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/arcane",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/arcane_icon.webp",
+              "alt": "Arcane",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [
+          "WILL Form"
+        ],
+        "form": "WILL Form",
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Enabler",
+        "character": {
+          "identifier": "argent-flow",
+          "name": "Argent Flow",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/argent-flow",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/argent-flow_icon.webp",
+              "alt": "Argent Flow",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Enabler",
+        "character": {
+          "identifier": "camille",
+          "name": "Camille",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/camille",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/1779530677139-6678ab35576dbef12799102c247bc848.webp",
+              "alt": "Camille",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Enabler",
+        "character": {
+          "identifier": "tangtang",
+          "name": "Tangtang",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/tangtang",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/tangtang_icon.webp",
+              "alt": "Tangtang",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "gilberta",
+          "name": "Gilberta",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/gilberta",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/gilberta_icon.webp",
+              "alt": "Gilberta",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "liino",
+          "name": "Liino",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/liino",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/liino_icon.webp",
+              "alt": "Liino",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "perlica",
+          "name": "Perlica",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/perlica",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/perlica_icon.webp",
+              "alt": "Perlica",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "pogranichnik",
+          "name": "Pogranichnik",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/pogranichnik",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/pogranichnik_icon.webp",
+              "alt": "Pogranichnik",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "si",
+          "name": "Si",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/si",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/si_icon.webp",
+              "alt": "Si",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0",
+        "role": "Buffer",
+        "character": {
+          "identifier": "xaihi",
+          "name": "Xaihi",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/xaihi",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/xaihi_icon.webp",
+              "alt": "Xaihi",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Damage",
+        "character": {
+          "identifier": "avywenna",
+          "name": "Avywenna",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/avywenna",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/avywenna_icon.webp",
+              "alt": "Avywenna",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Damage",
+        "character": {
+          "identifier": "laevatain",
+          "name": "Laevatain",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/laevatain",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/laevatain_icon.webp",
+              "alt": "Laevatain",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Damage",
+        "character": {
+          "identifier": "yvonne",
+          "name": "Yvonne",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/yvonne",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/yvonne_icon.webp",
+              "alt": "Yvonne",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "chen-qianyu",
+          "name": "Chen Qianyu",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/chen-qianyu",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/chen-qianyu_icon.webp",
+              "alt": "Chen Qianyu",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "kay",
+          "name": "Kay",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/kay",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/kay_icon.webp",
+              "alt": "Kay",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": true,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Buffer",
+        "character": {
+          "identifier": "akekuri",
+          "name": "Akekuri",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/akekuri",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 4,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/akekuri_icon.webp",
+              "alt": "Akekuri",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T0.5",
+        "role": "Buffer",
+        "character": {
+          "identifier": "ardelia",
+          "name": "Ardelia",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/ardelia",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/ardelia_icon.webp",
+              "alt": "Ardelia",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Damage",
+        "character": {
+          "identifier": "da-pan",
+          "name": "Da Pan",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/da-pan",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/da-pan_icon.webp",
+              "alt": "Da Pan",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Damage",
+        "character": {
+          "identifier": "endministrator",
+          "name": "Endministrator",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/endministrator",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/endministrator_icon.webp",
+              "alt": "Endministrator",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Enabler",
+        "character": {
+          "identifier": "alesh",
+          "name": "Alesh",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/alesh",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/alesh_icon.webp",
+              "alt": "Alesh",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Enabler",
+        "character": {
+          "identifier": "arclight",
+          "name": "Arclight",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/arclight",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/arclight_icon.webp",
+              "alt": "Arclight",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Enabler",
+        "character": {
+          "identifier": "lifeng",
+          "name": "Lifeng",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/lifeng",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/lifeng_icon.webp",
+              "alt": "Lifeng",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": "down",
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Enabler",
+        "character": {
+          "identifier": "wulfgard",
+          "name": "Wulfgard",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/wulfgard",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/wulfgard_icon.webp",
+              "alt": "Wulfgard",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1",
+        "role": "Buffer",
+        "character": {
+          "identifier": "antal",
+          "name": "Antal",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/antal",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 4,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/antal_icon.webp",
+              "alt": "Antal",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "ember",
+          "name": "Ember",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/ember",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 6,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/ember_icon.webp",
+              "alt": "Ember",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": "down",
+        "watchlist": false
+      },
+      {
+        "tier": "T1.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "estella",
+          "name": "Estella",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/estella",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 4,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/estella_icon.webp",
+              "alt": "Estella",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "fluorite",
+          "name": "Fluorite",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/fluorite",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 4,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/fluorite_icon.webp",
+              "alt": "Fluorite",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "purrchena",
+          "name": "Purrchena",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/purrchena",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/purrchena_icon.webp",
+              "alt": "Purrchena",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      },
+      {
+        "tier": "T1.5",
+        "role": "Enabler",
+        "character": {
+          "identifier": "snowshine",
+          "name": "Snowshine",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/snowshine",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 5,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/snowshine_icon.webp",
+              "alt": "Snowshine",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": "down",
+        "watchlist": false
+      },
+      {
+        "tier": "T2",
+        "role": "Enabler",
+        "character": {
+          "identifier": "catcher",
+          "name": "Catcher",
+          "page_url": "https://www.prydwen.gg/arknights-endfield/characters/catcher",
+          "source_id": null,
+          "source_unit_id": null,
+          "rarity": 4,
+          "element": null,
+          "operator_class": null,
+          "weapon_type": null,
+          "assets": {
+            "icon": {
+              "url": "https://cdn.prydwen.gg/images/arknights-endfield/characters/catcher_icon.webp",
+              "alt": "Catcher",
+              "width": 60,
+              "height": 60
+            },
+            "card": null,
+            "portrait": null,
+            "background": null,
+            "additional": []
+          }
+        },
+        "tags": [],
+        "form": null,
+        "is_new": false,
+        "movement": null,
+        "watchlist": false
+      }
+    ]
+  },
+  "text": [
+    {
+      "value": "ENDFIELD / FIELD INTELLIGENCE",
+      "size": 23,
+      "weight": "bold",
+      "box": [
+        28,
+        17,
+        1050,
+        48
+      ],
+      "ink": [
+        [
+          28.0,
+          17,
+          362.0,
+          33
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "CHARACTER TIER LIST",
+      "size": 48,
+      "weight": "bold",
+      "box": [
+        28,
+        53,
+        1220,
+        111
+      ],
+      "ink": [
+        [
+          28.0,
+          53,
+          509.0,
+          87
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "Prydwen editorial rankings / forms and role placements",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        28,
+        116,
+        1230,
+        145
+      ],
+      "ink": [
+        [
+          28.0,
+          116,
+          596.0,
+          137
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "RENDERED 2026-11-29 01:10 +0530",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        1240,
+        28,
+        1892,
+        58
+      ],
+      "ink": [
+        [
+          1543.0,
+          28,
+          1892.0,
+          44
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "PRYDWEN UPDATED 2026-11-25",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1240,
+        67,
+        1892,
+        95
+      ],
+      "ink": [
+        [
+          1598.0,
+          67,
+          1892.0,
+          82
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "38 ROLE PLACEMENTS",
+      "size": 23,
+      "weight": "semibold",
+      "box": [
+        1240,
+        108,
+        1892,
+        138
+      ],
+      "ink": [
+        [
+          1661.0,
+          108,
+          1892.0,
+          124
+        ]
+      ],
+      "section": "header"
+    },
+    {
+      "value": "DAMAGE",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        140,
+        170,
+        686,
+        201
+      ],
+      "ink": [
+        [
+          140.0,
+          170,
+          237.0,
+          187
+        ]
+      ],
+      "section": "role_headers"
+    },
+    {
+      "value": "ENABLER",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        734,
+        170,
+        1280,
+        201
+      ],
+      "ink": [
+        [
+          734.0,
+          170,
+          843.0,
+          187
+        ]
+      ],
+      "section": "role_headers"
+    },
+    {
+      "value": "BUFFER",
+      "size": 25,
+      "weight": "bold",
+      "box": [
+        1328,
+        170,
+        1874,
+        201
+      ],
+      "ink": [
+        [
+          1328.0,
+          170,
+          1418.0,
+          187
+        ]
+      ],
+      "section": "role_headers"
+    },
+    {
+      "value": "T0",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        238,
+        102,
+        274
+      ],
+      "ink": [
+        [
+          50.5,
+          238,
+          85.5,
+          259
+        ]
+      ],
+      "section": "tier:0"
+    },
+    {
+      "value": "Arcane",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        140,
+        334,
+        268,
+        380
+      ],
+      "ink": [
+        [
+          140.0,
+          334,
+          206.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "INT Form",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        140,
+        383,
+        268,
+        416
+      ],
+      "ink": [
+        [
+          140.0,
+          383,
+          204.0,
+          394
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Argent Flow",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        276,
+        334,
+        404,
+        380
+      ],
+      "ink": [
+        [
+          276.0,
+          334,
+          389.0,
+          353
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        276,
+        383,
+        404,
+        416
+      ],
+      "ink": [
+        [
+          276.0,
+          383,
+          276.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Last Rite",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        412,
+        334,
+        540,
+        380
+      ],
+      "ink": [
+        [
+          412.0,
+          334,
+          494.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Expert",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        412,
+        383,
+        540,
+        416
+      ],
+      "ink": [
+        [
+          412.0,
+          383,
+          459.0,
+          397
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Mi Fu",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        548,
+        334,
+        676,
+        380
+      ],
+      "ink": [
+        [
+          548.0,
+          334,
+          595.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        548,
+        383,
+        676,
+        416
+      ],
+      "ink": [
+        [
+          548.0,
+          383,
+          548.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Rossi",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        140,
+        524,
+        268,
+        570
+      ],
+      "ink": [
+        [
+          140.0,
+          524,
+          190.0,
+          539
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Watchlist DOWN",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        140,
+        573,
+        268,
+        606
+      ],
+      "ink": [
+        [
+          140.0,
+          573,
+          256.0,
+          584
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Si",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        276,
+        524,
+        404,
+        570
+      ],
+      "ink": [
+        [
+          276.0,
+          524,
+          293.0,
+          539
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        276,
+        573,
+        404,
+        606
+      ],
+      "ink": [
+        [
+          276.0,
+          573,
+          276.0,
+          573
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Typhoeus",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        412,
+        524,
+        540,
+        570
+      ],
+      "ink": [
+        [
+          412.0,
+          524,
+          501.0,
+          543
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        412,
+        573,
+        540,
+        606
+      ],
+      "ink": [
+        [
+          412.0,
+          573,
+          412.0,
+          573
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Zhuang Fangyi",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        548,
+        524,
+        676,
+        570
+      ],
+      "ink": [
+        [
+          548.0,
+          524,
+          616.0,
+          543
+        ],
+        [
+          548.0,
+          549,
+          609.0,
+          568
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        548,
+        573,
+        676,
+        606
+      ],
+      "ink": [
+        [
+          548.0,
+          573,
+          548.0,
+          573
+        ]
+      ],
+      "section": "tier:0:Damage"
+    },
+    {
+      "value": "Arcane",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        334,
+        862,
+        380
+      ],
+      "ink": [
+        [
+          734.0,
+          334,
+          800.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "WILL Form",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        383,
+        862,
+        416
+      ],
+      "ink": [
+        [
+          734.0,
+          383,
+          810.0,
+          394
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "Argent Flow",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        870,
+        334,
+        998,
+        380
+      ],
+      "ink": [
+        [
+          870.0,
+          334,
+          983.0,
+          353
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        870,
+        383,
+        998,
+        416
+      ],
+      "ink": [
+        [
+          870.0,
+          383,
+          870.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "Camille",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1006,
+        334,
+        1134,
+        380
+      ],
+      "ink": [
+        [
+          1006.0,
+          334,
+          1073.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1006,
+        383,
+        1134,
+        416
+      ],
+      "ink": [
+        [
+          1006.0,
+          383,
+          1006.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "Tangtang",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1142,
+        334,
+        1270,
+        380
+      ],
+      "ink": [
+        [
+          1142.0,
+          334,
+          1230.0,
+          353
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1142,
+        383,
+        1270,
+        416
+      ],
+      "ink": [
+        [
+          1142.0,
+          383,
+          1142.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Enabler"
+    },
+    {
+      "value": "Gilberta",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1328,
+        334,
+        1456,
+        380
+      ],
+      "ink": [
+        [
+          1328.0,
+          334,
+          1401.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1328,
+        383,
+        1456,
+        416
+      ],
+      "ink": [
+        [
+          1328.0,
+          383,
+          1328.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "Liino",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1464,
+        334,
+        1592,
+        380
+      ],
+      "ink": [
+        [
+          1464.0,
+          334,
+          1509.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1464,
+        383,
+        1592,
+        416
+      ],
+      "ink": [
+        [
+          1464.0,
+          383,
+          1464.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "Perlica",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1600,
+        334,
+        1728,
+        380
+      ],
+      "ink": [
+        [
+          1600.0,
+          334,
+          1664.0,
+          349
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1600,
+        383,
+        1728,
+        416
+      ],
+      "ink": [
+        [
+          1600.0,
+          383,
+          1600.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "Pogranichnik",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1736,
+        334,
+        1864,
+        380
+      ],
+      "ink": [
+        [
+          1736.0,
+          334,
+          1857.0,
+          353
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1736,
+        383,
+        1864,
+        416
+      ],
+      "ink": [
+        [
+          1736.0,
+          383,
+          1736.0,
+          383
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "Si",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1328,
+        524,
+        1456,
+        570
+      ],
+      "ink": [
+        [
+          1328.0,
+          524,
+          1345.0,
+          539
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1328,
+        573,
+        1456,
+        606
+      ],
+      "ink": [
+        [
+          1328.0,
+          573,
+          1328.0,
+          573
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "Xaihi",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1464,
+        524,
+        1592,
+        570
+      ],
+      "ink": [
+        [
+          1464.0,
+          524,
+          1509.0,
+          539
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1464,
+        573,
+        1592,
+        606
+      ],
+      "ink": [
+        [
+          1464.0,
+          573,
+          1464.0,
+          573
+        ]
+      ],
+      "section": "tier:0:Buffer"
+    },
+    {
+      "value": "T0.5",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        658,
+        102,
+        694
+      ],
+      "ink": [
+        [
+          38.5,
+          658,
+          97.5,
+          679
+        ]
+      ],
+      "section": "tier:1"
+    },
+    {
+      "value": "Avywenna",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        140,
+        754,
+        268,
+        800
+      ],
+      "ink": [
+        [
+          140.0,
+          754,
+          235.0,
+          773
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        140,
+        803,
+        268,
+        836
+      ],
+      "ink": [
+        [
+          140.0,
+          803,
+          140.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "Laevatain",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        276,
+        754,
+        404,
+        800
+      ],
+      "ink": [
+        [
+          276.0,
+          754,
+          367.0,
+          769
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        276,
+        803,
+        404,
+        836
+      ],
+      "ink": [
+        [
+          276.0,
+          803,
+          276.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "Yvonne",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        412,
+        754,
+        540,
+        800
+      ],
+      "ink": [
+        [
+          412.0,
+          754,
+          481.0,
+          769
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        412,
+        803,
+        540,
+        836
+      ],
+      "ink": [
+        [
+          412.0,
+          803,
+          412.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Damage"
+    },
+    {
+      "value": "Chen Qianyu",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        754,
+        862,
+        800
+      ],
+      "ink": [
+        [
+          734.0,
+          754,
+          844.0,
+          773
+        ]
+      ],
+      "section": "tier:1:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        803,
+        862,
+        836
+      ],
+      "ink": [
+        [
+          734.0,
+          803,
+          734.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Enabler"
+    },
+    {
+      "value": "Kay",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        870,
+        754,
+        998,
+        800
+      ],
+      "ink": [
+        [
+          870.0,
+          754,
+          904.0,
+          773
+        ]
+      ],
+      "section": "tier:1:Enabler"
+    },
+    {
+      "value": "NEW",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        870,
+        803,
+        998,
+        836
+      ],
+      "ink": [
+        [
+          870.0,
+          803,
+          904.0,
+          814
+        ]
+      ],
+      "section": "tier:1:Enabler"
+    },
+    {
+      "value": "Akekuri",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1328,
+        754,
+        1456,
+        800
+      ],
+      "ink": [
+        [
+          1328.0,
+          754,
+          1399.0,
+          769
+        ]
+      ],
+      "section": "tier:1:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1328,
+        803,
+        1456,
+        836
+      ],
+      "ink": [
+        [
+          1328.0,
+          803,
+          1328.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Buffer"
+    },
+    {
+      "value": "Ardelia",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1464,
+        754,
+        1592,
+        800
+      ],
+      "ink": [
+        [
+          1464.0,
+          754,
+          1530.0,
+          769
+        ]
+      ],
+      "section": "tier:1:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1464,
+        803,
+        1592,
+        836
+      ],
+      "ink": [
+        [
+          1464.0,
+          803,
+          1464.0,
+          803
+        ]
+      ],
+      "section": "tier:1:Buffer"
+    },
+    {
+      "value": "T1",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        888,
+        102,
+        924
+      ],
+      "ink": [
+        [
+          53.5,
+          888,
+          82.5,
+          909
+        ]
+      ],
+      "section": "tier:2"
+    },
+    {
+      "value": "Da Pan",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        140,
+        984,
+        268,
+        1030
+      ],
+      "ink": [
+        [
+          140.0,
+          984,
+          203.0,
+          999
+        ]
+      ],
+      "section": "tier:2:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        140,
+        1033,
+        268,
+        1066
+      ],
+      "ink": [
+        [
+          140.0,
+          1033,
+          140.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Damage"
+    },
+    {
+      "value": "Endministrator",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        276,
+        984,
+        404,
+        1030
+      ],
+      "ink": [
+        [
+          276.0,
+          984,
+          402.0,
+          997
+        ]
+      ],
+      "section": "tier:2:Damage"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        276,
+        1033,
+        404,
+        1066
+      ],
+      "ink": [
+        [
+          276.0,
+          1033,
+          276.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Damage"
+    },
+    {
+      "value": "Alesh",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        984,
+        862,
+        1030
+      ],
+      "ink": [
+        [
+          734.0,
+          984,
+          785.0,
+          999
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        1033,
+        862,
+        1066
+      ],
+      "ink": [
+        [
+          734.0,
+          1033,
+          734.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "Arclight",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        870,
+        984,
+        998,
+        1030
+      ],
+      "ink": [
+        [
+          870.0,
+          984,
+          944.0,
+          1003
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        870,
+        1033,
+        998,
+        1066
+      ],
+      "ink": [
+        [
+          870.0,
+          1033,
+          870.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "Lifeng",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1006,
+        984,
+        1134,
+        1030
+      ],
+      "ink": [
+        [
+          1006.0,
+          984,
+          1065.0,
+          1003
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "DOWN",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1006,
+        1033,
+        1134,
+        1066
+      ],
+      "ink": [
+        [
+          1006.0,
+          1033,
+          1051.0,
+          1044
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "Wulfgard",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1142,
+        984,
+        1270,
+        1030
+      ],
+      "ink": [
+        [
+          1142.0,
+          984,
+          1227.0,
+          1003
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1142,
+        1033,
+        1270,
+        1066
+      ],
+      "ink": [
+        [
+          1142.0,
+          1033,
+          1142.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Enabler"
+    },
+    {
+      "value": "Antal",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1328,
+        984,
+        1456,
+        1030
+      ],
+      "ink": [
+        [
+          1328.0,
+          984,
+          1377.0,
+          999
+        ]
+      ],
+      "section": "tier:2:Buffer"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1328,
+        1033,
+        1456,
+        1066
+      ],
+      "ink": [
+        [
+          1328.0,
+          1033,
+          1328.0,
+          1033
+        ]
+      ],
+      "section": "tier:2:Buffer"
+    },
+    {
+      "value": "T1.5",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        1118,
+        102,
+        1154
+      ],
+      "ink": [
+        [
+          41.5,
+          1118,
+          94.5,
+          1139
+        ]
+      ],
+      "section": "tier:3"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        144,
+        1116,
+        682,
+        1148
+      ],
+      "ink": [
+        [
+          144.0,
+          1116,
+          161.0,
+          1125
+        ]
+      ],
+      "section": "tier:3:Damage"
+    },
+    {
+      "value": "Ember",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        1214,
+        862,
+        1260
+      ],
+      "ink": [
+        [
+          734.0,
+          1214,
+          794.0,
+          1229
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "DOWN",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        1263,
+        862,
+        1296
+      ],
+      "ink": [
+        [
+          734.0,
+          1263,
+          779.0,
+          1274
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "Estella",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        870,
+        1214,
+        998,
+        1260
+      ],
+      "ink": [
+        [
+          870.0,
+          1214,
+          932.0,
+          1229
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        870,
+        1263,
+        998,
+        1296
+      ],
+      "ink": [
+        [
+          870.0,
+          1263,
+          870.0,
+          1263
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "Fluorite",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1006,
+        1214,
+        1134,
+        1260
+      ],
+      "ink": [
+        [
+          1006.0,
+          1214,
+          1078.0,
+          1229
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1006,
+        1263,
+        1134,
+        1296
+      ],
+      "ink": [
+        [
+          1006.0,
+          1263,
+          1006.0,
+          1263
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "Purrchena",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        1142,
+        1214,
+        1270,
+        1260
+      ],
+      "ink": [
+        [
+          1142.0,
+          1214,
+          1237.0,
+          1229
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        1142,
+        1263,
+        1270,
+        1296
+      ],
+      "ink": [
+        [
+          1142.0,
+          1263,
+          1142.0,
+          1263
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "Snowshine",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        1404,
+        862,
+        1450
+      ],
+      "ink": [
+        [
+          734.0,
+          1404,
+          833.0,
+          1419
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "DOWN",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        1453,
+        862,
+        1486
+      ],
+      "ink": [
+        [
+          734.0,
+          1453,
+          779.0,
+          1464
+        ]
+      ],
+      "section": "tier:3:Enabler"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        1332,
+        1116,
+        1870,
+        1148
+      ],
+      "ink": [
+        [
+          1332.0,
+          1116,
+          1349.0,
+          1125
+        ]
+      ],
+      "section": "tier:3:Buffer"
+    },
+    {
+      "value": "T2",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        1538,
+        102,
+        1574
+      ],
+      "ink": [
+        [
+          50.5,
+          1538,
+          85.5,
+          1559
+        ]
+      ],
+      "section": "tier:4"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        144,
+        1536,
+        682,
+        1568
+      ],
+      "ink": [
+        [
+          144.0,
+          1536,
+          161.0,
+          1545
+        ]
+      ],
+      "section": "tier:4:Damage"
+    },
+    {
+      "value": "Catcher",
+      "size": 21,
+      "weight": "semibold",
+      "box": [
+        734,
+        1634,
+        862,
+        1680
+      ],
+      "ink": [
+        [
+          734.0,
+          1634,
+          807.0,
+          1649
+        ]
+      ],
+      "section": "tier:4:Enabler"
+    },
+    {
+      "value": "",
+      "size": 16,
+      "weight": "semibold",
+      "box": [
+        734,
+        1683,
+        862,
+        1716
+      ],
+      "ink": [
+        [
+          734.0,
+          1683,
+          734.0,
+          1683
+        ]
+      ],
+      "section": "tier:4:Enabler"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        1332,
+        1536,
+        1870,
+        1568
+      ],
+      "ink": [
+        [
+          1332.0,
+          1536,
+          1349.0,
+          1545
+        ]
+      ],
+      "section": "tier:4:Buffer"
+    },
+    {
+      "value": "T3",
+      "size": 30,
+      "weight": "bold",
+      "box": [
+        34,
+        1768,
+        102,
+        1804
+      ],
+      "ink": [
+        [
+          51.0,
+          1768,
+          85.0,
+          1789
+        ]
+      ],
+      "section": "tier:5"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        144,
+        1766,
+        682,
+        1798
+      ],
+      "ink": [
+        [
+          144.0,
+          1766,
+          161.0,
+          1775
+        ]
+      ],
+      "section": "tier:5:Damage"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        738,
+        1766,
+        1276,
+        1798
+      ],
+      "ink": [
+        [
+          738.0,
+          1766,
+          755.0,
+          1775
+        ]
+      ],
+      "section": "tier:5:Enabler"
+    },
+    {
+      "value": "\u2014",
+      "size": 25,
+      "weight": "semibold",
+      "box": [
+        1332,
+        1766,
+        1870,
+        1798
+      ],
+      "ink": [
+        [
+          1332.0,
+          1766,
+          1349.0,
+          1775
+        ]
+      ],
+      "section": "tier:5:Buffer"
+    },
+    {
+      "value": "PRYDWEN.GG / SOURCE ORDER AND ALTERNATIVES PRESERVED",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        28,
+        1868,
+        1000,
+        1900
+      ],
+      "ink": [
+        [
+          28.0,
+          1868,
+          578.0,
+          1881
+        ]
+      ],
+      "section": "footer"
+    },
+    {
+      "value": "ENKA ASSET FALLBACK / ARTWORK \u00a9 @perlicaXbot",
+      "size": 19,
+      "weight": "semibold",
+      "box": [
+        1030,
+        1868,
+        1892,
+        1900
+      ],
+      "ink": [
+        [
+          1443.0,
+          1868,
+          1892.0,
+          1886
+        ]
+      ],
+      "section": "footer"
+    }
+  ],
+  "images": [
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        140,
+        232,
+        236,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        276,
+        232,
+        372,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        412,
+        232,
+        508,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        548,
+        232,
+        644,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        140,
+        422,
+        236,
+        518
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        276,
+        422,
+        372,
+        518
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        412,
+        422,
+        508,
+        518
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Damage",
+      "region": [
+        124,
+        218,
+        702,
+        622
+      ],
+      "box": [
+        548,
+        422,
+        644,
+        518
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Enabler",
+      "region": [
+        718,
+        218,
+        1296,
+        622
+      ],
+      "box": [
+        734,
+        232,
+        830,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Enabler",
+      "region": [
+        718,
+        218,
+        1296,
+        622
+      ],
+      "box": [
+        870,
+        232,
+        966,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Enabler",
+      "region": [
+        718,
+        218,
+        1296,
+        622
+      ],
+      "box": [
+        1006,
+        232,
+        1102,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Enabler",
+      "region": [
+        718,
+        218,
+        1296,
+        622
+      ],
+      "box": [
+        1142,
+        232,
+        1238,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1328,
+        232,
+        1424,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1464,
+        232,
+        1560,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1600,
+        232,
+        1696,
+        328
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1736,
+        232,
+        1832,
+        328
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1328,
+        422,
+        1424,
+        518
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:0:Buffer",
+      "region": [
+        1312,
+        218,
+        1890,
+        622
+      ],
+      "box": [
+        1464,
+        422,
+        1560,
+        518
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:1:Damage",
+      "region": [
+        124,
+        638,
+        702,
+        852
+      ],
+      "box": [
+        140,
+        652,
+        236,
+        748
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:1:Damage",
+      "region": [
+        124,
+        638,
+        702,
+        852
+      ],
+      "box": [
+        276,
+        652,
+        372,
+        748
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:1:Damage",
+      "region": [
+        124,
+        638,
+        702,
+        852
+      ],
+      "box": [
+        412,
+        652,
+        508,
+        748
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:1:Enabler",
+      "region": [
+        718,
+        638,
+        1296,
+        852
+      ],
+      "box": [
+        734,
+        652,
+        830,
+        748
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:1:Enabler",
+      "region": [
+        718,
+        638,
+        1296,
+        852
+      ],
+      "box": [
+        870,
+        652,
+        966,
+        748
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:1:Buffer",
+      "region": [
+        1312,
+        638,
+        1890,
+        852
+      ],
+      "box": [
+        1328,
+        652,
+        1424,
+        748
+      ],
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
+    },
+    {
+      "section": "tier:1:Buffer",
+      "region": [
+        1312,
+        638,
+        1890,
+        852
+      ],
+      "box": [
+        1464,
+        652,
+        1560,
+        748
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:2:Damage",
+      "region": [
+        124,
+        868,
+        702,
+        1082
+      ],
+      "box": [
+        140,
+        882,
+        236,
+        978
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:2:Damage",
+      "region": [
+        124,
+        868,
+        702,
+        1082
+      ],
+      "box": [
+        276,
+        882,
+        372,
+        978
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:2:Enabler",
+      "region": [
+        718,
+        868,
+        1296,
+        1082
+      ],
+      "box": [
+        734,
+        882,
+        830,
+        978
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:2:Enabler",
+      "region": [
+        718,
+        868,
+        1296,
+        1082
+      ],
+      "box": [
+        870,
+        882,
+        966,
+        978
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:2:Enabler",
+      "region": [
+        718,
+        868,
+        1296,
+        1082
+      ],
+      "box": [
+        1006,
+        882,
+        1102,
+        978
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:2:Enabler",
+      "region": [
+        718,
+        868,
+        1296,
+        1082
+      ],
+      "box": [
+        1142,
+        882,
+        1238,
+        978
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:2:Buffer",
+      "region": [
+        1312,
+        868,
+        1890,
+        1082
+      ],
+      "box": [
+        1328,
+        882,
+        1424,
+        978
+      ],
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
+    },
+    {
+      "section": "tier:3:Enabler",
+      "region": [
+        718,
+        1098,
+        1296,
+        1502
+      ],
+      "box": [
+        734,
+        1112,
+        830,
+        1208
+      ],
+      "available": true,
+      "rarity": 6,
+      "rarity_color": "#F18A43"
+    },
+    {
+      "section": "tier:3:Enabler",
+      "region": [
+        718,
+        1098,
+        1296,
+        1502
+      ],
+      "box": [
+        870,
+        1112,
+        966,
+        1208
+      ],
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
+    },
+    {
+      "section": "tier:3:Enabler",
+      "region": [
+        718,
+        1098,
+        1296,
+        1502
+      ],
+      "box": [
+        1006,
+        1112,
+        1102,
+        1208
+      ],
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
+    },
+    {
+      "section": "tier:3:Enabler",
+      "region": [
+        718,
+        1098,
+        1296,
+        1502
+      ],
+      "box": [
+        1142,
+        1112,
+        1238,
+        1208
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:3:Enabler",
+      "region": [
+        718,
+        1098,
+        1296,
+        1502
+      ],
+      "box": [
+        734,
+        1302,
+        830,
+        1398
+      ],
+      "available": true,
+      "rarity": 5,
+      "rarity_color": "#E7B947"
+    },
+    {
+      "section": "tier:4:Enabler",
+      "region": [
+        718,
+        1518,
+        1296,
+        1732
+      ],
+      "box": [
+        734,
+        1532,
+        830,
+        1628
+      ],
+      "available": true,
+      "rarity": 4,
+      "rarity_color": "#A17CDF"
+    }
+  ],
+  "regions": [
+    {
+      "name": "header",
+      "box": [
+        28,
+        12,
+        1892,
+        150
+      ]
+    },
+    {
+      "name": "role_headers",
+      "box": [
+        124,
+        162,
+        1892,
+        206
+      ]
+    },
+    {
+      "name": "tier:0",
+      "box": [
+        28,
+        218,
+        1892,
+        622
+      ]
+    },
+    {
+      "name": "tier:0:Damage",
+      "box": [
+        124,
+        218,
+        702,
+        622
+      ]
+    },
+    {
+      "name": "tier:0:Enabler",
+      "box": [
+        718,
+        218,
+        1296,
+        622
+      ]
+    },
+    {
+      "name": "tier:0:Buffer",
+      "box": [
+        1312,
+        218,
+        1890,
+        622
+      ]
+    },
+    {
+      "name": "tier:1",
+      "box": [
+        28,
+        638,
+        1892,
+        852
+      ]
+    },
+    {
+      "name": "tier:1:Damage",
+      "box": [
+        124,
+        638,
+        702,
+        852
+      ]
+    },
+    {
+      "name": "tier:1:Enabler",
+      "box": [
+        718,
+        638,
+        1296,
+        852
+      ]
+    },
+    {
+      "name": "tier:1:Buffer",
+      "box": [
+        1312,
+        638,
+        1890,
+        852
+      ]
+    },
+    {
+      "name": "tier:2",
+      "box": [
+        28,
+        868,
+        1892,
+        1082
+      ]
+    },
+    {
+      "name": "tier:2:Damage",
+      "box": [
+        124,
+        868,
+        702,
+        1082
+      ]
+    },
+    {
+      "name": "tier:2:Enabler",
+      "box": [
+        718,
+        868,
+        1296,
+        1082
+      ]
+    },
+    {
+      "name": "tier:2:Buffer",
+      "box": [
+        1312,
+        868,
+        1890,
+        1082
+      ]
+    },
+    {
+      "name": "tier:3",
+      "box": [
+        28,
+        1098,
+        1892,
+        1502
+      ]
+    },
+    {
+      "name": "tier:3:Damage",
+      "box": [
+        124,
+        1098,
+        702,
+        1502
+      ]
+    },
+    {
+      "name": "tier:3:Enabler",
+      "box": [
+        718,
+        1098,
+        1296,
+        1502
+      ]
+    },
+    {
+      "name": "tier:3:Buffer",
+      "box": [
+        1312,
+        1098,
+        1890,
+        1502
+      ]
+    },
+    {
+      "name": "tier:4",
+      "box": [
+        28,
+        1518,
+        1892,
+        1732
+      ]
+    },
+    {
+      "name": "tier:4:Damage",
+      "box": [
+        124,
+        1518,
+        702,
+        1732
+      ]
+    },
+    {
+      "name": "tier:4:Enabler",
+      "box": [
+        718,
+        1518,
+        1296,
+        1732
+      ]
+    },
+    {
+      "name": "tier:4:Buffer",
+      "box": [
+        1312,
+        1518,
+        1890,
+        1732
+      ]
+    },
+    {
+      "name": "tier:5",
+      "box": [
+        28,
+        1748,
+        1892,
+        1824
+      ]
+    },
+    {
+      "name": "tier:5:Damage",
+      "box": [
+        124,
+        1748,
+        702,
+        1824
+      ]
+    },
+    {
+      "name": "tier:5:Enabler",
+      "box": [
+        718,
+        1748,
+        1296,
+        1824
+      ]
+    },
+    {
+      "name": "tier:5:Buffer",
+      "box": [
+        1312,
+        1748,
+        1890,
+        1824
+      ]
+    },
+    {
+      "name": "footer",
+      "box": [
+        28,
+        1852,
+        1892,
+        1916
+      ]
+    }
+  ],
+  "source_url": "https://www.prydwen.gg/arknights-endfield/tier-list",
+  "source_fetched_at": "2026-11-28T19:40:00.025992+00:00",
+  "source_updated_on": "2026-11-25",
+  "source_sha256": "c742bc3c1b4930ca5e74cf10a5e845860f91f180dd606b8e7137ea4548d40d6f",
+  "enka_revision": "26b4ddcd045a1264d0a8ef3ef5a3a3e33cbe16ce",
+  "missing_assets": [],
+  "placeholder_assets": [],
+  "fallback_assets": []
+}
