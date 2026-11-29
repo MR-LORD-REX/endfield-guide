@@ -7,7 +7,7 @@ from pathlib import Path
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
-from PIL import Image
+from PIL import Image, ImageColor
 from prydwen.core.models import SourceInfo
 from prydwen.games.endfield.models.common import CharacterRef
 from prydwen.games.endfield.models.teams import TeamComposition, TeamSlot, TeamTier, TeamTierList
@@ -74,10 +74,38 @@ def test_tier_cards_preserve_every_source_entry_and_show_render_and_source_dates
     assert renderer.audit["placeholder_assets"]
     if dataset == "tier_data":
         assert len(renderer.audit["records"]["placements"]) == 2
-        assert all(value in text for value in ("INT Form", "WILL Form", "WATCHLIST", "NEW", "DOWN", "T3"))
+        assert all(value in text for value in ("INT Form", "WILL Form", "Expert", "T3"))
+        assert not any(value in text for value in ("WATCHLIST", "NEW", "DOWN"))
+        badges = renderer.audit["records"]["status_badges"]
+        assert [badge["kind"] for badge in badges] == ["new", "watchlist", "down"] * 2
+        for badge in badges:
+            crop = image.crop(badge["box"])
+            colors = crop.getdata()
+            assert any(min(color) > 235 for color in colors)
+            background = "#3B82F6" if badge["kind"] == "watchlist" else "#E64B51"
+            assert ImageColor.getrgb(background) in colors
     else:
         assert renderer.audit["drawn_counts"] == {"teams": 1, "slots": 3, "members": 7}
         assert len(renderer.audit["records"]["slots"][-1]["candidates"]) == 5
+        dividers = renderer.audit["records"]["slot_dividers"]
+        assert [divider["after"] for divider in dividers] == ["core", 1, 2, 3]
+        color = ImageColor.getrgb("#60726C" if theme == "light" else "#9BAEA6")
+        for divider in dividers:
+            left, top, _, bottom = divider["box"]
+            assert image.getpixel((left, (top + bottom) // 2)) == color
+
+
+@pytest.mark.parametrize("theme", ["light", "dark"])
+def test_watchlist_direction_tags_use_eye_and_arrow_badges(tier_data, theme):
+    source = tier_data.tiers[0].roles[0].placements[0]
+    placement = source.model_copy(update={"tags": ["Watchlist DOWN"], "form": None, "is_new": False, "movement": None})
+    role = tier_data.tiers[0].roles[0].model_copy(update={"placements": [placement]})
+    tier = tier_data.tiers[0].model_copy(update={"roles": [role]})
+    renderer = TierListCardRenderer(AssetStore(ROOT, {}), {})
+    image = renderer.render(tier_data.model_copy(update={"tiers": [tier]}), theme=theme, rendered_at=RENDERED_AT)
+    verify_audit("tierlist", theme, renderer.audit, card_size=image.size)
+    assert [badge["kind"] for badge in renderer.audit["records"]["status_badges"]] == ["watchlist", "down"]
+    assert all("Watchlist DOWN" not in item["value"] for item in renderer.audit["text"])
 
 
 def test_additional_tier_placements_add_rows_without_enlarging_existing_portraits(tier_data):

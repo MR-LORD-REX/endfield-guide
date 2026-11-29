@@ -48,6 +48,20 @@ def verify_audit(
                     )
 
     regions = {record["name"]: record["box"] for record in audit.get("regions", [])}
+    for record in audit.get("records", {}).get("status_badges", []):
+        if not contained(record["box"], record["portrait_box"]) or not contained(record["box"], record["region"]):
+            raise ValueError(f"{identifier} {theme}: status badge escaped its portrait")
+        if not any(image["box"] == record["portrait_box"] for image in audit.get("images", [])):
+            raise ValueError(f"{identifier} {theme}: status badge has no matching portrait")
+    for record in audit.get("records", {}).get("slot_dividers", []):
+        if not contained(record["box"], record["region"]):
+            raise ValueError(f"{identifier} {theme}: slot divider escaped its team panel")
+        for image in audit.get("images", []):
+            if image["section"] == record["section"] and overlap(record["box"], image["box"]):
+                raise ValueError(f"{identifier} {theme}: slot divider overlaps a portrait")
+        for text in audit.get("text", []):
+            if text["section"] == record["section"] and any(overlap(record["box"], ink) for ink in text.get("ink", [])):
+                raise ValueError(f"{identifier} {theme}: slot divider overlaps text")
     for record in audit.get("images", []):
         region = regions.get(record["section"])
         if region is None or region != record["region"] or not contained(record["box"], region):

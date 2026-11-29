@@ -1,6 +1,6 @@
 {
   "model_version": "1.0.0",
-  "updated_at": "2026-11-28T19:41:05.364681Z",
+  "updated_at": "2026-11-29T05:14:47.474373Z",
   "source_url": "https://www.prydwen.gg/arknights-endfield/tier-list",
   "source_fetched_at": "2026-11-28T19:41:02.167886Z",
   "source_updated_on": "2026-11-25",
@@ -19,7 +19,7 @@
       "path": "outputs/tierlist/tierlist_light.png",
       "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/tierlist/tierlist_light.png",
       "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/tierlist/tierlist_light.png",
-      "rendered_at": "2026-11-28T19:40:03.102894Z",
+      "rendered_at": "2026-11-29T05:14:34.481046Z",
       "source_sha256": "c742bc3c1b4930ca5e74cf10a5e845860f91f180dd606b8e7137ea4548d40d6f",
       "width": 1920,
       "height": 1916
@@ -28,7 +28,7 @@
       "path": "outputs/tierlist/tierlist_dark.png",
       "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/tierlist/tierlist_dark.png",
       "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/tierlist/tierlist_dark.png",
-      "rendered_at": "2026-11-28T19:41:05.364681Z",
+      "rendered_at": "2026-11-29T05:14:47.474373Z",
       "source_sha256": "c742bc3c1b4930ca5e74cf10a5e845860f91f180dd606b8e7137ea4548d40d6f",
       "width": 1920,
       "height": 1916

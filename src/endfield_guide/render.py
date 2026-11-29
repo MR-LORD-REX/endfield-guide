@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -15,7 +16,7 @@ from prydwen.games.endfield.models.teams import TeamComposition, TeamTierList
 from prydwen.games.endfield.models.tiers import TierList, TierPlacement
 
 from .data import AssetStore, character_profile, enka_character
-from .surface import ACCENT, GOLD, MUTED, Box, Surface, Theme
+from .surface import ACCENT, GOLD, MUTED, Box, Surface, Theme, font
 
 
 @dataclass
@@ -1131,14 +1132,53 @@ class TierListCardRenderer:
 
     def placement(self, canvas: Surface, entry: TierPlacement, tier: str, role: str, left: int, top: int, width: int) -> None:
         icon_size = min(96, width - 12)
-        canvas.portrait(self.assets.entity(entry.character), (left, top, left + icon_size, top + icon_size), rarity=entry.character.rarity or 0)
+        portrait_box = (left, top, left + icon_size, top + icon_size)
+        canvas.portrait(self.assets.entity(entry.character), portrait_box, rarity=entry.character.rarity or 0)
         canvas.text((left, top + 102, left + width - 8, top + 148), entry.character.name, 21, minimum=13, max_lines=2)
-        tags = list(dict.fromkeys([*entry.tags, *([entry.form] if entry.form else [])]))
-        if entry.watchlist and not any("watchlist" in tag.casefold() for tag in tags):
-            tags.append("WATCHLIST")
-        badges = [*(["NEW"] if entry.is_new else []), *([entry.movement.upper()] if entry.movement else [])]
-        canvas.text((left, top + 151, left + width - 8, top + 184), " / ".join([*badges, *tags]), 16, minimum=10, max_lines=2, fill=ACCENT)
+        badges = [*(["new"] if entry.is_new else []), *(["watchlist"] if entry.watchlist else [])]
+        if entry.movement in {"up", "down"}:
+            badges.append(entry.movement)
+        tags = []
+        for tag in dict.fromkeys([*entry.tags, *([entry.form] if entry.form else [])]):
+            words = re.findall(r"[a-z]+", tag.casefold())
+            if "watchlist" in words:
+                badges.append("watchlist")
+                badges.extend(direction for direction in ("up", "down") if direction in words)
+            elif words in (["new"], ["up"], ["down"]):
+                badges.append(words[0])
+            else:
+                tags.append(tag)
+        badges = list(dict.fromkeys(badges))
+        badge_left = left + icon_size - 2 - sum(38 if kind == "new" else 24 for kind in badges) - max(0, len(badges) - 1) * 2
+        for kind in badges:
+            badge_width = 38 if kind == "new" else 24
+            self.status_badge(canvas, kind, (badge_left, top + 2, badge_left + badge_width, top + 26), portrait_box, entry.character.identifier)
+            badge_left += badge_width + 2
+        canvas.text((left, top + 151, left + width - 8, top + 184), " / ".join(tags), 16, minimum=10, max_lines=2, fill=ACCENT)
         self.records.setdefault("placements", []).append({"tier": tier, "role": role, **entry.model_dump(mode="json")})
+
+    def status_badge(self, canvas: Surface, kind: str, box: Box, portrait_box: Box, character: str) -> None:
+        scale = 3
+        width, height = box[2] - box[0], box[3] - box[1]
+        badge = Image.new("RGBA", (width * scale, height * scale))
+        draw = ImageDraw.Draw(badge)
+        color = "#3B82F6" if kind == "watchlist" else "#E64B51" if kind in {"new", "down"} else "#218966"
+        draw.rounded_rectangle((0, 0, width * scale - 1, height * scale - 1), radius=3 * scale, fill=color)
+        if kind == "new":
+            draw.text((width * scale / 2, height * scale / 2 - scale), "NEW", font=font(self.assets.root, 17 * scale, "bold"), fill="white", anchor="mm")
+        elif kind == "watchlist":
+            points = [(4, 12), (7, 8), (12, 6), (17, 8), (20, 12), (17, 16), (12, 18), (7, 16), (4, 12)]
+            draw.line([(horizontal * scale, vertical * scale) for horizontal, vertical in points], fill="white", width=2 * scale, joint="curve")
+            draw.ellipse((10 * scale, 10 * scale, 14 * scale, 14 * scale), fill="white")
+        else:
+            tip, tail, shoulder = (18, 5, 12) if kind == "down" else (6, 19, 12)
+            draw.line((12 * scale, tail * scale, 12 * scale, tip * scale), fill="white", width=2 * scale)
+            draw.line((6 * scale, shoulder * scale, 12 * scale, tip * scale, 18 * scale, shoulder * scale), fill="white", width=2 * scale, joint="curve")
+        canvas.image.alpha_composite(badge.resize((width, height), Image.Resampling.LANCZOS), box[:2])
+        self.records.setdefault("status_badges", []).append({
+            "kind": kind, "character": character, "box": box, "portrait_box": portrait_box,
+            "section": canvas.active_region[0], "region": canvas.active_region[1],
+        })
 
     @staticmethod
     def team_height(team: TeamComposition) -> int:
@@ -1157,6 +1197,13 @@ class TierListCardRenderer:
         groups = [("CORE", team.core, None), *[(slot.role_label or f"SLOT {slot.position}", slot.candidates, slot) for slot in team.slots]]
         for number, (label, candidates, slot) in enumerate(groups):
             group_left = left + 18 + number * column_width
+            divider_x = group_left + column_width - 6
+            canvas.draw.line((divider_x, top + 70, divider_x, bottom - 14), fill=canvas.muted, width=2)
+            self.records.setdefault("slot_dividers", []).append({
+                "team": team.identifier, "after": slot.position if slot else "core",
+                "box": (divider_x, top + 70, divider_x + 2, bottom - 13),
+                "section": canvas.active_region[0], "region": canvas.active_region[1],
+            })
             canvas.text((group_left, top + 73, group_left + column_width - 8, top + 96), label.upper(), 18, minimum=10, fill=ACCENT)
             if slot is not None:
                 self.records.setdefault("slots", []).append({"team": team.identifier, **slot.model_dump(mode="json")})

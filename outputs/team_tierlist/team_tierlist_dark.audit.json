@@ -4,7 +4,7 @@
   "theme": "dark",
   "width": 1920,
   "height": 3078,
-  "rendered_at": "2026-11-28T19:41:10.902731+00:00",
+  "rendered_at": "2026-11-29T05:14:50.491639+00:00",
   "expected_counts": {
     "teams": 15,
     "slots": 45,
@@ -16,6 +16,1028 @@
     "members": 146
   },
   "records": {
+    "slot_dividers": [
+      {
+        "team": "arcane-hyper",
+        "after": "core",
+        "box": [
+          346,
+          240,
+          348,
+          489
+        ],
+        "section": "team:arcane-hyper",
+        "region": [
+          124,
+          170,
+          1000,
+          502
+        ]
+      },
+      {
+        "team": "arcane-hyper",
+        "after": 1,
+        "box": [
+          556,
+          240,
+          558,
+          489
+        ],
+        "section": "team:arcane-hyper",
+        "region": [
+          124,
+          170,
+          1000,
+          502
+        ]
+      },
+      {
+        "team": "arcane-hyper",
+        "after": 2,
+        "box": [
+          766,
+          240,
+          768,
+          489
+        ],
+        "section": "team:arcane-hyper",
+        "region": [
+          124,
+          170,
+          1000,
+          502
+        ]
+      },
+      {
+        "team": "arcane-hyper",
+        "after": 3,
+        "box": [
+          976,
+          240,
+          978,
+          489
+        ],
+        "section": "team:arcane-hyper",
+        "region": [
+          124,
+          170,
+          1000,
+          502
+        ]
+      },
+      {
+        "team": "argent-flow-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          240,
+          1240,
+          489
+        ],
+        "section": "team:argent-flow-hyper",
+        "region": [
+          1016,
+          170,
+          1892,
+          502
+        ]
+      },
+      {
+        "team": "argent-flow-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          240,
+          1450,
+          489
+        ],
+        "section": "team:argent-flow-hyper",
+        "region": [
+          1016,
+          170,
+          1892,
+          502
+        ]
+      },
+      {
+        "team": "argent-flow-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          240,
+          1660,
+          489
+        ],
+        "section": "team:argent-flow-hyper",
+        "region": [
+          1016,
+          170,
+          1892,
+          502
+        ]
+      },
+      {
+        "team": "argent-flow-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          240,
+          1870,
+          489
+        ],
+        "section": "team:argent-flow-hyper",
+        "region": [
+          1016,
+          170,
+          1892,
+          502
+        ]
+      },
+      {
+        "team": "last-rite-hyper",
+        "after": "core",
+        "box": [
+          346,
+          588,
+          348,
+          837
+        ],
+        "section": "team:last-rite-hyper",
+        "region": [
+          124,
+          518,
+          1000,
+          850
+        ]
+      },
+      {
+        "team": "last-rite-hyper",
+        "after": 1,
+        "box": [
+          556,
+          588,
+          558,
+          837
+        ],
+        "section": "team:last-rite-hyper",
+        "region": [
+          124,
+          518,
+          1000,
+          850
+        ]
+      },
+      {
+        "team": "last-rite-hyper",
+        "after": 2,
+        "box": [
+          766,
+          588,
+          768,
+          837
+        ],
+        "section": "team:last-rite-hyper",
+        "region": [
+          124,
+          518,
+          1000,
+          850
+        ]
+      },
+      {
+        "team": "last-rite-hyper",
+        "after": 3,
+        "box": [
+          976,
+          588,
+          978,
+          837
+        ],
+        "section": "team:last-rite-hyper",
+        "region": [
+          124,
+          518,
+          1000,
+          850
+        ]
+      },
+      {
+        "team": "mi-fu-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          588,
+          1240,
+          837
+        ],
+        "section": "team:mi-fu-hyper",
+        "region": [
+          1016,
+          518,
+          1892,
+          850
+        ]
+      },
+      {
+        "team": "mi-fu-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          588,
+          1450,
+          837
+        ],
+        "section": "team:mi-fu-hyper",
+        "region": [
+          1016,
+          518,
+          1892,
+          850
+        ]
+      },
+      {
+        "team": "mi-fu-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          588,
+          1660,
+          837
+        ],
+        "section": "team:mi-fu-hyper",
+        "region": [
+          1016,
+          518,
+          1892,
+          850
+        ]
+      },
+      {
+        "team": "mi-fu-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          588,
+          1870,
+          837
+        ],
+        "section": "team:mi-fu-hyper",
+        "region": [
+          1016,
+          518,
+          1892,
+          850
+        ]
+      },
+      {
+        "team": "rossi-core",
+        "after": "core",
+        "box": [
+          346,
+          936,
+          348,
+          1185
+        ],
+        "section": "team:rossi-core",
+        "region": [
+          124,
+          866,
+          1000,
+          1198
+        ]
+      },
+      {
+        "team": "rossi-core",
+        "after": 1,
+        "box": [
+          556,
+          936,
+          558,
+          1185
+        ],
+        "section": "team:rossi-core",
+        "region": [
+          124,
+          866,
+          1000,
+          1198
+        ]
+      },
+      {
+        "team": "rossi-core",
+        "after": 2,
+        "box": [
+          766,
+          936,
+          768,
+          1185
+        ],
+        "section": "team:rossi-core",
+        "region": [
+          124,
+          866,
+          1000,
+          1198
+        ]
+      },
+      {
+        "team": "rossi-core",
+        "after": 3,
+        "box": [
+          976,
+          936,
+          978,
+          1185
+        ],
+        "section": "team:rossi-core",
+        "region": [
+          124,
+          866,
+          1000,
+          1198
+        ]
+      },
+      {
+        "team": "si-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          936,
+          1240,
+          1185
+        ],
+        "section": "team:si-hyper",
+        "region": [
+          1016,
+          866,
+          1892,
+          1198
+        ]
+      },
+      {
+        "team": "si-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          936,
+          1450,
+          1185
+        ],
+        "section": "team:si-hyper",
+        "region": [
+          1016,
+          866,
+          1892,
+          1198
+        ]
+      },
+      {
+        "team": "si-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          936,
+          1660,
+          1185
+        ],
+        "section": "team:si-hyper",
+        "region": [
+          1016,
+          866,
+          1892,
+          1198
+        ]
+      },
+      {
+        "team": "si-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          936,
+          1870,
+          1185
+        ],
+        "section": "team:si-hyper",
+        "region": [
+          1016,
+          866,
+          1892,
+          1198
+        ]
+      },
+      {
+        "team": "typhoeus-hyper",
+        "after": "core",
+        "box": [
+          346,
+          1284,
+          348,
+          1533
+        ],
+        "section": "team:typhoeus-hyper",
+        "region": [
+          124,
+          1214,
+          1000,
+          1546
+        ]
+      },
+      {
+        "team": "typhoeus-hyper",
+        "after": 1,
+        "box": [
+          556,
+          1284,
+          558,
+          1533
+        ],
+        "section": "team:typhoeus-hyper",
+        "region": [
+          124,
+          1214,
+          1000,
+          1546
+        ]
+      },
+      {
+        "team": "typhoeus-hyper",
+        "after": 2,
+        "box": [
+          766,
+          1284,
+          768,
+          1533
+        ],
+        "section": "team:typhoeus-hyper",
+        "region": [
+          124,
+          1214,
+          1000,
+          1546
+        ]
+      },
+      {
+        "team": "typhoeus-hyper",
+        "after": 3,
+        "box": [
+          976,
+          1284,
+          978,
+          1533
+        ],
+        "section": "team:typhoeus-hyper",
+        "region": [
+          124,
+          1214,
+          1000,
+          1546
+        ]
+      },
+      {
+        "team": "zhuang-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          1284,
+          1240,
+          1533
+        ],
+        "section": "team:zhuang-hyper",
+        "region": [
+          1016,
+          1214,
+          1892,
+          1546
+        ]
+      },
+      {
+        "team": "zhuang-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          1284,
+          1450,
+          1533
+        ],
+        "section": "team:zhuang-hyper",
+        "region": [
+          1016,
+          1214,
+          1892,
+          1546
+        ]
+      },
+      {
+        "team": "zhuang-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          1284,
+          1660,
+          1533
+        ],
+        "section": "team:zhuang-hyper",
+        "region": [
+          1016,
+          1214,
+          1892,
+          1546
+        ]
+      },
+      {
+        "team": "zhuang-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          1284,
+          1870,
+          1533
+        ],
+        "section": "team:zhuang-hyper",
+        "region": [
+          1016,
+          1214,
+          1892,
+          1546
+        ]
+      },
+      {
+        "team": "avy-electric",
+        "after": "core",
+        "box": [
+          346,
+          1648,
+          348,
+          1897
+        ],
+        "section": "team:avy-electric",
+        "region": [
+          124,
+          1578,
+          1000,
+          1910
+        ]
+      },
+      {
+        "team": "avy-electric",
+        "after": 1,
+        "box": [
+          556,
+          1648,
+          558,
+          1897
+        ],
+        "section": "team:avy-electric",
+        "region": [
+          124,
+          1578,
+          1000,
+          1910
+        ]
+      },
+      {
+        "team": "avy-electric",
+        "after": 2,
+        "box": [
+          766,
+          1648,
+          768,
+          1897
+        ],
+        "section": "team:avy-electric",
+        "region": [
+          124,
+          1578,
+          1000,
+          1910
+        ]
+      },
+      {
+        "team": "avy-electric",
+        "after": 3,
+        "box": [
+          976,
+          1648,
+          978,
+          1897
+        ],
+        "section": "team:avy-electric",
+        "region": [
+          124,
+          1578,
+          1000,
+          1910
+        ]
+      },
+      {
+        "team": "laevatain-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          1648,
+          1240,
+          1897
+        ],
+        "section": "team:laevatain-hyper",
+        "region": [
+          1016,
+          1578,
+          1892,
+          1910
+        ]
+      },
+      {
+        "team": "laevatain-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          1648,
+          1450,
+          1897
+        ],
+        "section": "team:laevatain-hyper",
+        "region": [
+          1016,
+          1578,
+          1892,
+          1910
+        ]
+      },
+      {
+        "team": "laevatain-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          1648,
+          1660,
+          1897
+        ],
+        "section": "team:laevatain-hyper",
+        "region": [
+          1016,
+          1578,
+          1892,
+          1910
+        ]
+      },
+      {
+        "team": "laevatain-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          1648,
+          1870,
+          1897
+        ],
+        "section": "team:laevatain-hyper",
+        "region": [
+          1016,
+          1578,
+          1892,
+          1910
+        ]
+      },
+      {
+        "team": "physical-sustainless",
+        "after": "core",
+        "box": [
+          346,
+          1996,
+          348,
+          2245
+        ],
+        "section": "team:physical-sustainless",
+        "region": [
+          124,
+          1926,
+          1000,
+          2258
+        ]
+      },
+      {
+        "team": "physical-sustainless",
+        "after": 1,
+        "box": [
+          556,
+          1996,
+          558,
+          2245
+        ],
+        "section": "team:physical-sustainless",
+        "region": [
+          124,
+          1926,
+          1000,
+          2258
+        ]
+      },
+      {
+        "team": "physical-sustainless",
+        "after": 2,
+        "box": [
+          766,
+          1996,
+          768,
+          2245
+        ],
+        "section": "team:physical-sustainless",
+        "region": [
+          124,
+          1926,
+          1000,
+          2258
+        ]
+      },
+      {
+        "team": "physical-sustainless",
+        "after": 3,
+        "box": [
+          976,
+          1996,
+          978,
+          2245
+        ],
+        "section": "team:physical-sustainless",
+        "region": [
+          124,
+          1926,
+          1000,
+          2258
+        ]
+      },
+      {
+        "team": "yvonne-hyper",
+        "after": "core",
+        "box": [
+          1238,
+          1996,
+          1240,
+          2245
+        ],
+        "section": "team:yvonne-hyper",
+        "region": [
+          1016,
+          1926,
+          1892,
+          2258
+        ]
+      },
+      {
+        "team": "yvonne-hyper",
+        "after": 1,
+        "box": [
+          1448,
+          1996,
+          1450,
+          2245
+        ],
+        "section": "team:yvonne-hyper",
+        "region": [
+          1016,
+          1926,
+          1892,
+          2258
+        ]
+      },
+      {
+        "team": "yvonne-hyper",
+        "after": 2,
+        "box": [
+          1658,
+          1996,
+          1660,
+          2245
+        ],
+        "section": "team:yvonne-hyper",
+        "region": [
+          1016,
+          1926,
+          1892,
+          2258
+        ]
+      },
+      {
+        "team": "yvonne-hyper",
+        "after": 3,
+        "box": [
+          1868,
+          1996,
+          1870,
+          2245
+        ],
+        "section": "team:yvonne-hyper",
+        "region": [
+          1016,
+          1926,
+          1892,
+          2258
+        ]
+      },
+      {
+        "team": "cryo-phys-hybrid",
+        "after": "core",
+        "box": [
+          346,
+          2360,
+          348,
+          2609
+        ],
+        "section": "team:cryo-phys-hybrid",
+        "region": [
+          124,
+          2290,
+          1000,
+          2622
+        ]
+      },
+      {
+        "team": "cryo-phys-hybrid",
+        "after": 1,
+        "box": [
+          556,
+          2360,
+          558,
+          2609
+        ],
+        "section": "team:cryo-phys-hybrid",
+        "region": [
+          124,
+          2290,
+          1000,
+          2622
+        ]
+      },
+      {
+        "team": "cryo-phys-hybrid",
+        "after": 2,
+        "box": [
+          766,
+          2360,
+          768,
+          2609
+        ],
+        "section": "team:cryo-phys-hybrid",
+        "region": [
+          124,
+          2290,
+          1000,
+          2622
+        ]
+      },
+      {
+        "team": "cryo-phys-hybrid",
+        "after": 3,
+        "box": [
+          976,
+          2360,
+          978,
+          2609
+        ],
+        "section": "team:cryo-phys-hybrid",
+        "region": [
+          124,
+          2290,
+          1000,
+          2622
+        ]
+      },
+      {
+        "team": "da-pan-physical",
+        "after": "core",
+        "box": [
+          1238,
+          2360,
+          1240,
+          2609
+        ],
+        "section": "team:da-pan-physical",
+        "region": [
+          1016,
+          2290,
+          1892,
+          2622
+        ]
+      },
+      {
+        "team": "da-pan-physical",
+        "after": 1,
+        "box": [
+          1448,
+          2360,
+          1450,
+          2609
+        ],
+        "section": "team:da-pan-physical",
+        "region": [
+          1016,
+          2290,
+          1892,
+          2622
+        ]
+      },
+      {
+        "team": "da-pan-physical",
+        "after": 2,
+        "box": [
+          1658,
+          2360,
+          1660,
+          2609
+        ],
+        "section": "team:da-pan-physical",
+        "region": [
+          1016,
+          2290,
+          1892,
+          2622
+        ]
+      },
+      {
+        "team": "da-pan-physical",
+        "after": 3,
+        "box": [
+          1868,
+          2360,
+          1870,
+          2609
+        ],
+        "section": "team:da-pan-physical",
+        "region": [
+          1016,
+          2290,
+          1892,
+          2622
+        ]
+      },
+      {
+        "team": "endmin-physical",
+        "after": "core",
+        "box": [
+          346,
+          2708,
+          348,
+          2957
+        ],
+        "section": "team:endmin-physical",
+        "region": [
+          124,
+          2638,
+          1000,
+          2970
+        ]
+      },
+      {
+        "team": "endmin-physical",
+        "after": 1,
+        "box": [
+          556,
+          2708,
+          558,
+          2957
+        ],
+        "section": "team:endmin-physical",
+        "region": [
+          124,
+          2638,
+          1000,
+          2970
+        ]
+      },
+      {
+        "team": "endmin-physical",
+        "after": 2,
+        "box": [
+          766,
+          2708,
+          768,
+          2957
+        ],
+        "section": "team:endmin-physical",
+        "region": [
+          124,
+          2638,
+          1000,
+          2970
+        ]
+      },
+      {
+        "team": "endmin-physical",
+        "after": 3,
+        "box": [
+          976,
+          2708,
+          978,
+          2957
+        ],
+        "section": "team:endmin-physical",
+        "region": [
+          124,
+          2638,
+          1000,
+          2970
+        ]
+      }
+    ],
     "members": [
       {
         "team": "arcane-hyper",
@@ -4218,7 +5240,7 @@
       "section": "header"
     },
     {
-      "value": "RENDERED 2026-11-29 01:11 +0530",
+      "value": "RENDERED 2026-11-29 10:44 +0530",
       "size": 23,
       "weight": "semibold",
       "box": [
@@ -4229,7 +5251,7 @@
       ],
       "ink": [
         [
-          1548.0,
+          1538.0,
           28,
           1892.0,
           44

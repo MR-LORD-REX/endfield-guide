@@ -1,6 +1,6 @@
 {
   "model_version": "1.0.0",
-  "updated_at": "2026-11-28T19:41:10.902731Z",
+  "updated_at": "2026-11-29T05:14:50.491639Z",
   "source_url": "https://www.prydwen.gg/arknights-endfield/team-tier-list",
   "source_fetched_at": "2026-11-28T19:41:07.596886Z",
   "source_updated_on": "2026-11-25",
@@ -16,7 +16,7 @@
       "path": "outputs/team_tierlist/team_tierlist_light.png",
       "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/team_tierlist/team_tierlist_light.png",
       "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/team_tierlist/team_tierlist_light.png",
-      "rendered_at": "2026-11-28T19:40:10.723853Z",
+      "rendered_at": "2026-11-29T05:14:42.108341Z",
       "source_sha256": "00149a73fb5b506dab7956c0f45671b0869ca5ac17d59e9b1e4f97a09188fde0",
       "width": 1920,
       "height": 3078
@@ -25,7 +25,7 @@
       "path": "outputs/team_tierlist/team_tierlist_dark.png",
       "raw_git_url": "https://raw.githubusercontent.com/MR-LORD-REX/endfield-guide/main/outputs/team_tierlist/team_tierlist_dark.png",
       "blob_url": "https://github.com/MR-LORD-REX/endfield-guide/blob/main/outputs/team_tierlist/team_tierlist_dark.png",
-      "rendered_at": "2026-11-28T19:41:10.902731Z",
+      "rendered_at": "2026-11-29T05:14:50.491639Z",
       "source_sha256": "00149a73fb5b506dab7956c0f45671b0869ca5ac17d59e9b1e4f97a09188fde0",
       "width": 1920,
       "height": 3078
