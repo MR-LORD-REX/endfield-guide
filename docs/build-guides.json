@@ -1,0 +1,6660 @@
+{
+  "akekuri": {
+    "identifier": "akekuri",
+    "element": "Heat",
+    "operator_class": "Vanguard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/akekuri",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Thermite Cutter",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Edge of Lightness",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Fortmaker",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers Protection Suit",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Fiber Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Armor"
+          ]
+        ]
+      },
+      {
+        "name": "No Set",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Redeemer Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Combo Skill > Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "laevatain",
+        "name": "Laevatain"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "alesh": {
+    "identifier": "alesh",
+    "element": "Cryo",
+    "operator_class": "Vanguard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/alesh",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Thermite Cutter",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Fortmaker",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Finchaser 3.0",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers Protection Suit",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Fiber Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Armor"
+          ]
+        ]
+      },
+      {
+        "name": "No Set",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Redeemer Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Frontiers Extra O2 Tube"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Battle Skill = Combo Skill = Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "estella",
+        "name": "Estella"
+      },
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      }
+    ]
+  },
+  "antal": {
+    "identifier": "antal",
+    "element": "Electric",
+    "operator_class": "Supporter",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/antal",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Detonation Unit",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Stanza of Memorials",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "OBJ Arts Identifier",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Overalls",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill = Ultimate > Combo Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      }
+    ],
+    "synergies": []
+  },
+  "arcane": {
+    "identifier": "arcane",
+    "element": "Nature",
+    "operator_class": "Caster",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/arcane",
+    "updated_on": "2026-08-16",
+    "patch": "1.4",
+    "weapons": [
+      {
+        "name": "Type 42: Solemn Phalanx",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Junction Point",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Detonation Unit",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 0
+      },
+      {
+        "name": "Oblivion",
+        "rank": 2,
+        "archetype": "Specialist",
+        "potential": 0
+      },
+      {
+        "name": "Opus: Etch Figure",
+        "rank": 3,
+        "archetype": "Specialist",
+        "potential": 0
+      },
+      {
+        "name": "Stanza of Memorials",
+        "rank": 4,
+        "archetype": "Specialist",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Hot Work",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Hot Work Exo-Rig",
+            "slot": "Armor"
+          },
+          {
+            "name": "Hot Work Hands PPE",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Insulation Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Seal"
+          ]
+        ]
+      },
+      {
+        "name": "Eternal Xiranite",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Wraps",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Bracing Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Bracing Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Eternal Xiranite Auxiliary Arm"
+          ],
+          [
+            "Eternal Xiranite Armor",
+            "Hot Work Gloves"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Ultimate > Combo Skill > Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          },
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          }
+        ]
+      },
+      {
+        "name": "Team #5",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "xaihi",
+        "name": "Xaihi"
+      },
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "tangtang",
+        "name": "Tangtang"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      }
+    ]
+  },
+  "arclight": {
+    "identifier": "arclight",
+    "element": "Electric",
+    "operator_class": "Vanguard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/arclight",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Thermite Cutter",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Edge of Lightness",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Twelve Questions",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Eminent Repute",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Sundering Steel",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Contingent Measure",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers Protection Suit",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Fiber Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Armor"
+          ]
+        ]
+      },
+      {
+        "name": "Bonekrusha",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Bonekrusha Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Blight RES Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Bonekrusha Mask",
+            "slot": "Kit"
+          },
+          {
+            "name": "Bonekrusha Mask",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill > Ultimate >= Combo Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "avywenna",
+        "name": "Avywenna"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "wulfgard",
+        "name": "Wulfgard"
+      },
+      {
+        "identifier": "zhuang-fangyi",
+        "name": "Zhuang Fangyi"
+      }
+    ]
+  },
+  "ardelia": {
+    "identifier": "ardelia",
+    "element": "Nature",
+    "operator_class": "Supporter",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/ardelia",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Dreams of the Starry Beach",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Stanza of Memorials",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Bonekrusha Poncho T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Tide Fall Light Armor"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill > Combo Skill > Ultimate = Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "argent-flow": {
+    "identifier": "argent-flow",
+    "element": "Electric",
+    "operator_class": "Guard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/argent-flow",
+    "updated_on": "2026-11-25",
+    "patch": "1.6",
+    "weapons": [
+      {
+        "name": "Lunar Calling",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Complexed Industry",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "White Night Nova",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "White Night Nova",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Complexed Industry",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Pulser Labs",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Pulser Labs Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Pulser Labs Light Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Pulser Labs Calibrator",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Pulser Labs Armor Slab"
+          ],
+          [
+            "Eternal Xiranite Light Armor",
+            "Pulser Labs Armor Slab"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate = Battle Skill >= Combo Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "argent-flow",
+            "name": "Argent Flow"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          },
+          {
+            "identifier": "argent-flow",
+            "name": "Argent Flow"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "argent-flow",
+            "name": "Argent Flow"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "mi-fu",
+        "name": "Mi Fu"
+      },
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "da-pan",
+        "name": "Da Pan"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "arclight",
+        "name": "Arclight"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      }
+    ]
+  },
+  "avywenna": {
+    "identifier": "avywenna",
+    "element": "Electric",
+    "operator_class": "Striker",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/avywenna",
+    "updated_on": "2026-08-16",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "JET",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Cohesive Traction",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Aggeloslayer",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Bonekrusha",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Bonekrusha Poncho T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Bonekrusha Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Bonekrusha Figurine",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Battle Skill > Ultimate >= Basic Attack > Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "arclight",
+        "name": "Arclight"
+      },
+      {
+        "identifier": "akekuri",
+        "name": "Akekuri"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      }
+    ]
+  },
+  "camille": {
+    "identifier": "camille",
+    "element": "Heat",
+    "operator_class": "Vanguard",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/camille",
+    "updated_on": "2026-08-16",
+    "patch": "1.3",
+    "weapons": [
+      {
+        "name": "Blessing of Lustrous Carmine",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Beacon of Duty",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers Protection Suit",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Fiber Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube",
+            "slot": "Kit"
+          },
+          {
+            "name": "Rift Trekker Silver Blade",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Eternal Xiranite",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "MI Security Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Heat Support",
+        "expression": "Combo Skill = Battle Skill >= Ultimate > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          },
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          },
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "laevatain",
+        "name": "Laevatain"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      }
+    ]
+  },
+  "catcher": {
+    "identifier": "catcher",
+    "element": "Physical",
+    "operator_class": "Defender",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/catcher",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "OBJ Heavy Burden",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Thunderberge",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Former Finery",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Seeker of Dark Lung",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Industry 0.1",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Tide Fall Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Combo Skill > Ultimate = Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "catcher",
+            "name": "Catcher"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "catcher",
+            "name": "Catcher"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "catcher",
+            "name": "Catcher"
+          }
+        ]
+      }
+    ],
+    "synergies": []
+  },
+  "chen-qianyu": {
+    "identifier": "chen-qianyu",
+    "element": "Physical",
+    "operator_class": "Guard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/chen-qianyu",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Sundering Steel",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Glorious Memory",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Grand Vision",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Eminent Repute",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Rapid Ascent",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Aspirant",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Qingbo",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Qingbo Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Qingbo Positioning Kit T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Qingbo Positioning Kit T1",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Qingbo Heavy Armor"
+          ]
+        ]
+      },
+      {
+        "name": "Swordmancer",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Redeemer Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer Dagger",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer Dagger",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Qingbo Heavy Armor"
+          ],
+          [
+            "Swordmancer Flint"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Basic Attack > Battle Skill >= Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "da-pan",
+        "name": "Da Pan"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      }
+    ]
+  },
+  "da-pan": {
+    "identifier": "da-pan",
+    "element": "Physical",
+    "operator_class": "Striker",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/da-pan",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Amaranthine Tassel",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Exemplar",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Phantom Pain",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Sundered Prince",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Ancient Canal",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Industry 0.1",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Grizzled Edge",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Grizzled Edge Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Grizzled Edge Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Grizzled Edge Push Knife",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Swordmancer",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Swordmancer Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Swordmancer TAC Gauntlets T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Swordmancer Micro Filter"
+          ],
+          [
+            "Type 50 Yinglung Heavy Armor"
+          ]
+        ]
+      },
+      {
+        "name": "Aethertech",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Aethertech Plating",
+            "slot": "Armor"
+          },
+          {
+            "name": "Swordmancer TAC Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Aethertech Stabilizer",
+            "slot": "Kit"
+          },
+          {
+            "name": "Aethertech Stabilizer",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Basic Attack > Combo Skill > Battle Skill = Ultimate"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "chen-qianyu",
+        "name": "Chen Qianyu"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "lifeng",
+        "name": "Lifeng"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "ember": {
+    "identifier": "ember",
+    "element": "Heat",
+    "operator_class": "Defender",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/ember",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Thunderberge",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Finishing Call",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Former Finery",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Seeker of Dark Lung",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Industry 0.1",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "LYNX",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "LYNX Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Aegis Injector",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Combo Skill > Ultimate = Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ember",
+            "name": "Ember"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ember",
+            "name": "Ember"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ember",
+            "name": "Ember"
+          }
+        ]
+      }
+    ],
+    "synergies": []
+  },
+  "endministrator": {
+    "identifier": "endministrator",
+    "element": "Physical",
+    "operator_class": "Guard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/endministrator",
+    "updated_on": "2026-07-15",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Grand Vision",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Eminent Repute",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Sundering Steel",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Rapid Ascent",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Contingent Measure",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Grizzled Edge",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Grizzled Edge Gauntlets T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Grizzled Edge Push Knife T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Grizzled Edge Push Knife T1",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Swordmancer",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Aethertech Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer Flint",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer Flint",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Swordmancer Heavy Armor T1"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill = Ultimate >= Combo Skill >= Basic Attack"
+      },
+      {
+        "archetype": "Main Field",
+        "expression": "Basic Attack > Battle Skill = Ultimate >= Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "chen-qianyu",
+        "name": "Chen Qianyu"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "lifeng",
+        "name": "Lifeng"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "estella",
+        "name": "Estella"
+      },
+      {
+        "identifier": "alesh",
+        "name": "Alesh"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "estella": {
+    "identifier": "estella",
+    "element": "Cryo",
+    "operator_class": "Guard",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/estella",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "JET",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Razohorn",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Valiant",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Mountain Bearer",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Aggeloslayer",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Type 50 Yinglung",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Type 50 Yinglung Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Swordmancer TAC Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Type 50 Yinglung Radar",
+            "slot": "Kit"
+          },
+          {
+            "name": "Type 50 Yinglung Radar",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Combo Skill > Ultimate > Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "alesh",
+        "name": "Alesh"
+      },
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      }
+    ]
+  },
+  "fluorite": {
+    "identifier": "fluorite",
+    "element": "Nature",
+    "operator_class": "Caster",
+    "weapon_type": "Handcannon",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/fluorite",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "OBJ Velocitous",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Howling Guard",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "No Set",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Tide Fall Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Frontiers",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Frontiers Armor T3",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Blight RES Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Basic Attack >= Combo Skill > Ultimate > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "fluorite",
+            "name": "Fluorite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "fluorite",
+            "name": "Fluorite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      }
+    ]
+  },
+  "gilberta": {
+    "identifier": "gilberta",
+    "element": "Nature",
+    "operator_class": "Supporter",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/gilberta",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Delivery Guaranteed",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Stanza of Memorials",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Opus: Etch Figure",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Detonation Unit",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Arts Identifier",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Bonekrusha Poncho T1"
+          ],
+          [
+            "Tide Fall Light Armor"
+          ],
+          [
+            "Hot Work Power Cartridge"
+          ]
+        ]
+      },
+      {
+        "name": "Swordmancer",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Combo Skill > Battle Skill = Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "laevatain",
+        "name": "Laevatain"
+      },
+      {
+        "identifier": "avywenna",
+        "name": "Avywenna"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "kay": {
+    "identifier": "kay",
+    "element": "Nature",
+    "operator_class": "Vanguard",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/kay",
+    "updated_on": "2026-11-25",
+    "patch": "1.7",
+    "weapons": [
+      {
+        "name": "Sweet Deal",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Sweet Deal",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Blessing of Lustrous Carmine",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Blessing of Lustrous Carmine",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Raid Comet",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Raid Comet",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Beacon of Duty",
+        "rank": 7,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers HVY Steel Plate",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers HVY Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Composite RHA",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Heavy Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Frontiers Armor T1"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Combo Skill > Ultimate = Battle Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "kay",
+            "name": "Kay"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "kay",
+            "name": "Kay"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          },
+          {
+            "identifier": "kay",
+            "name": "Kay"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "typhoeus",
+        "name": "Typhoeus"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      }
+    ]
+  },
+  "laevatain": {
+    "identifier": "laevatain",
+    "element": "Heat",
+    "operator_class": "Striker",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/laevatain",
+    "updated_on": "2026-06-26",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Forgeborn Scathe",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Umbral Torch",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Umbral Torch",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "White Night Nova",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Wave Tide",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Fortmaker",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Hot Work",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Redeemer Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Hot Work Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Pyrometer",
+            "slot": "Kit"
+          },
+          {
+            "name": "Hot Work Pyrometer",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Tide Fall Light Armor"
+          ]
+        ]
+      },
+      {
+        "name": "Hot Work",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Hot Work Exo-Rig",
+            "slot": "Armor"
+          },
+          {
+            "name": "Hot Work Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Pyrometer",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "No Set",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Redeemer Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Hot Work Gauntlets"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Ultimate = Battle Skill > Combo Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Single Target Team",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "wulfgard",
+        "name": "Wulfgard"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "akekuri",
+        "name": "Akekuri"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "camille",
+        "name": "Camille"
+      }
+    ]
+  },
+  "last-rite": {
+    "identifier": "last-rite",
+    "element": "Cryo",
+    "operator_class": "Striker",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/last-rite",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Khravengger",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Sundered Prince",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Seeker of Dark Lung",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Exemplar",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Industry 0.1",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Tide Surge",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Aethertech Plating",
+            "slot": "Armor"
+          },
+          {
+            "name": "Tide Surge Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hanging River 02 Tube",
+            "slot": "Kit"
+          },
+          {
+            "name": "Hanging River 02 Tube",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Aethertech Plating"
+          ],
+          [
+            "Type 50 Yinglung Light Armor"
+          ],
+          [
+            "Frontiers Armor T1"
+          ],
+          [
+            "Tide Fall Light Armor"
+          ],
+          [
+            "LYNX Gloves"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Combo Skill >= Ultimate >= Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "fluorite",
+            "name": "Fluorite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "tangtang",
+        "name": "Tangtang"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "xaihi",
+        "name": "Xaihi"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "fluorite",
+        "name": "Fluorite"
+      },
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      }
+    ]
+  },
+  "lifeng": {
+    "identifier": "lifeng",
+    "element": "Physical",
+    "operator_class": "Guard",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/lifeng",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Mountain Bearer",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Valiant",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Pathfinder's Beacon",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Chimeric Justice",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Swordmancer",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Swordmancer Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers Fiber Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer Flint",
+            "slot": "Kit"
+          },
+          {
+            "name": "Swordmancer Flint",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Eternal Xiranite",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer Flint",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill > Ultimate >= Basic Attack = Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "da-pan",
+        "name": "Da Pan"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      }
+    ]
+  },
+  "liino": {
+    "identifier": "liino",
+    "element": "Electric",
+    "operator_class": "Supporter",
+    "weapon_type": "Polearm",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/liino",
+    "updated_on": "2026-09-02",
+    "patch": "1.4",
+    "weapons": [
+      {
+        "name": "Bedazzling Night Debut",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Golden Age",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Hands",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Bracing Slab T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Eternal Xiranite Bracing Slab"
+          ],
+          [
+            "Eternal Xiranite Bracing Slab T1"
+          ]
+        ]
+      },
+      {
+        "name": "LYNX",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gauntlets T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "LYNX Cuirass",
+            "Eternal Xiranite Auxiliary Arm"
+          ]
+        ]
+      },
+      {
+        "name": "No Set",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Rift Trekker Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Rift Trekker Hands",
+            "slot": "Gloves"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Eternal Xiranite Light Armor",
+            "Aethertech Light Gloves"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Combo Skill = Battle Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "zhuang-fangyi",
+        "name": "Zhuang Fangyi"
+      },
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "identifier": "avywenna",
+        "name": "Avywenna"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      }
+    ]
+  },
+  "mi-fu": {
+    "identifier": "mi-fu",
+    "element": "Physical",
+    "operator_class": "Guard",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/mi-fu",
+    "updated_on": "2026-08-16",
+    "patch": "1.3",
+    "weapons": [
+      {
+        "name": "Amaranthine Tassel",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Amaranthine Tassel",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Exemplar",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Phantom Pain",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Exemplar",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Phantom Pain",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Grizzled Edge",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Swordmancer Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Grizzled Edge Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Grizzled Edge Push Knife",
+            "slot": "Kit"
+          },
+          {
+            "name": "Grizzled Edge Push Knife",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Grizzled Edge Armor",
+            "Swordmancer NAV Beacon"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Battle Skill >= Basic Attack > Ultimate > Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #5",
+        "members": [
+          {
+            "identifier": "mi-fu",
+            "name": "Mi Fu"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "chen-qianyu",
+        "name": "Chen Qianyu"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "lifeng",
+        "name": "Lifeng"
+      },
+      {
+        "identifier": "estella",
+        "name": "Estella"
+      }
+    ]
+  },
+  "perlica": {
+    "identifier": "perlica",
+    "element": "Electric",
+    "operator_class": "Caster",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/perlica",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Stanza of Memorials",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Detonation Unit",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Wild Wanderer",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Oblivion",
+        "rank": 1,
+        "archetype": "Specialist",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Pulser Labs",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Pulser Labs Disruptor Suit",
+            "slot": "Armor"
+          },
+          {
+            "name": "Aethertech Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Pulser Labs Calibrator",
+            "slot": "Kit"
+          },
+          {
+            "name": "Pulser Labs Calibrator",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Pulser Labs Gloves"
+          ],
+          [
+            "Qingbo Gloves"
+          ]
+        ]
+      },
+      {
+        "name": "Qingbo",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Qingbo Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Qingbo Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Qingbo Cask",
+            "slot": "Kit"
+          },
+          {
+            "name": "Qingbo Cask",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill >= Ultimate >= Basic Attack > Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "avywenna",
+            "name": "Avywenna"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "arclight",
+        "name": "Arclight"
+      },
+      {
+        "identifier": "wulfgard",
+        "name": "Wulfgard"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "zhuang-fangyi",
+        "name": "Zhuang Fangyi"
+      }
+    ]
+  },
+  "pogranichnik": {
+    "identifier": "pogranichnik",
+    "element": "Physical",
+    "operator_class": "Vanguard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/pogranichnik",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Thermite Cutter",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Never Rest",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Fortmaker",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Eminent Repute",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Frontiers",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Frontiers LITE Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Frontiers LITE Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Compressed Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "Frontiers Compressed Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Deep Rampart Gauntlets"
+          ],
+          [
+            "Rift Trekker Silver Blade"
+          ]
+        ]
+      },
+      {
+        "name": "Hot Work",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Deep Rampart Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Hot Work Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Power Cartridge",
+            "slot": "Kit"
+          },
+          {
+            "name": "Hot Work Power Cartridge",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Supporting",
+        "expression": "Basic Attack = Ultimate >= Combo Skill > Battle Skill"
+      },
+      {
+        "archetype": "Breaching",
+        "expression": "Basic Attack = Ultimate >= Combo Skill = Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          },
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "da-pan",
+            "name": "Da Pan"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "pogranichnik",
+            "name": "Pogranichnik"
+          },
+          {
+            "identifier": "lifeng",
+            "name": "Lifeng"
+          },
+          {
+            "identifier": "chen-qianyu",
+            "name": "Chen Qianyu"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "chen-qianyu",
+        "name": "Chen Qianyu"
+      },
+      {
+        "identifier": "lifeng",
+        "name": "Lifeng"
+      },
+      {
+        "identifier": "da-pan",
+        "name": "Da Pan"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "purrchena": {
+    "identifier": "purrchena",
+    "element": "Physical",
+    "operator_class": "Defender",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/purrchena",
+    "updated_on": "2026-10-15",
+    "patch": "1.5",
+    "weapons": [
+      {
+        "name": "Dessert Moment",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Swordmancer Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Heavy Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Heavy Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Eternal Xiranite Light Armor",
+            "Redeemer Seal"
+          ],
+          [
+            "Rift Trekker Heavy Armor"
+          ]
+        ]
+      },
+      {
+        "name": "LYNX",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "LYNX Cuirass T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "LYNX Aegis Injector",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Hot Work",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Rift Trekker Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Hot Work Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Power Bank",
+            "slot": "Kit"
+          },
+          {
+            "name": "Hot Work Power Bank",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Swordmancer Light Armor"
+          ]
+        ]
+      },
+      {
+        "name": "Qingbo",
+        "rank": 4,
+        "pieces": [
+          {
+            "name": "Qingbo Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Qingbo Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Qingbo Cask",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Qingbo Light Armor",
+            "Hot Work Gloves",
+            "Qingbo Cask"
+          ]
+        ]
+      },
+      {
+        "name": "Swordmancer",
+        "rank": 5,
+        "pieces": [
+          {
+            "name": "Swordmancer Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Swordmancer TAC Gauntlets T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Swordmancer NAV Beacon",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate > Combo Skill > Battle Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "purrchena",
+            "name": "Purrchena"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "purrchena",
+            "name": "Purrchena"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          },
+          {
+            "identifier": "purrchena",
+            "name": "Purrchena"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "typhoeus",
+        "name": "Typhoeus"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "fluorite",
+        "name": "Fluorite"
+      }
+    ]
+  },
+  "rossi": {
+    "identifier": "rossi",
+    "element": "Physical",
+    "operator_class": "Guard",
+    "weapon_type": "Sword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/rossi",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Lupine Scarlet",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Glorious Memory",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Glorious Memory",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Sundering Steel",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Umbral Torch",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Rapid Ascent",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "MI Security",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "MI Security Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "MI Security Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "MI Security Scope T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "MI Security Scope T1",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Gloves"
+          ],
+          [
+            "Redeemer Seal"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Ultimate > Combo Skill > Basic Attack >= Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "wulfgard",
+        "name": "Wulfgard"
+      },
+      {
+        "identifier": "endministrator",
+        "name": "Endministrator"
+      },
+      {
+        "identifier": "pogranichnik",
+        "name": "Pogranichnik"
+      },
+      {
+        "identifier": "da-pan",
+        "name": "Da Pan"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "akekuri",
+        "name": "Akekuri"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      }
+    ]
+  },
+  "si": {
+    "identifier": "si",
+    "element": "Cryo",
+    "operator_class": "Supporter",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/si",
+    "updated_on": "2026-11-05",
+    "patch": "1.6",
+    "weapons": [
+      {
+        "name": "Jade Vessel",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Long Heritage",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Khravengger",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Long Heritage",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Type 50 Yinglung",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Type 50 Yinglung Soft Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Type 50 Yinglung Hands PPE",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Type 50 Yinglung Beacon",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Type 50 Yinglung Heavy Armor T1"
+          ],
+          [
+            "LYNX Slab"
+          ],
+          [
+            "Redeemer Armor",
+            "Type 50 Yinglung Beacon"
+          ]
+        ]
+      },
+      {
+        "name": "Eternal Xiranite",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Overalls",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Channeling Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Rangefinder",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Armor",
+            "Eternal Xiranite Gloves",
+            "Eternal Xiranite Power Core"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Generalist",
+        "expression": "Combo Skill > Ultimate = Battle Skill > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "si",
+            "name": "Si"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "si",
+            "name": "Si"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "si",
+            "name": "Si"
+          },
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          },
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "si",
+            "name": "Si"
+          },
+          {
+            "identifier": "camille",
+            "name": "Camille"
+          },
+          {
+            "identifier": "rossi",
+            "name": "Rossi"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "laevatain",
+        "name": "Laevatain"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      },
+      {
+        "identifier": "camille",
+        "name": "Camille"
+      },
+      {
+        "identifier": "tangtang",
+        "name": "Tangtang"
+      }
+    ]
+  },
+  "snowshine": {
+    "identifier": "snowshine",
+    "element": "Cryo",
+    "operator_class": "Defender",
+    "weapon_type": "Greatsword",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/snowshine",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Finishing Call",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Former Finery",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Thunderberge",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Seeker of Dark Lung",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Industry 0.1",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Bonekrusha Poncho T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Auxiliary Arm",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "LYNX Cuirass"
+          ],
+          [
+            "Eternal Xiranite Power Core T1"
+          ],
+          [
+            "Eternal Xiranite Gloves"
+          ],
+          [
+            "Eternal Xiranite Power Core"
+          ]
+        ]
+      },
+      {
+        "name": "LYNX",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "LYNX Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Aegis Injector",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Combo Skill > Ultimate = Basic Attack > Battle Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          },
+          {
+            "identifier": "snowshine",
+            "name": "Snowshine"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "snowshine",
+            "name": "Snowshine"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "endministrator",
+            "name": "Endministrator"
+          },
+          {
+            "identifier": "snowshine",
+            "name": "Snowshine"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      }
+    ]
+  },
+  "tangtang": {
+    "identifier": "tangtang",
+    "element": "Cryo",
+    "operator_class": "Caster",
+    "weapon_type": "Handcannon",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/tangtang",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Brigand's Calling",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Brigand's Calling",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Home Longing",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Home Longing",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Velocitous",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Qingbo",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Qingbo Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Qingbo Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Qingbo Positioning Kit",
+            "slot": "Kit"
+          },
+          {
+            "name": "Qingbo Positioning Kit",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Bonekrusha",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Bonekrusha Heavy Armor T2",
+            "slot": "Armor"
+          },
+          {
+            "name": "Bonekrusha Wristband T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Bonekrusha Mask T2",
+            "slot": "Kit"
+          },
+          {
+            "name": "Bonekrusha Mask T2",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Type 50 Yinglung Heavy Armor T1"
+          ]
+        ]
+      },
+      {
+        "name": "MI Security",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Bonekrusha Heavy Armor T2",
+            "slot": "Armor"
+          },
+          {
+            "name": "MI Security Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "MI Security Scope",
+            "slot": "Kit"
+          },
+          {
+            "name": "MI Security Scope",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Type 50 Yinglung Heavy Armor T1"
+          ]
+        ]
+      },
+      {
+        "name": "Eternal Xiranite",
+        "rank": 4,
+        "pieces": [
+          {
+            "name": "Type 50 Yinglung Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          },
+          {
+            "name": "Eternal Xiranite Power Core",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Bonekrusha Heavy Armor T2"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Battle Skill > Ultimate >= Basic Attack = Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "xaihi",
+        "name": "Xaihi"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      }
+    ]
+  },
+  "typhoeus": {
+    "identifier": "typhoeus",
+    "element": "Nature",
+    "operator_class": "Striker",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/typhoeus",
+    "updated_on": "2026-09-24",
+    "patch": "1.5",
+    "weapons": [
+      {
+        "name": "Umbra of Frigid Eventide",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Umbra of Frigid Eventide",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Suffering's End",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Suffering's End",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Detonation Unit",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Deep Rampart",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Deep Rampart Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Deep Rampart Gauntlets",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Deep Rampart Comms",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "LYNX Cuirass T1",
+            "Deep Rampart Comms"
+          ],
+          [
+            "LYNX Gauntlets T1",
+            "Deep Rampart Comms"
+          ],
+          [
+            "Qingbo Bamboo Cutter"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Battle Skill > Basic Attack = Combo Skill > Ultimate"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          },
+          {
+            "identifier": "arcane",
+            "name": "Arcane"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "typhoeus",
+            "name": "Typhoeus"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "xaihi",
+        "name": "Xaihi"
+      },
+      {
+        "identifier": "fluorite",
+        "name": "Fluorite"
+      }
+    ]
+  },
+  "wulfgard": {
+    "identifier": "wulfgard",
+    "element": "Heat",
+    "operator_class": "Caster",
+    "weapon_type": "Handcannon",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/wulfgard",
+    "updated_on": "2026-08-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Clannibal",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "OBJ Velocitous",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Rational Farewell",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Wedge",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "No Set",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Type 50 Yinglung Heavy Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      },
+      {
+        "name": "Hot Work",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Hot Work Exoskeleton",
+            "slot": "Armor"
+          },
+          {
+            "name": "LYNX Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Hot Work Power Bank",
+            "slot": "Kit"
+          },
+          {
+            "name": "Hot Work Power Bank",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Grizzled Edge Gauntlets T1"
+          ],
+          [
+            "Bonekrusha Wristband"
+          ]
+        ]
+      },
+      {
+        "name": "Qingbo",
+        "rank": 3,
+        "pieces": [
+          {
+            "name": "Qingbo Heavy Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Qingbo Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Qingbo Bamboo Cutter",
+            "slot": "Kit"
+          },
+          {
+            "name": "Redeemer Seal",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": []
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Heat Support",
+        "expression": "Basic Attack > Combo Skill >= Battle Skill >= Ultimate"
+      },
+      {
+        "archetype": "Wulfgard DPS",
+        "expression": "Battle Skill > Basic Attack > Combo Skill >= Ultimate"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "laevatain",
+            "name": "Laevatain"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          },
+          {
+            "identifier": "wulfgard",
+            "name": "Wulfgard"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "laevatain",
+        "name": "Laevatain"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "arclight",
+        "name": "Arclight"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "rossi",
+        "name": "Rossi"
+      }
+    ]
+  },
+  "xaihi": {
+    "identifier": "xaihi",
+    "element": "Cryo",
+    "operator_class": "Supporter",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/xaihi",
+    "updated_on": "2026-06-14",
+    "patch": "1.1",
+    "weapons": [
+      {
+        "name": "Detonation Unit",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Chivalric Virtues",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Stanza of Memorials",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Junction Point",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Eternal Xiranite",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Eternal Xiranite Light Armor T1",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Eternal Xiranite Bracing Slab",
+            "slot": "Kit"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "Redeemer Armor",
+            "Eternal Xiranite Power Core"
+          ]
+        ]
+      },
+      {
+        "name": "No Set",
+        "rank": 2,
+        "pieces": [
+          {
+            "name": "Redeemer Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Eternal Xiranite Gloves T1",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          },
+          {
+            "name": "Frontiers Extra O2 Tube T1",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "AIC Fieldwork Wraps"
+          ],
+          [
+            "Redeemer Seal"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Off Field",
+        "expression": "Ultimate >= Battle Skill > Combo Skill = Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "fluorite",
+            "name": "Fluorite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "last-rite",
+            "name": "Last Rite"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "yvonne",
+        "name": "Yvonne"
+      },
+      {
+        "identifier": "tangtang",
+        "name": "Tangtang"
+      }
+    ]
+  },
+  "yvonne": {
+    "identifier": "yvonne",
+    "element": "Cryo",
+    "operator_class": "Striker",
+    "weapon_type": "Handcannon",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/yvonne",
+    "updated_on": "2026-06-14",
+    "patch": "1",
+    "weapons": [
+      {
+        "name": "Artzy Tyrannical",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Navigator",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Wedge",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Navigator",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Clannibal",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Opus: The Living",
+        "rank": 6,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Howling Guard",
+        "rank": 7,
+        "archetype": "Default",
+        "potential": 5
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "MI Security",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "MI Security Overalls",
+            "slot": "Armor"
+          },
+          {
+            "name": "MI Security Hands PPE",
+            "slot": "Gloves"
+          },
+          {
+            "name": "MI Security Toolkit",
+            "slot": "Kit"
+          },
+          {
+            "name": "MI Security Toolkit",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "LYNX Slab"
+          ],
+          [
+            "MI Security Hands PPE T1"
+          ],
+          [
+            "Redeemer Seal"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Ultimate > Basic Attack >= Battle Skill = Combo Skill"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "tangtang",
+            "name": "Tangtang"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "alesh",
+            "name": "Alesh"
+          },
+          {
+            "identifier": "estella",
+            "name": "Estella"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #5",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          },
+          {
+            "identifier": "snowshine",
+            "name": "Snowshine"
+          }
+        ]
+      },
+      {
+        "name": "Team #6",
+        "members": [
+          {
+            "identifier": "yvonne",
+            "name": "Yvonne"
+          },
+          {
+            "identifier": "xaihi",
+            "name": "Xaihi"
+          },
+          {
+            "identifier": "fluorite",
+            "name": "Fluorite"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "tangtang",
+        "name": "Tangtang"
+      },
+      {
+        "identifier": "xaihi",
+        "name": "Xaihi"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "alesh",
+        "name": "Alesh"
+      },
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "fluorite",
+        "name": "Fluorite"
+      },
+      {
+        "identifier": "snowshine",
+        "name": "Snowshine"
+      },
+      {
+        "identifier": "estella",
+        "name": "Estella"
+      },
+      {
+        "identifier": "last-rite",
+        "name": "Last Rite"
+      },
+      {
+        "identifier": "arcane",
+        "name": "Arcane"
+      }
+    ]
+  },
+  "zhuang-fangyi": {
+    "identifier": "zhuang-fangyi",
+    "element": "Electric",
+    "operator_class": "Striker",
+    "weapon_type": "Arts Unit",
+    "source_url": "https://www.prydwen.gg/arknights-endfield/characters/zhuang-fangyi",
+    "updated_on": "2026-08-17",
+    "patch": "1.2",
+    "weapons": [
+      {
+        "name": "Lone Barge",
+        "rank": 1,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Lone Barge",
+        "rank": 2,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Flickers in the Mist",
+        "rank": 3,
+        "archetype": "Default",
+        "potential": 5
+      },
+      {
+        "name": "Flickers in the Mist",
+        "rank": 4,
+        "archetype": "Default",
+        "potential": 0
+      },
+      {
+        "name": "Oblivion",
+        "rank": 5,
+        "archetype": "Default",
+        "potential": 0
+      }
+    ],
+    "gear_sets": [
+      {
+        "name": "Xiranflow",
+        "rank": 1,
+        "pieces": [
+          {
+            "name": "Xiranflow Light Armor",
+            "slot": "Armor"
+          },
+          {
+            "name": "Xiranflow Gloves",
+            "slot": "Gloves"
+          },
+          {
+            "name": "Xiranflow Baton",
+            "slot": "Kit"
+          },
+          {
+            "name": "LYNX Slab",
+            "slot": "Kit"
+          }
+        ],
+        "alternatives": [
+          [
+            "LYNX Slab"
+          ],
+          [
+            "Bonekrusha Poncho T1"
+          ],
+          [
+            "Eternal Xiranite Auxiliary Arm"
+          ]
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "archetype": "Main Field",
+        "expression": "Battle Skill >= Combo Skill > Ultimate > Basic Attack"
+      }
+    ],
+    "teams": [
+      {
+        "name": "Team #1",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "liino",
+            "name": "Liino"
+          }
+        ]
+      },
+      {
+        "name": "Team #2",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "gilberta",
+            "name": "Gilberta"
+          }
+        ]
+      },
+      {
+        "name": "Team #3",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "antal",
+            "name": "Antal"
+          }
+        ]
+      },
+      {
+        "name": "Team #4",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "ardelia",
+            "name": "Ardelia"
+          }
+        ]
+      },
+      {
+        "name": "Team #5",
+        "members": [
+          {
+            "identifier": "zhuang-fangyi",
+            "name": "Zhuang Fangyi"
+          },
+          {
+            "identifier": "perlica",
+            "name": "Perlica"
+          },
+          {
+            "identifier": "arclight",
+            "name": "Arclight"
+          },
+          {
+            "identifier": "akekuri",
+            "name": "Akekuri"
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "identifier": "perlica",
+        "name": "Perlica"
+      },
+      {
+        "identifier": "arclight",
+        "name": "Arclight"
+      },
+      {
+        "identifier": "gilberta",
+        "name": "Gilberta"
+      },
+      {
+        "identifier": "antal",
+        "name": "Antal"
+      },
+      {
+        "identifier": "akekuri",
+        "name": "Akekuri"
+      },
+      {
+        "identifier": "ardelia",
+        "name": "Ardelia"
+      },
+      {
+        "identifier": "liino",
+        "name": "Liino"
+      }
+    ]
+  }
+}

@@ -4,17 +4,11 @@ const empty = document.querySelector("#empty");
 const resultCount = document.querySelector("#result-count");
 const characterCount = document.querySelector("#character-count");
 const updatedAt = document.querySelector("#updated-at");
-const themeToggle = document.querySelector("#theme-toggle");
 let characters = [];
+let guides = {};
 let selectedType = "builds";
 const archives = {};
 const typeButtons = [...document.querySelectorAll("[data-card-type]")];
-
-function setTheme(theme) {
-  document.documentElement.dataset.theme = theme;
-  localStorage.setItem("endfield-guide-theme", theme);
-  themeToggle.textContent = theme === "dark" ? "LIGHT MODE" : "DARK MODE";
-}
 
 function imageUrl(image) {
   if (image.raw_git_url.startsWith("https://")) return image.raw_git_url;
@@ -23,19 +17,26 @@ function imageUrl(image) {
 
 function createCard(character) {
   const variants = Object.entries(character.images).filter(([, image]) => image);
-  const preferred = character.images[document.documentElement.dataset.theme] || character.images.light || character.images.dark;
+  const theme = character.images[document.documentElement.dataset.theme] ? document.documentElement.dataset.theme : character.images.light ? "light" : "dark";
+  const preferred = character.images[theme];
+  const guidePath = character.card_type === "builds" ? "characters/" + character.slug + "/" : character.card_type === "tierlist" ? "tier-list/" : "team-tier-list/";
   const card = document.createElement("article");
   card.className = "operator-card" + (character.card_type === "builds" ? "" : " tier-card");
 
   const artLink = document.createElement("a");
   artLink.className = "card-art";
-  artLink.href = preferred.blob_url.startsWith("https://") ? preferred.blob_url : imageUrl(preferred);
-  artLink.target = "_blank";
-  artLink.rel = "noreferrer";
+  artLink.href = guidePath;
   const image = document.createElement("img");
-  image.src = imageUrl(preferred);
-  image.alt = character.name + " card";
+  image.src = "previews/" + (character.card_type === "builds" ? "builds/" : "") + character.slug + "_" + theme + ".webp";
+  image.onerror = () => {
+    image.onerror = null;
+    image.src = imageUrl(preferred);
+  };
+  image.alt = character.name + (character.card_type === "builds" ? " build card: weapons, gear, skill priority and teams" : " rankings card");
+  image.width = preferred.width || 640;
+  image.height = preferred.height || 480;
   image.loading = "lazy";
+  image.decoding = "async";
   artLink.append(image);
   const label = document.createElement("span");
   label.className = "art-label";
@@ -47,9 +48,12 @@ function createCard(character) {
   const name = document.createElement("div");
   name.className = "card-name";
   const heading = document.createElement("h2");
-  heading.textContent = character.name;
+  const guideLink = document.createElement("a");
+  guideLink.href = guidePath;
+  guideLink.textContent = character.name + (character.card_type === "builds" ? " build" : "");
+  heading.append(guideLink);
   const subtitle = document.createElement("p");
-  subtitle.textContent = character.identifier;
+  subtitle.textContent = character.card_type === "builds" ? "Weapons · Gear · Teams" : character.identifier;
   name.append(heading, subtitle);
   const links = document.createElement("div");
   links.className = "card-links";
@@ -63,16 +67,25 @@ function createCard(character) {
   }
   info.append(name, links);
   card.append(artLink, info);
+  const guide = guides[character.identifier];
+  if (guide) {
+    const summary = document.createElement("p");
+    summary.className = "card-summary";
+    summary.append(guide.weapons?.[0]?.name || "View recommendations", document.createElement("br"), guide.gear_sets?.[0]?.name || "View gear options");
+    card.append(summary);
+  }
   return card;
 }
 
 function render() {
+  if (!archives[selectedType] && selectedType === "builds") return;
   const query = search.value.trim().toLocaleLowerCase();
   const visible = characters.filter((character) =>
     character.card_type === selectedType &&
     (character.name + " " + character.identifier).toLocaleLowerCase().includes(query),
   );
   gallery.dataset.cardType = selectedType;
+  document.querySelector("#character-builds").textContent = selectedType === "builds" ? "Arknights: Endfield character builds" : selectedType === "tierlist" ? "Arknights: Endfield character tier list" : "Arknights: Endfield team tier list";
   search.placeholder = selectedType === "builds" ? "Search operators" : "Search tier lists";
   const metadata = archives[selectedType];
   const count = selectedType === "builds" ? metadata?.characters?.length : selectedType === "tierlist" ? metadata?.placements?.length : metadata?.teams?.length;
@@ -90,10 +103,7 @@ function render() {
   resultCount.textContent = String(visible.length).padStart(2, "0") + " RECORDS";
 }
 
-themeToggle.addEventListener("click", () => {
-  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
-  render();
-});
+document.addEventListener("endfield:theme", render);
 for (const button of typeButtons) {
   button.addEventListener("click", () => {
     selectedType = button.dataset.cardType;
@@ -110,11 +120,14 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-setTheme(localStorage.getItem("endfield-guide-theme") || "dark");
-Promise.allSettled(["builds", "tierlist", "team_tierlist"].map(async (kind) => {
+Promise.allSettled(["builds", "tierlist", "team_tierlist", "build-guides"].map(async (kind) => {
     const response = await fetch(kind + ".json", { cache: "no-store" });
     if (!response.ok) throw new Error(kind + " metadata request returned " + response.status);
     const metadata = await response.json();
+    if (kind === "build-guides") {
+      guides = metadata;
+      return;
+    }
     archives[kind] = metadata;
     if (kind === "builds") {
       characters.push(...(metadata.characters || []).map((character) => ({ ...character, card_type: kind })));
@@ -129,12 +142,11 @@ Promise.allSettled(["builds", "tierlist", "team_tierlist"].map(async (kind) => {
   }))
   .then((results) => {
     const failures = results.filter((result) => result.status === "rejected");
-    if (failures.length === results.length) throw failures[0].reason;
+    if (!characters.length) throw failures[0]?.reason || new Error("No gallery metadata available");
     characters.sort((first, second) => first.name.localeCompare(second.name));
     render();
   })
   .catch((error) => {
-    resultCount.textContent = "ARCHIVE UNAVAILABLE";
-    empty.hidden = false;
-    empty.querySelector("p").textContent = error.message;
+    resultCount.textContent = "SAVED GUIDE INDEX";
+    console.warn("Showing the published static guides:", error);
   });

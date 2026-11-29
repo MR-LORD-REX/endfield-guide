@@ -40,13 +40,15 @@ jobs:
         run: python tools/render_all_builds.py --allow-errors
       - name: Verify all rendered cards
         run: python tools/verify_build_cards.py
-      - name: Refresh Pages gallery index
+      - name: Refresh searchable Pages guides and sitemap
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
         run: python tools/build_gallery.py
       - name: Commit generated cards and metadata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add outputs/builds outputs/tierlist outputs/team_tierlist docs/builds.json docs/tierlist.json docs/team_tierlist.json
+          git add outputs/builds outputs/tierlist outputs/team_tierlist docs
           if git diff --cached --quiet; then
             echo "No card changes to publish."
           else
